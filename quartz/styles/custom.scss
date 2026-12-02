@@ -1,3 +1,14 @@
 @use "./variables.scss" as *;
 
 // put your custom CSS here!
+
+// ===== 文件夹首页：列表条目不显示日期时间戳 =====
+// 一级分区首页（如 数学 / 光学）的跳转目录只保留标题与标签
+.section-ul .section > .meta {
+  display: none;
+}
+
+// ===== 页脚：隐藏 "Created with Quartz" 署名行 =====
+footer > p:first-of-type {
+  display: none;
+}

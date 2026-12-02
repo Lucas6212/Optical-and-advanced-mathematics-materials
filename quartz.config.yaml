@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=./quartz/plugins/quartz-plugins.schema.json
 configuration:
-  pageTitle: Quartz 5
+  pageTitle: "Lucius的高等数学和光学教程"
   pageTitleSuffix: ""
   enableSPA: true
   enablePopovers: true
