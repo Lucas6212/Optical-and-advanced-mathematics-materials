@@ -7,7 +7,7 @@ configuration:
   analytics:
     provider: plausible
   locale: en-US
-  baseUrl: www.myblog.com
+  baseUrl: optical-and-advanced-mathematics-materials.pages.dev
   ignorePatterns:
     - private
     - templates
@@ -208,10 +208,22 @@ plugins:
       priority: 5
       condition: not-index
   - source: "@quartz-community/comments"
-    enabled: false
+    enabled: true
     options:
       provider: giscus
-      options: {}
+      options:
+        repo: Lucas6212/Optical-and-advanced-mathematics-materials
+        repoId: R_kgDOWDqQPg
+        category: General
+        categoryId: DIC_kwDOWDqQPs4DMd9w
+        mapping: pathname
+        strict: false
+        reactionsEnabled: true
+        inputPosition: top
+        themeUrl: "https://giscus.app/themes"
+        lightTheme: light
+        darkTheme: dark
+        lang: zh-CN
     layout:
       position: afterBody
       priority: 10
@@ -276,11 +288,13 @@ layout:
     folder:
       exclude:
         - reader-mode
+        - comments
       positions:
         right: []
     tag:
       exclude:
         - reader-mode
+        - comments
       positions:
         right: []
     canvas: {}
