@@ -1,0 +1,5 @@
+# This directory is a Syncthing folder marker.
+# Do not delete.
+
+folderID: 知识库
+created: 2026-10-01T17:23:29+08:00
