@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250" width="400" height="250">
+  <!-- 坐标轴 -->
+  <line x1="50" y1="200" x2="370" y2="200" stroke="#333" stroke-width="1.5" marker-end="url(#arrow)" />
+  <text x="375" y="205" font-size="12" fill="#333">x</text>
+
+  <!-- 向量 b（基准方向） -->
+  <line x1="80" y1="200" x2="340" y2="200" stroke="#2563eb" stroke-width="2.5" marker-end="url(#arrow-blue)" />
+  <text x="200" y="220" font-size="14" fill="#2563eb" font-weight="bold">b</text>
+
+  <!-- 向量 a -->
+  <line x1="80" y1="200" x2="280" y2="60" stroke="#dc2626" stroke-width="2.5" marker-end="url(#arrow-red)" />
+  <text x="285" y="55" font-size="14" fill="#dc2626" font-weight="bold">a</text>
+
+  <!-- 投影虚线 -->
+  <line x1="280" y1="60" x2="280" y2="200" stroke="#999" stroke-width="1.5" stroke-dasharray="5,5" />
+
+  <!-- 投影线段 -->
+  <line x1="80" y1="200" x2="280" y2="200" stroke="#16a34a" stroke-width="3" />
+  <text x="160" y="190" font-size="12" fill="#16a34a" font-weight="bold">a 在 b 上的投影</text>
+
+  <!-- 直角标记 -->
+  <path d="M 270 200 L 270 190 L 280 190" stroke="#666" stroke-width="1" fill="none" />
+
+  <!-- 角度 θ -->
+  <path d="M 110 200 A 30 30 0 0 0 106 182" stroke="#666" stroke-width="1" fill="none" />
+  <text x="115" y="188" font-size="12" fill="#666">θ</text>
+
+  <!-- 箭头定义 -->
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#333" />
+    </marker>
+    <marker id="arrow-blue" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#2563eb" />
+    </marker>
+    <marker id="arrow-red" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#dc2626" />
+    </marker>
+  </defs>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 520" font-family="'Segoe UI','Microsoft YaHei','PingFang SC',sans-serif">
+  <rect width="700" height="520" rx="16" fill="#FFFFFF"/>
+  <text x="350" y="40" text-anchor="middle" font-size="22" font-weight="bold" fill="#b06a00">考场 180 分钟：分值决定时间</text>
+  <text x="350" y="66" text-anchor="middle" font-size="14" fill="#5f6368">总分钟数按分值比例分配：计算题最重，给足 90 分钟</text>
+
+  <!-- 填空/选择 -->
+  <rect x="90" y="100" width="420" height="58" rx="12" fill="#f1f4fa"/>
+  <rect x="90" y="100" width="420" height="58" rx="12" fill="#1f3c88" opacity="0.28"/>
+  <text x="110" y="127" font-size="17" font-weight="bold" fill="#1c1c1e">填空 / 选择</text>
+  <text x="110" y="150" font-size="14" fill="#1c1c1e">约 40–50 分 · 40 分钟 · 求快：量级感 + 考点框小结论</text>
+  <text x="560" y="137" text-anchor="middle" font-size="20" font-weight="bold" fill="#b06a00">40 分</text>
+
+  <!-- 简答 -->
+  <rect x="90" y="176" width="300" height="58" rx="12" fill="#f1f4fa"/>
+  <rect x="90" y="176" width="300" height="58" rx="12" fill="#1f3c88" opacity="0.22"/>
+  <text x="110" y="203" font-size="17" font-weight="bold" fill="#1c1c1e">简答</text>
+  <text x="110" y="226" font-size="14" fill="#1c1c1e">约 30–40 分 · 30 分钟 · 分条写</text>
+  <text x="560" y="213" text-anchor="middle" font-size="20" font-weight="bold" fill="#b06a00">30 分</text>
+
+  <!-- 计算 -->
+  <rect x="90" y="252" width="480" height="76" rx="12" fill="#f1f4fa"/>
+  <rect x="90" y="252" width="480" height="76" rx="12" fill="#b06a00" opacity="0.18"/>
+  <text x="110" y="284" font-size="17" font-weight="bold" fill="#1c1c1e">计算（得分大头）</text>
+  <text x="110" y="308" font-size="14" fill="#1c1c1e">约 60–80 分 · 90 分钟 · 每题写：已知—求—公式—代入—结果—单位</text>
+  <text x="560" y="298" text-anchor="middle" font-size="20" font-weight="bold" fill="#1c1c1e">90 分</text>
+
+  <!-- 检查 -->
+  <rect x="90" y="346" width="140" height="52" rx="12" fill="#f1f4fa"/>
+  <text x="110" y="370" font-size="16" font-weight="bold" fill="#1c1c1e">检查</text>
+  <text x="110" y="390" font-size="13" fill="#5f6368">20 分钟：查量纲</text>
+  <text x="560" y="380" text-anchor="middle" font-size="20" font-weight="bold" fill="#b06a00">20 分</text>
+
+  <!-- 简答模板卡 -->
+  <rect x="90" y="426" width="520" height="70" rx="14" fill="#f1f4fa"/>
+  <text x="110" y="452" font-size="15" font-weight="bold" fill="#1f3c88">简答题模板（背下来）</text>
+  <text x="110" y="476" font-size="14" fill="#1c1c1e">现象 → 原理 → 条件 → 结论</text>
+  <text x="110" y="494" font-size="13" fill="#5f6368">别写长篇散文，写点、分条；这是零基础最容易丢冤枉分的地方</text>
+</svg>

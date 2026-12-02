@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif">
+  <!-- 背景 -->
+  <rect x="0" y="0" width="900" height="560" rx="16" fill="#FFFFFF"/>
+  <text x="28" y="40" font-size="20" font-weight="700" fill="#b06a00">偏振片实验：转轴读出振动方向</text>
+  <text x="28" y="66" font-size="13" fill="#5f6368">正视截面（沿 −z 看，看到 xy 平面）｜圆内一排短线 = 透光轴（允许通过的方向）</text>
+
+  <!-- 左卡：入射光 -->
+  <rect x="20" y="88" width="280" height="320" rx="12" fill="#f1f4fa"/>
+  <text x="38" y="118" font-size="15" font-weight="700" fill="#1f3c88">入射：线偏振光</text>
+  <circle cx="160" cy="211" r="58" fill="none" stroke="#1c1c1e" stroke-width="2"/>
+  <line x1="102" y1="211" x2="218" y2="211" stroke="#b06a00" stroke-width="3"/>
+  <polygon points="218,211 204,203 204,219" fill="#b06a00"/>
+  <polygon points="102,211 116,203 116,219" fill="#b06a00"/>
+  <text x="160" y="306" text-anchor="middle" font-size="13" fill="#1c1c1e">E 沿 x 来回振（只有 x 分量）</text>
+
+  <!-- 中卡：透光轴 x（圆内水平短线） -->
+  <rect x="310" y="88" width="280" height="320" rx="12" fill="#f1f4fa"/>
+  <text x="328" y="118" font-size="15" font-weight="700" fill="#1f3c88">透光轴 = x（短线水平）</text>
+  <line x1="342" y1="211" x2="558" y2="211" stroke="#b06a00" stroke-width="3"/>
+  <polygon points="558,211 546,203 546,219" fill="#b06a00"/>
+  <polygon points="342,211 354,203 354,219" fill="#b06a00"/>
+  <circle cx="450" cy="211" r="58" fill="#1c1c1e" stroke="#1c1c1e" stroke-width="2"/>
+  <line x1="424" y1="198" x2="476" y2="198" stroke="#1c1c1e" stroke-width="3"/>
+  <line x1="424" y1="211" x2="476" y2="211" stroke="#1c1c1e" stroke-width="3"/>
+  <line x1="424" y1="224" x2="476" y2="224" stroke="#1c1c1e" stroke-width="3"/>
+  <text x="450" y="318" text-anchor="middle" font-size="14" font-weight="700" fill="#6FCF97">全透 ✓　I ≈ I₀</text>
+  <text x="450" y="342" text-anchor="middle" font-size="12" fill="#5f6368">E 平行短线：θ = 0°，cos²θ = 1</text>
+
+  <!-- 右卡：透光轴 y（圆内竖直短线） -->
+  <rect x="600" y="88" width="280" height="320" rx="12" fill="#f1f4fa"/>
+  <text x="618" y="118" font-size="15" font-weight="700" fill="#1f3c88">透光轴 = y（短线竖直）</text>
+  <line x1="632" y1="211" x2="692" y2="211" stroke="#E76F51" stroke-width="3"/>
+  <circle cx="740" cy="211" r="58" fill="#1c1c1e" stroke="#1c1c1e" stroke-width="2"/>
+  <line x1="730" y1="180" x2="730" y2="242" stroke="#1c1c1e" stroke-width="3"/>
+  <line x1="740" y1="180" x2="740" y2="242" stroke="#1c1c1e" stroke-width="3"/>
+  <line x1="750" y1="180" x2="750" y2="242" stroke="#1c1c1e" stroke-width="3"/>
+  <text x="740" y="186" text-anchor="middle" font-size="20" font-weight="700" fill="#E76F51">✗</text>
+  <text x="740" y="318" text-anchor="middle" font-size="14" font-weight="700" fill="#E76F51">全黑 ✗　≈ 0</text>
+  <text x="740" y="342" text-anchor="middle" font-size="12" fill="#5f6368">E 垂直短线：θ = 90°，cos²θ = 0</text>
+
+  <!-- 底部结论条 -->
+  <rect x="20" y="428" width="860" height="86" rx="10" fill="#f1f4fa"/>
+  <text x="40" y="458" font-size="16" font-weight="700" fill="#b06a00">结论：这束光的电场只有 x 分量、y 分量为 0 → 沿 x 的线偏振光</text>
+  <text x="40" y="484" font-size="13" fill="#1c1c1e">转 x 全透 = 振动方向与透光轴平行；转 y 全黑 = 电场在 y 方向没有分量（要有，多少会漏一点）</text>
+  <text x="40" y="504" font-size="12.5" fill="#5f6368">措辞：不说“光在 x 方向有偏振”，而说“电场的振动方向是 x”——偏振是振动方向的属性。</text>
+</svg>

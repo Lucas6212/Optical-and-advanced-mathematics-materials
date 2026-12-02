@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 540" width="720" height="540" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif" role="img" aria-label="波动方程：弯曲对抖动，系数定速度">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#5f6368"/>
+    </marker>
+  </defs>
+  <rect width="720" height="540" rx="16" fill="#FFFFFF"/>
+
+  <text x="30" y="40" fill="#b06a00" font-size="18" font-weight="700">波动方程：波的"资格证"——弯曲 ∝ 抖动，系数定速度</text>
+  <text x="30" y="64" fill="#1c1c1e" font-size="13">凡是叫波的量，空间上弯得多厉害，必须跟时间上抖得多急，成固定比例</text>
+
+  <!-- 公式横幅 -->
+  <rect x="30" y="84" width="660" height="64" rx="12" fill="#f1f4fa" stroke="rgba(233,196,106,.35)"/>
+  <text x="360" y="112" text-anchor="middle" fill="#b06a00" font-size="22" font-weight="700">∂²u/∂z²　＝　(1/v²) · ∂²u/∂t²</text>
+  <text x="360" y="136" text-anchor="middle" fill="#5f6368" font-size="12.5">空间弯曲程度　　　　　　时间抖动（加速度）程度</text>
+
+  <!-- 左：空间弯曲 -->
+  <text x="40" y="196" fill="#1f3c88" font-size="14" font-weight="700">左边：沿位置 z 看，波形弯得多厉害</text>
+  <!-- 波形：sin 曲线 -->
+  <path d="M40 280 C 90 180, 140 180, 190 280 S 290 380, 340 280 S 440 180, 490 280" fill="none" stroke="#1f3c88" stroke-width="3"/>
+  <path d="M40 280 L520 280" stroke="rgba(255,255,255,.25)" stroke-width="1.2"/>
+  <text x="40" y="300" fill="#5f6368" font-size="11.5">快照：把 t 定住，拍一张照片</text>
+  <text x="40" y="318" fill="#5f6368" font-size="11.5">波形弯得越厉害 → ∂²u/∂z² 越大</text>
+
+  <!-- 中：比例 -->
+  <text x="540" y="240" fill="#b06a00" font-size="40" font-weight="700">∝</text>
+  <text x="536" y="286" fill="#1c1c1e" font-size="13">比例系数</text>
+  <text x="536" y="306" fill="#1c1c1e" font-size="13">只有 1/v²，</text>
+  <text x="536" y="326" fill="#1c1c1e" font-size="13">v 是波速</text>
+
+  <!-- 右：时间抖动 -->
+  <text x="600" y="196" fill="#1f3c88" font-size="14" font-weight="700" text-anchor="end">右边：盯住一个点看，它抖得多急</text>
+  <!-- 时间振荡曲线 -->
+  <path d="M600 300 C 640 250, 670 250, 700 300 S 760 350, 790 300" fill="none" stroke="#b06a00" stroke-width="3" transform="translate(-90 0)"/>
+  <path d="M510 300 L700 300" stroke="rgba(255,255,255,.25)" stroke-width="1.2"/>
+  <text x="700" y="322" fill="#5f6368" font-size="11.5" text-anchor="end">盯住绳上一点：抖得越急</text>
+  <text x="700" y="340" fill="#5f6368" font-size="11.5" text-anchor="end">→ ∂²u/∂t² 越大</text>
+
+  <!-- 底部：资格证 -->
+  <rect x="30" y="376" width="660" height="140" rx="12" fill="#f1f4fa" stroke="rgba(255,255,255,.16)"/>
+  <text x="48" y="404" fill="#b06a00" font-size="14" font-weight="700">为什么"满足它"＝"是波"：</text>
+  <text x="48" y="428" fill="#1c1c1e" font-size="13">任何形状 f(z−vt) 代进去都恒等成立 → 保持形状、以速度 v 平移</text>
+  <!-- 三个形状小图 -->
+  <path d="M48 462 C 70 452, 90 472, 112 462" fill="none" stroke="#1f3c88" stroke-width="2.4"/>
+  <text x="80" y="492" text-anchor="middle" fill="#5f6368" font-size="11.5">鼓包</text>
+  <path d="M250 480 L260 450 L270 470 L280 442 L290 470 L300 452 L310 480" fill="none" stroke="#b06a00" stroke-width="2.4"/>
+  <text x="280" y="492" text-anchor="middle" fill="#5f6368" font-size="11.5">锯齿</text>
+  <path d="M430 480 C 470 440, 510 440, 550 480" fill="none" stroke="#1f3c88" stroke-width="2.4"/>
+  <text x="490" y="492" text-anchor="middle" fill="#5f6368" font-size="11.5">半波</text>
+  <text x="640" y="480" text-anchor="middle" fill="#1c1c1e" font-size="13" font-weight="700">形状随便挑，</text>
+  <text x="640" y="500" text-anchor="middle" fill="#1c1c1e" font-size="13" font-weight="700">速度只一个</text>
+</svg>

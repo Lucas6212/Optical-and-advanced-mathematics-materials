@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 330" width="640" height="330">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="arr11a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f3c88"/></marker>
+    <marker id="arr11b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#a8322b"/></marker>
+  </defs>
+
+  <text x="320" y="24" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="14" fill="#1c1c1e">单缝夫琅禾费衍射：平行光 + 透镜 + 焦面屏</text>
+
+  <line x1="30" y1="115" x2="172" y2="115" stroke="#1f3c88" stroke-width="1.6" marker-end="url(#arr11a)"/>
+  <line x1="30" y1="145" x2="172" y2="145" stroke="#1f3c88" stroke-width="1.6" marker-end="url(#arr11a)"/>
+  <line x1="30" y1="175" x2="172" y2="175" stroke="#1f3c88" stroke-width="1.6" marker-end="url(#arr11a)"/>
+  <line x1="30" y1="205" x2="172" y2="205" stroke="#1f3c88" stroke-width="1.6" marker-end="url(#arr11a)"/>
+
+  <rect x="175" y="55" width="10" height="90" fill="#8d6e63" opacity="0.85"/>
+  <rect x="175" y="185" width="10" height="90" fill="#8d6e63" opacity="0.85"/>
+
+  <path d="M340,85 Q362,165 340,245 Q318,165 340,85" fill="rgba(31,60,136,0.06)" stroke="#1f3c88" stroke-width="2"/>
+
+  <line x1="180" y1="165" x2="560" y2="165" stroke="#1f3c88" stroke-width="1.6"/>
+  <line x1="180" y1="165" x2="340" y2="125" stroke="#1f3c88" stroke-width="1.4"/>
+  <line x1="340" y1="125" x2="560" y2="118" stroke="#1f3c88" stroke-width="1.4"/>
+  <line x1="180" y1="165" x2="340" y2="205" stroke="#1f3c88" stroke-width="1.4"/>
+  <line x1="340" y1="205" x2="560" y2="212" stroke="#1f3c88" stroke-width="1.4"/>
+
+  <path d="M214,165 A38,38 0 0 0 208,147" fill="none" stroke="#a8322b" stroke-width="1.2"/>
+  <text x="218" y="150" font-family="Cambria Math, Times New Roman, serif" font-size="14" font-style="italic" fill="#a8322b">θ</text>
+
+  <rect x="562" y="55" width="12" height="230" fill="#f0f1f3" stroke="#9aa3b2" stroke-width="1"/>
+  <rect x="562" y="143" width="12" height="44" fill="#a8322b" opacity="0.60"/>
+  <rect x="562" y="128" width="12" height="15" fill="#a8322b" opacity="0.28"/>
+  <rect x="562" y="187" width="12" height="15" fill="#a8322b" opacity="0.28"/>
+  <rect x="562" y="118" width="12" height="10" fill="#a8322b" opacity="0.13"/>
+  <rect x="562" y="202" width="12" height="10" fill="#a8322b" opacity="0.13"/>
+
+  <text x="120" y="42" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="12" fill="#5f6368">单缝（宽 a）</text>
+  <line x1="168" y1="48" x2="176" y2="62" stroke="#9aa3b2" stroke-width="1"/>
+  <text x="300" y="262" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="12" fill="#5f6368">透镜 L</text>
+  <line x1="338" y1="256" x2="340" y2="247" stroke="#9aa3b2" stroke-width="1"/>
+  <text x="470" y="312" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="12" fill="#1c1c1e">焦平面（观察屏）</text>
+  <line x1="536" y1="306" x2="566" y2="288" stroke="#9aa3b2" stroke-width="1"/>
+  <text x="428" y="132" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="11.5" fill="#a8322b">中央明纹</text>
+  <line x1="480" y1="138" x2="560" y2="158" stroke="#9aa3b2" stroke-width="1"/>
+
+  <line x1="352" y1="292" x2="554" y2="292" stroke="#a8322b" stroke-width="1.2" marker-start="url(#arr11b)" marker-end="url(#arr11b)"/>
+  <text x="448" y="284" font-family="Cambria Math, Times New Roman, serif" font-size="14" font-style="italic" fill="#a8322b">f</text>
+</svg>

@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 460" width="720" height="460" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif" role="img" aria-label="盒管法：扁盒跨分界面，管法向分量 D 和 B">
+  <defs>
+    <marker id="pbB" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#1f3c88"/></marker>
+    <marker id="pbG" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#b06a00"/></marker>
+    <marker id="pbW" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#1c1c1e"/></marker>
+  </defs>
+  <rect width="720" height="460" rx="16" fill="#FFFFFF"/>
+
+  <text x="30" y="40" fill="#b06a00" font-size="18" font-weight="700">盒管法：扁盒子跨过界面，专门管"法向分量"</text>
+  <text x="30" y="62" fill="#1c1c1e" font-size="13">盒子的上、下底面平行于分界面，高度 h 取得极小（h→0）</text>
+
+  <!-- 介质 1 -->
+  <rect x="45" y="88" width="390" height="104" rx="10" fill="rgba(62,95,224,.16)" stroke="rgba(255,255,255,.14)"/>
+  <text x="62" y="116" fill="#1c1c1e" font-size="14">介质 1（n₁）</text>
+
+  <!-- 分界面 -->
+  <rect x="45" y="192" width="390" height="16" rx="4" fill="rgba(233,196,106,.35)"/>
+  <text x="62" y="204" fill="#1c1c1e" font-size="12" font-weight="700">分界面（零厚度）</text>
+
+  <!-- 介质 2 -->
+  <rect x="45" y="208" width="390" height="104" rx="10" fill="rgba(233,196,106,.12)" stroke="rgba(255,255,255,.14)"/>
+  <text x="62" y="238" fill="#1c1c1e" font-size="14">介质 2（n₂）</text>
+
+  <!-- 扁盒（跨界面） -->
+  <rect x="240" y="150" width="170" height="104" rx="6" fill="rgba(245,247,250,.05)" stroke="#F5F7FA" stroke-width="1.8" stroke-dasharray="7 5"/>
+  <text x="425" y="158" fill="#1c1c1e" font-size="12">扁盒：上下底面积 S</text>
+  <text x="425" y="176" fill="#5f6368" font-size="11.5">高 h → 0</text>
+
+  <!-- 上底 D 箭头（穿出） -->
+  <line x1="325" y1="140" x2="325" y2="105" stroke="#1f3c88" stroke-width="2.6" marker-end="url(#pbB)"/>
+  <text x="334" y="118" fill="#1f3c88" font-size="12.5">D₁ₙ</text>
+
+  <!-- 下底 D 箭头（穿出） -->
+  <line x1="325" y1="262" x2="325" y2="297" stroke="#b06a00" stroke-width="2.6" marker-end="url(#pbG)"/>
+  <text x="334" y="286" fill="#b06a00" font-size="12.5">D₂ₙ</text>
+
+  <!-- 法向方向 -->
+  <line x1="530" y1="110" x2="530" y2="300" stroke="#1c1c1e" stroke-width="1.6" marker-end="url(#pbW)" opacity="0.75"/>
+  <text x="540" y="130" fill="#1c1c1e" font-size="12.5" font-weight="700">n̂</text>
+  <text x="540" y="150" fill="#5f6368" font-size="11.5">法向</text>
+
+  <!-- 结论卡片 -->
+  <rect x="30" y="330" width="660" height="104" rx="12" fill="#f1f4fa"/>
+  <text x="48" y="358" fill="#b06a00" font-size="13.5" font-weight="700">盒内无自由电荷 ⇒ 穿出盒子的电通量 = 0 ⇒ D₁ₙ = D₂ₙ</text>
+  <text x="48" y="384" fill="#b06a00" font-size="13.5" font-weight="700">盒内无磁荷（磁力线不断开）⇒ B₁ₙ = B₂ₙ</text>
+  <text x="48" y="412" fill="#1c1c1e" font-size="12">若盒内有自由面电荷（如导体表面），D 的法向才允许跳变，差额等于面电荷密度 σ_free。</text>
+</svg>

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 520" width="720" height="520" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif" role="img" aria-label="球面波与近轴近似">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#5f6368"/>
+    </marker>
+  </defs>
+  <rect width="720" height="520" rx="16" fill="#FFFFFF"/>
+
+  <text x="30" y="40" fill="#b06a00" font-size="18" font-weight="700">球面波与近轴近似：真实的光是弯的，远处一小块能当平面</text>
+  <text x="30" y="64" fill="#1c1c1e" font-size="13">点光源发出同心球面波，振幅按 1/r 衰减；离得远、看得窄 → r ≈ z + ρ²/2z</text>
+
+  <!-- 左侧：同心圆（球面波） -->
+  <circle cx="180" cy="300" r="46" fill="none" stroke="rgba(126,151,242,.5)" stroke-width="1.8"/>
+  <circle cx="180" cy="300" r="88" fill="none" stroke="rgba(126,151,242,.42)" stroke-width="1.8"/>
+  <circle cx="180" cy="300" r="130" fill="none" stroke="rgba(126,151,242,.34)" stroke-width="1.8"/>
+  <circle cx="180" cy="300" r="172" fill="none" stroke="rgba(126,151,242,.26)" stroke-width="1.8"/>
+
+  <!-- 光源 -->
+  <circle cx="180" cy="300" r="10" fill="#b06a00"/>
+  <text x="180" y="284" text-anchor="middle" fill="#b06a00" font-size="14" font-weight="700">点光源</text>
+  <text x="180" y="430" text-anchor="middle" fill="#5f6368" font-size="12">等相位面＝同心球面</text>
+  <text x="180" y="450" text-anchor="middle" fill="#5f6368" font-size="12">振幅 A/r：越远越弱</text>
+  <text x="180" y="470" text-anchor="middle" fill="#5f6368" font-size="12">光强 ∝ 1/r²：距离加倍 → 四分之一</text>
+
+  <!-- 右侧放大镜区域 -->
+  <rect x="400" y="120" width="290" height="230" rx="12" fill="rgba(30,45,74,.7)" stroke="rgba(255,255,255,.18)"/>
+  <text x="420" y="146" fill="#b06a00" font-size="14" font-weight="700">放大远处一小块（近轴）</text>
+
+  <!-- 直角三角形：z 底边，ρ 高，r 斜边 -->
+  <path d="M440 300 L620 300" stroke="#1f3c88" stroke-width="2.4" marker-end="url(#arrow)"/>
+  <path d="M620 300 L620 190" stroke="#1f3c88" stroke-width="2.4" marker-end="url(#arrow)"/>
+  <path d="M620 190 L440 300" stroke="#b06a00" stroke-width="2.6"/>
+
+  <text x="520" y="324" fill="#1f3c88" font-size="13" font-weight="700">z：轴向距离</text>
+  <text x="640" y="252" fill="#1f3c88" font-size="13" font-weight="700">ρ：横向偏离</text>
+  <text x="500" y="228" fill="#b06a00" font-size="13" font-weight="700">r：真实距离</text>
+
+  <!-- 公式 -->
+  <rect x="400" y="376" width="290" height="120" rx="12" fill="#f1f4fa" stroke="rgba(233,196,106,.35)"/>
+  <text x="420" y="404" fill="#1c1c1e" font-size="13.5">r = √(z² + ρ²)</text>
+  <text x="420" y="428" fill="#1c1c1e" font-size="13.5">ρ ≪ z 时提 z ＋二项式近似：</text>
+  <text x="420" y="458" fill="#b06a00" font-size="16" font-weight="700">r ≈ z + ρ²/2z</text>
+  <text x="420" y="484" fill="#5f6368" font-size="12">多出来的 kρ²/2z 叫"二次相位因子"</text>
+</svg>

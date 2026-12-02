@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 540" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif">
+  <!-- 背景 -->
+  <rect x="0" y="0" width="720" height="540" rx="16" fill="#FFFFFF"/>
+  <text x="28" y="40" font-size="20" font-weight="700" fill="#b06a00">r 是空间位置，E 是该位置上的数值</text>
+  <text x="28" y="66" font-size="13" fill="#5f6368">位置向量 r 指向观测点（舞台）；波形曲线的高度是该点的 E，不是点的位置</text>
+
+  <!-- 左卡：空间 -->
+  <rect x="20" y="88" width="330" height="330" rx="12" fill="#f1f4fa"/>
+  <text x="40" y="120" font-size="15" font-weight="700" fill="#7E97F2;">① 空间：r 指向观测位置（舞台）</text>
+  <!-- 坐标轴 -->
+  <line x1="70" y1="330" x2="320" y2="330" stroke="#5f6368" stroke-width="1.6"/>
+  <text x="324" y="334" font-size="12" fill="#5f6368">z</text>
+  <line x1="70" y1="330" x2="70" y2="150" stroke="#5f6368" stroke-width="1.6"/>
+  <text x="78" y="156" font-size="12" fill="#5f6368">x</text>
+  <text x="54" y="336" font-size="12" fill="#5f6368">O</text>
+  <!-- r1 轴上 -->
+  <line x1="70" y1="330" x2="190" y2="330" stroke="#b06a00" stroke-width="2.4"/>
+  <circle cx="190" cy="330" r="5.5" fill="#b06a00"/>
+  <text x="190" y="356" text-anchor="middle" font-size="12" fill="#b06a00">r1（轴上）</text>
+  <!-- r2 轴外 -->
+  <line x1="70" y1="330" x2="290" y2="200" stroke="#1f3c88" stroke-width="2.4"/>
+  <circle cx="290" cy="200" r="5.5" fill="#1f3c88"/>
+  <text x="298" y="196" font-size="12" fill="#1f3c88">r2（轴外任意位置）</text>
+  <text x="185" y="392" text-anchor="middle" font-size="11.5" fill="#5f6368">每个空间点都有 r，波不存在时也在</text>
+
+  <!-- 右卡：E-z 图 -->
+  <rect x="370" y="88" width="330" height="330" rx="12" fill="#f1f4fa"/>
+  <text x="390" y="120" font-size="15" font-weight="700" fill="#b06a00">② E-z 图：r 住在横轴，E 住在纵轴</text>
+  <line x1="400" y1="330" x2="670" y2="330" stroke="#5f6368" stroke-width="1.6"/>
+  <line x1="410" y1="372" x2="410" y2="150" stroke="#5f6368" stroke-width="1.6"/>
+  <text x="664" y="350" font-size="12" fill="#5f6368">z（位置 r）</text>
+  <text x="418" y="156" font-size="12" fill="#5f6368">E（数值）</text>
+  <!-- cos 曲线 -->
+  <path d="M410 330 C 438 278, 466 278, 494 330 S 552 382, 580 330 S 636 278, 664 330"
+        fill="none" stroke="#b06a00" stroke-width="2.6"/>
+  <!-- r 点 + 虚线 -->
+  <circle cx="494" cy="330" r="5.5" fill="#1f3c88"/>
+  <line x1="494" y1="330" x2="494" y2="278" stroke="#1f3c88" stroke-width="1.4" stroke-dasharray="4 3"/>
+  <text x="494" y="356" text-anchor="middle" font-size="11.5" fill="#1f3c88">r 在这（横轴）</text>
+  <text x="506" y="272" font-size="11.5" fill="#1c1c1e">曲线高度＝该点 E</text>
+  <text x="535" y="392" text-anchor="middle" font-size="11.5" fill="#5f6368">波峰＝E 很大，不是位置变高</text>
+
+  <!-- 底部说明卡 -->
+  <rect x="20" y="436" width="680" height="72" rx="10" fill="#f1f4fa"/>
+  <text x="36" y="466" font-size="13" fill="#1c1c1e">点乘 k·r：r 给出观测点，点乘把它投影到传播方向，算出沿 k 走了多远，再乘 k 折算成相位。</text>
+  <text x="36" y="492" font-size="12.5" fill="#5f6368">类比：气温图上城市在横轴（位置），温度是纵轴数值；“38℃”不代表城市在高处。</text>
+</svg>

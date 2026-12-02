@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 350" width="640" height="350">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="arr05f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5f6368"/></marker>
+  </defs>
+
+  <text x="320" y="22" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="14" fill="#1c1c1e">吸收与色散：比尔-朗伯定律与折射率随波长的变化</text>
+
+  <line x1="70" y1="300" x2="70" y2="88" stroke="#5f6368" stroke-width="1.2" marker-end="url(#arr05f)"/>
+  <line x1="70" y1="300" x2="305" y2="300" stroke="#5f6368" stroke-width="1.2" marker-end="url(#arr05f)"/>
+  <text x="58" y="100" text-anchor="end" font-family="Cambria Math, Times New Roman, serif" font-size="12.5" font-style="italic" fill="#5f6368">I/I₀</text>
+  <text x="298" y="318" text-anchor="end" font-family="Cambria Math, Times New Roman, serif" font-size="12.5" font-style="italic" fill="#5f6368">l</text>
+  <polyline points="70,100 106.7,226.4 143.3,273 180,290 216.7,296.3 253.3,298.7 290,299.5" fill="none" stroke="#1f3c88" stroke-width="2"/>
+  <text x="96" y="120" font-family="Cambria Math, Times New Roman, serif" font-size="13" font-style="italic" fill="#1f3c88">I = I₀ e^(−αl)</text>
+  <text x="185" y="336" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="12" fill="#5f6368">（a）吸收：光强按指数衰减</text>
+
+  <rect x="442" y="90" width="36" height="210" fill="rgba(168,50,43,0.07)"/>
+  <line x1="340" y1="300" x2="340" y2="88" stroke="#5f6368" stroke-width="1.2" marker-end="url(#arr05f)"/>
+  <line x1="340" y1="300" x2="605" y2="300" stroke="#5f6368" stroke-width="1.2" marker-end="url(#arr05f)"/>
+  <text x="330" y="100" text-anchor="end" font-family="Cambria Math, Times New Roman, serif" font-size="12.5" font-style="italic" fill="#5f6368">n</text>
+  <text x="600" y="318" text-anchor="end" font-family="Cambria Math, Times New Roman, serif" font-size="12.5" font-style="italic" fill="#5f6368">λ</text>
+  <polyline points="340,140 380,175 410,200 425,206 440,192 455,176 465,182 475,215 490,236 520,250 555,262 590,270" fill="none" stroke="#a8322b" stroke-width="2"/>
+
+  <text x="460" y="104" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="11" fill="#a8322b">吸收带</text>
+  <text x="536" y="200" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="11.5" fill="#a8322b">反常色散</text>
+  <text x="536" y="216" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="11.5" fill="#a8322b">dn/dλ &gt; 0</text>
+  <line x1="532" y1="208" x2="470" y2="190" stroke="#a8322b" stroke-width="1" stroke-dasharray="4 3"/>
+
+  <text x="470" y="336" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="12" fill="#5f6368">（b）色散：透明区 n 随 λ 减小；吸收带附近反常</text>
+</svg>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 330" width="640" height="330">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="arr17d" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9aa3b2"/></marker>
+    <marker id="arr17e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#a8322b"/></marker>
+  </defs>
+
+  <text x="175" y="28" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="13" fill="#1c1c1e">非均匀加宽：中心频率各不相同</text>
+  <text x="475" y="28" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="13" fill="#1c1c1e">光只与"对上号"的原子作用</text>
+
+  <line x1="50" y1="260" x2="306" y2="260" stroke="#9aa3b2" stroke-width="1" marker-end="url(#arr17d)"/>
+  <line x1="55" y1="260" x2="55" y2="92" stroke="#9aa3b2" stroke-width="1" marker-end="url(#arr17d)"/>
+  <text x="44" y="88" font-family="Cambria Math, Times New Roman, serif" font-size="13" font-style="italic" fill="#1c1c1e">g(ν)</text>
+  <text x="310" y="278" font-family="Cambria Math, Times New Roman, serif" font-size="13" font-style="italic" fill="#1c1c1e">ν</text>
+
+  <polyline fill="none" stroke="#1f3c88" stroke-width="2" points="123,251 132,242 141,215 150,170 159,215 168,242 177,251"/>
+  <polyline fill="none" stroke="#1f3c88" stroke-width="2" points="163,251 172,242 181,215 190,170 199,215 208,242 217,251"/>
+  <polyline fill="none" stroke="#1f3c88" stroke-width="2" points="203,251 212,242 221,215 230,170 239,215 248,242 257,251"/>
+  <polyline fill="none" stroke="#1f3c88" stroke-width="2" points="243,251 252,242 261,215 270,170 279,215 288,242 297,251"/>
+
+  <text x="150" y="278" text-anchor="middle" font-family="Cambria Math, Times New Roman, serif" font-size="11" font-style="italic" fill="#5f6368">ν1</text>
+  <text x="190" y="278" text-anchor="middle" font-family="Cambria Math, Times New Roman, serif" font-size="11" font-style="italic" fill="#5f6368">ν2</text>
+  <text x="230" y="278" text-anchor="middle" font-family="Cambria Math, Times New Roman, serif" font-size="11" font-style="italic" fill="#5f6368">ν3</text>
+  <text x="270" y="278" text-anchor="middle" font-family="Cambria Math, Times New Roman, serif" font-size="11" font-style="italic" fill="#5f6368">ν4</text>
+
+  <text x="175" y="308" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="12" fill="#5f6368">每个原子仍是一条窄线，只是位置错开</text>
+
+  <line x1="340" y1="260" x2="616" y2="260" stroke="#9aa3b2" stroke-width="1" marker-end="url(#arr17d)"/>
+  <line x1="345" y1="260" x2="345" y2="78" stroke="#9aa3b2" stroke-width="1" marker-end="url(#arr17d)"/>
+  <text x="330" y="72" font-family="Cambria Math, Times New Roman, serif" font-size="13" font-style="italic" fill="#1c1c1e">G(ν)</text>
+  <text x="608" y="282" font-family="Cambria Math, Times New Roman, serif" font-size="13" font-style="italic" fill="#1c1c1e">ν</text>
+
+  <polyline fill="none" stroke="#1f3c88" stroke-width="2.2" points="350,254.7 380,236.3 410,191.7 440,130.7 470,100 500,130.7 530,191.7 560,236.3 590,254.7"/>
+  <text x="470" y="282" text-anchor="middle" font-family="Cambria Math, Times New Roman, serif" font-size="11" font-style="italic" fill="#5f6368">ν0</text>
+  <text x="505" y="282" text-anchor="middle" font-family="Cambria Math, Times New Roman, serif" font-size="11" font-style="italic" fill="#a8322b">ν1</text>
+
+  <line x1="505" y1="100" x2="505" y2="138" stroke="#a8322b" stroke-width="1.4" stroke-dasharray="3 3"/>
+  <line x1="505" y1="72" x2="505" y2="126" stroke="#a8322b" stroke-width="1.6" marker-end="url(#arr17e)"/>
+  <circle cx="505" cy="140" r="4" fill="#a8322b"/>
+  <text x="540" y="68" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="12" fill="#a8322b">频率 ν1 的光</text>
+
+  <text x="475" y="308" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="12" fill="#5f6368">只有中心频率≈ν1 的原子与光共振</text>
+</svg>

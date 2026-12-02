@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 520" width="700" height="520">
+  <rect x="0" y="0" width="700" height="520" rx="16" fill="#FFFFFF"/>
+  <text x="30" y="40" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="20" font-weight="bold" fill="#b06a00">光在腔内往返：一趟 L，来回 2L</text>
+  <text x="30" y="64" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="13" fill="#5f6368">光在两镜之间来回反射；把每次反射「翻」过去，来回就拉直成一段 2L</text>
+
+  <text x="60" y="104" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="14" fill="#b06a00">① 真实腔：去一趟、回一趟</text>
+  <text x="116" y="142" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="12" fill="#5f6368">镜 1</text>
+  <text x="566" y="142" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="12" fill="#5f6368">镜 2</text>
+  <rect x="111" y="150" width="10" height="100" rx="3" fill="#b06a00"/>
+  <rect x="561" y="150" width="10" height="100" rx="3" fill="#b06a00"/>
+
+  <line x1="124" y1="178" x2="552" y2="178" stroke="#1f3c88" stroke-width="2.4"/>
+  <path d="M560,178 l-10,-4 l0,8 z" fill="#1f3c88"/>
+  <line x1="558" y1="212" x2="130" y2="212" stroke="#a8322b" stroke-width="2.4"/>
+  <path d="M122,212 l10,-4 l0,8 z" fill="#a8322b"/>
+  <text x="176" y="170" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="12" fill="#1f3c88">去：单程 L</text>
+  <text x="176" y="232" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="12" fill="#a8322b">回：单程 L</text>
+
+  <line x1="118" y1="262" x2="564" y2="262" stroke="#5f6368" stroke-width="1.3"/>
+  <path d="M118,262 l9,-3 l0,6 z" fill="#5f6368"/>
+  <path d="M564,262 l-9,-3 l0,6 z" fill="#5f6368"/>
+  <text x="341" y="280" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="12" fill="#5f6368">腔长 L</text>
+
+  <text x="60" y="300" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="14" fill="#0f766e">② 展开图：每反射一次，就把镜子「翻」到另一边</text>
+  <line x1="116" y1="372" x2="630" y2="372" stroke="#1f3c88" stroke-width="2.2"/>
+  <path d="M640,372 l-10,-4 l0,8 z" fill="#1f3c88"/>
+  <line x1="116" y1="350" x2="116" y2="394" stroke="#b06a00" stroke-width="3"/>
+  <line x1="316" y1="350" x2="316" y2="394" stroke="#b06a00" stroke-width="3"/>
+  <line x1="516" y1="350" x2="516" y2="394" stroke="#b06a00" stroke-width="3"/>
+  <line x1="516" y1="372" x2="630" y2="372" stroke="#b06a00" stroke-width="1.2" stroke-dasharray="6 5"/>
+  <text x="116" y="410" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="12" fill="#5f6368">0（镜 1）</text>
+  <text x="316" y="410" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="12" fill="#5f6368">L（镜 2）</text>
+  <text x="516" y="410" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="12" fill="#5f6368">2L（镜 1 的像）</text>
+  <text x="622" y="410" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="12" fill="#5f6368">…</text>
+
+  <line x1="116" y1="340" x2="516" y2="340" stroke="#1f3c88" stroke-width="1.4"/>
+  <path d="M116,340 l9,-3 l0,6 z" fill="#1f3c88"/>
+  <path d="M516,340 l-9,-3 l0,6 z" fill="#1f3c88"/>
+  <text x="316" y="330" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="12.5" fill="#1f3c88">往返光程 2L，往返相位 2kL = 4πL/λ</text>
+
+  <rect x="55" y="430" width="590" height="76" rx="10" fill="#f1f4fa"/>
+  <text x="75" y="456" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="13" fill="#1c1c1e">跑满一个往返，光场的形状必须回到原样，只乘一个复常数 γ</text>
+  <text x="75" y="478" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="13" fill="#1f3c88">|γ| 管这一趟还剩多少（增益与损耗的收支），arg γ 管相位转了多少（决定频率）</text>
+  <text x="75" y="498" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="12" fill="#5f6368">形状守得住，能量才攒得起来——这样的分布就是自再现模</text>
+</svg>

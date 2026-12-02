@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 470" width="820" height="470" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="spA" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1c1c1e"/></marker>
+  </defs>
+
+  <text x="410" y="30" text-anchor="middle" font-size="17" font-weight="700" fill="#b06a00">电磁波谱全频段：从长波到 γ 射线</text>
+  <text x="410" y="52" text-anchor="middle" font-size="11.5" fill="#5f6368">横轴为对数坐标；λ 指真空波长；λ·ν = c，E = hν = 1240/λ(nm) eV</text>
+
+  <!-- 主色带 -->
+  <g stroke="#1c1c1e" stroke-width="1.5">
+    <rect x="70"   y="150" width="155.6" height="62" fill="#1f3c88"/>
+    <rect x="225.6" y="150" width="116.7" height="62" fill="#0f766e"/>
+    <rect x="342.2" y="150" width="77.8"  height="62" fill="#8d6e63"/>
+    <rect x="420"  y="150" width="68"    height="62" fill="#a8322b"/>
+    <rect x="488"  y="150" width="11"    height="62" fill="#9b59b6"/>
+    <rect x="499"  y="150" width="53"    height="62" fill="#1f3c88"/>
+    <rect x="552"  y="150" width="117"   height="62" fill="#1c1c1e"/>
+    <rect x="669"  y="150" width="101"   height="62" fill="#b06a00"/>
+  </g>
+
+  <!-- 波段名（色带内） -->
+  <text x="148" y="186" text-anchor="middle" font-size="12.5" fill="#F5F7FA">无线电波</text>
+  <text x="284" y="186" text-anchor="middle" font-size="12.5" fill="#F5F7FA" font-weight="700">微波</text>
+  <text x="381" y="186" text-anchor="middle" font-size="11.5" fill="#F5F7FA">太赫兹/远红外</text>
+  <text x="448" y="186" text-anchor="middle" font-size="12.5" fill="#F5F7FA">红外</text>
+  <text x="493" y="112" text-anchor="middle" font-size="12" fill="#1c1c1e">可见光</text>
+  <line x1="493" y1="116" x2="493" y2="130" stroke="#1c1c1e" stroke-width="1" stroke-dasharray="3 2"/>
+  <text x="525" y="186" text-anchor="middle" font-size="12.5" fill="#F5F7FA" font-weight="700">紫外</text>
+  <text x="610" y="186" text-anchor="middle" font-size="12.5" fill="#F5F7FA" font-weight="700">X 射线</text>
+  <text x="719" y="186" text-anchor="middle" font-size="12.5" fill="#F5F7FA" font-weight="700">γ 射线</text>
+
+  <!-- 波长刻度（下方） -->
+  <g stroke="#1c1c1e" stroke-width="1">
+    <line x1="70"    y1="212" x2="70"    y2="224"/>
+    <line x1="225.6" y1="212" x2="225.6" y2="224"/>
+    <line x1="342.2" y1="212" x2="342.2" y2="224"/>
+    <line x1="459"   y1="212" x2="459"   y2="224"/>
+    <line x1="575.6" y1="212" x2="575.6" y2="224"/>
+    <line x1="692.2" y1="212" x2="692.2" y2="224"/>
+  </g>
+  <g font-size="10.5" fill="#1c1c1e" text-anchor="middle">
+    <text x="70" y="238">10 km</text>
+    <text x="225.6" y="238">1 m</text>
+    <text x="342.2" y="238">1 mm</text>
+    <text x="459" y="238">1 μm</text>
+    <text x="575.6" y="238">1 nm</text>
+    <text x="692.2" y="238">1 pm</text>
+  </g>
+  <text x="770" y="238" text-anchor="end" font-size="10.5" fill="#5f6368">波长 λ →</text>
+
+  <!-- 频率刻度（上方） -->
+  <g stroke="#5f6368" stroke-width="1">
+    <line x1="70"    y1="148" x2="70"    y2="132"/>
+    <line x1="225.6" y1="148" x2="225.6" y2="132"/>
+    <line x1="342.2" y1="148" x2="342.2" y2="132"/>
+    <line x1="459"   y1="148" x2="459"   y2="132"/>
+    <line x1="575.6" y1="148" x2="575.6" y2="132"/>
+    <line x1="692.2" y1="148" x2="692.2" y2="132"/>
+  </g>
+  <g font-size="9.5" fill="#5f6368" text-anchor="middle">
+    <text x="70" y="127">30 kHz</text>
+    <text x="225.6" y="127">300 MHz</text>
+    <text x="342.2" y="127">300 GHz</text>
+    <text x="459" y="127">3×10¹⁴ Hz</text>
+    <text x="575.6" y="127">3×10¹⁷ Hz</text>
+    <text x="692.2" y="127">3×10²⁰ Hz</text>
+  </g>
+
+  <!-- 可见光放大 -->
+  <text x="410" y="282" text-anchor="middle" font-size="12" fill="#b06a00">可见光放大（400 – 700 nm，只占全谱极窄一段）</text>
+  <g stroke="#1c1c1e" stroke-width="1">
+    <rect x="150" y="296" width="80"  height="34" fill="#a8322b"/>
+    <rect x="230" y="296" width="50"  height="34" fill="#d2691e"/>
+    <rect x="280" y="296" width="40"  height="34" fill="#e6c229"/>
+    <rect x="320" y="296" width="110" height="34" fill="#3aa655"/>
+    <rect x="430" y="296" width="70"  height="34" fill="#2e6fd8"/>
+    <rect x="500" y="296" width="80"  height="34" fill="#7b3fa0"/>
+  </g>
+  <g font-size="10.5" fill="#1c1c1e" text-anchor="middle">
+    <text x="150" y="348">700</text>
+    <text x="230" y="348">620</text>
+    <text x="280" y="348">590</text>
+    <text x="320" y="348">570</text>
+    <text x="430" y="348">495</text>
+    <text x="500" y="348">450</text>
+    <text x="580" y="348">400 nm</text>
+  </g>
+  <text x="580" y="296" font-size="10" fill="#1c1c1e">紫</text>
+  <text x="150" y="296" font-size="10" fill="#1c1c1e" text-anchor="end">红</text>
+
+  <!-- 结论 -->
+  <line x1="60" y1="372" x2="770" y2="372" stroke="#1f3c88" stroke-width="1"/>
+  <text x="60" y="396" font-size="11.5" fill="#1c1c1e">λ 越短 → ν 越高 → 单个光子能量 E 越大（E = hν）；γ 光子能量可达 MeV 以上，无线电光子约 10⁻⁹ eV。</text>
+  <text x="60" y="418" font-size="11.5" fill="#1c1c1e">可见光只是 400–700 nm 的一小段；839 的“光学”主要研究紫外—可见—近红外这一段（约 10 nm – 1 mm）。</text>
+  <text x="60" y="442" font-size="11" fill="#5f6368">注：波段边界是人为约定（不同教材略有出入）；X 射线与 γ 射线按“来源”区分（原子 vs 原子核），有重叠。</text>
+</svg>

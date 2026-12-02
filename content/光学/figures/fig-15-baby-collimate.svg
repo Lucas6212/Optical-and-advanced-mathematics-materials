@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 520" width="720" height="520" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif" role="img" aria-label="准直：束腰放在前焦面，出射束腰落在后焦面，发散角变小">
+  <defs>
+    <marker id="ar15c" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#b06a00"/>
+    </marker>
+    <marker id="ar15d" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#0f766e"/>
+    </marker>
+  </defs>
+  <rect width="720" height="520" rx="16" fill="#FFFFFF"/>
+
+  <text x="30" y="42" fill="#b06a00" font-size="18" font-weight="700">准直：把束腰吹大，让光走得更直</text>
+  <text x="30" y="66" fill="#1c1c1e" font-size="12.5">束腰放在透镜前焦面（距透镜 f），出射束腰落在后焦面，发散角随之变小</text>
+
+  <rect x="20" y="88" width="680" height="300" rx="14" fill="#f1f4fa"/>
+
+  <!-- 光轴 -->
+  <line x1="52" y1="270" x2="700" y2="270" stroke="#c9d2e6" stroke-width="1.2" stroke-dasharray="6 5"/>
+  <text x="676" y="334" text-anchor="end" fill="#5f6368" font-size="11">+z</text>
+
+  <!-- 光束包络 -->
+  <path d="M95 264 L340 216 L600 240 L694 230 L694 310 L600 300 L340 324 L95 276 Z" fill="#e8eefb" stroke="#1f3c88" stroke-width="2" fill-opacity="1"/>
+
+  <!-- 前/后焦面 -->
+  <line x1="95" y1="196" x2="95" y2="340" stroke="#a8322b" stroke-width="1.3" stroke-dasharray="5 4"/>
+  <line x1="600" y1="196" x2="600" y2="340" stroke="#a8322b" stroke-width="1.3" stroke-dasharray="5 4"/>
+  <text x="95" y="186" text-anchor="middle" fill="#a8322b" font-size="11.5">前焦面</text>
+  <text x="600" y="186" text-anchor="middle" fill="#a8322b" font-size="11.5">后焦面</text>
+
+  <!-- 透镜 -->
+  <ellipse cx="340" cy="270" rx="12" ry="56" fill="#dfe6f5" stroke="#1f3c88" stroke-width="1.6"/>
+  <text x="340" y="200" text-anchor="middle" fill="#1f3c88" font-size="11.5">透镜 f</text>
+
+  <!-- 两个束腰 -->
+  <line x1="95" y1="264" x2="95" y2="276" stroke="#b06a00" stroke-width="2.6"/>
+  <text x="74" y="300" text-anchor="middle" fill="#b06a00" font-size="12.5" font-weight="700">w₀</text>
+  <line x1="600" y1="240" x2="600" y2="300" stroke="#b06a00" stroke-width="2.6"/>
+  <text x="566" y="322" text-anchor="middle" fill="#b06a00" font-size="12.5" font-weight="700">w₀′</text>
+
+  <!-- 焦距标注 -->
+  <line x1="95" y1="356" x2="332" y2="356" stroke="#0f766e" stroke-width="1.4" marker-start="url(#ar15d)" marker-end="url(#ar15d)"/>
+  <text x="214" y="350" text-anchor="middle" fill="#0f766e" font-size="12">f</text>
+  <line x1="348" y1="356" x2="600" y2="356" stroke="#0f766e" stroke-width="1.4" marker-start="url(#ar15d)" marker-end="url(#ar15d)"/>
+  <text x="474" y="350" text-anchor="middle" fill="#0f766e" font-size="12">f</text>
+
+  <!-- 发散角标注 -->
+  <text x="150" y="212" fill="#5f6368" font-size="11.5">θ = λ/(π w₀)</text>
+  <text x="620" y="214" fill="#5f6368" font-size="11.5">θ′ ≈ w₀/f</text>
+
+  <!-- 底部说明 -->
+  <rect x="20" y="400" width="680" height="74" rx="14" fill="#f1f4fa"/>
+  <text x="40" y="428" fill="#1c1c1e" font-size="12.5">出射：w₀′ ≈ λf/(π w₀)，θ′ ≈ w₀/f —— 发散角缩小 z_R/f 倍（z_R 是入射光束的瑞利长度）。</text>
+  <text x="40" y="454" fill="#5f6368" font-size="12.5">要点：透镜距束腰正好一个 f；此后很长一段都近似平行，扩束镜就是按这个道理把细光束「吹粗」的。</text>
+</svg>

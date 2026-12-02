@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 350" width="640" height="350">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="arr05c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f3c88"/></marker>
+  </defs>
+
+  <text x="320" y="22" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="14" fill="#1c1c1e">布儒斯特角：反射光成为完全线偏振，且反射光与折射光垂直</text>
+
+  <rect x="60" y="190" width="540" height="120" fill="rgba(141,110,99,0.10)"/>
+  <line x1="60" y1="190" x2="600" y2="190" stroke="#8d6e63" stroke-width="2"/>
+  <line x1="300" y1="62" x2="300" y2="330" stroke="#9aa3b2" stroke-width="1" stroke-dasharray="6 4"/>
+  <text x="308" y="58" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="12" fill="#5f6368">法线</text>
+
+  <line x1="150" y1="80" x2="298" y2="189" stroke="#1f3c88" stroke-width="2" marker-end="url(#arr05c)"/>
+  <line x1="302" y1="189" x2="450" y2="80" stroke="#1f3c88" stroke-width="2" marker-end="url(#arr05c)"/>
+  <line x1="302" y1="191" x2="387" y2="307" stroke="#1f3c88" stroke-width="2" marker-end="url(#arr05c)"/>
+
+  <path d="M311.3,181.7 L319.6,193.0 L308.3,201.3" fill="none" stroke="#5f6368" stroke-width="1.2"/>
+
+  <g fill="#a8322b">
+    <!-- 入射光上的 s 分量（红点，垂直纸面） -->
+    <circle cx="175" cy="98.4" r="3.2"/>
+    <circle cx="205" cy="120.5" r="3.2"/>
+    <!-- 反射光上的 s 分量 -->
+    <circle cx="340" cy="161.0" r="3.2"/>
+    <circle cx="375" cy="135.2" r="3.2"/>
+    <circle cx="410" cy="109.5" r="3.2"/>
+    <circle cx="440" cy="87.4" r="3.2"/>
+    <!-- 折射光上的 s 分量 -->
+    <circle cx="330" cy="229.2" r="3.2"/>
+    <circle cx="365" cy="277.0" r="3.2"/>
+  </g>
+  <g stroke="#a8322b" stroke-width="2">
+    <line x1="227.8" y1="146.9" x2="237.2" y2="134.1"/>
+    <line x1="342.6" y1="261.3" x2="355.4" y2="251.9"/>
+  </g>
+
+  <text x="128" y="64" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="12" fill="#1f3c88">自然光（s、p 分量都有）</text>
+  <text x="456" y="74" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="12" fill="#a8322b">反射光：只有 s 分量</text>
+  <text x="396" y="326" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="12" fill="#1f3c88">折射光：部分偏振</text>
+
+  <text x="270" y="152" font-family="Cambria Math, Times New Roman, serif" font-size="13" font-style="italic" fill="#5f6368">θ_B</text>
+  <text x="308" y="244" font-family="Cambria Math, Times New Roman, serif" font-size="13" font-style="italic" fill="#5f6368">θ₂</text>
+  <text x="90" y="120" font-family="Cambria Math, Times New Roman, serif" font-size="13" font-style="italic" fill="#8d6e63">n₁ = 1</text>
+  <text x="90" y="238" font-family="Cambria Math, Times New Roman, serif" font-size="13" font-style="italic" fill="#8d6e63">n₂ = 1.5</text>
+
+  <text x="320" y="344" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="11.5" fill="#5f6368">tan θ_B = n₂/n₁ = 1.5 → θ_B = 56.3°；此时 θ_B + θ₂ = 90°</text>
+</svg>

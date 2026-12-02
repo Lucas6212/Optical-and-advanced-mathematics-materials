@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 540" width="700" height="540" font-family="'Microsoft YaHei','PingFang SC',SimSun,sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="g6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9aa3b2"/></marker>
+  </defs>
+
+  <text x="350" y="28" text-anchor="middle" font-size="14" fill="#1c1c1e">空间相干性：光源宽度、双缝间距与相干孔径角</text>
+
+  <!-- 扩展光源 -->
+  <line x1="70" y1="95" x2="70" y2="205" stroke="#8d6e63" stroke-width="3"/>
+  <line x1="52" y1="95" x2="52" y2="205" stroke="#9aa3b2" stroke-width="1" marker-start="url(#g6)" marker-end="url(#g6)"/>
+  <text x="44" y="154" text-anchor="end" font-size="13" font-style="italic" fill="#5f6368">b</text>
+  <text x="70" y="84" text-anchor="middle" font-size="12" fill="#1c1c1e">扩展光源</text>
+  <circle cx="70" cy="105" r="4" fill="#a8322b"/>
+  <circle cx="70" cy="195" r="4" fill="#a8322b"/>
+  <text x="60" y="101" text-anchor="end" font-size="13" font-style="italic" fill="#a8322b">A</text>
+  <text x="60" y="199" text-anchor="end" font-size="13" font-style="italic" fill="#a8322b">B</text>
+
+  <!-- 光路 -->
+  <line x1="70" y1="105" x2="330" y2="145" stroke="#b8c0cc" stroke-width="1"/>
+  <line x1="70" y1="105" x2="330" y2="175" stroke="#b8c0cc" stroke-width="1"/>
+  <line x1="70" y1="195" x2="330" y2="145" stroke="#b8c0cc" stroke-width="1"/>
+  <line x1="70" y1="195" x2="330" y2="175" stroke="#b8c0cc" stroke-width="1"/>
+
+  <!-- 双缝 -->
+  <line x1="330" y1="70" x2="330" y2="138" stroke="#8d6e63" stroke-width="5"/>
+  <line x1="330" y1="152" x2="330" y2="168" stroke="#8d6e63" stroke-width="5"/>
+  <line x1="330" y1="182" x2="330" y2="240" stroke="#8d6e63" stroke-width="5"/>
+  <text x="322" y="141" text-anchor="end" font-size="12" font-style="italic" fill="#5f6368">S₁</text>
+  <text x="322" y="179" text-anchor="end" font-size="12" font-style="italic" fill="#5f6368">S₂</text>
+  <line x1="348" y1="145" x2="348" y2="175" stroke="#9aa3b2" stroke-width="1" marker-start="url(#g6)" marker-end="url(#g6)"/>
+  <text x="356" y="164" font-size="13" font-style="italic" fill="#5f6368">d</text>
+
+  <!-- l 标注 -->
+  <line x1="70" y1="226" x2="330" y2="226" stroke="#9aa3b2" stroke-width="1" marker-start="url(#g6)" marker-end="url(#g6)"/>
+  <text x="200" y="221" text-anchor="middle" font-size="13" font-style="italic" fill="#5f6368">l</text>
+
+  <!-- 屏与条纹 -->
+  <line x1="600" y1="60" x2="600" y2="250" stroke="#5f6368" stroke-width="2"/>
+  <text x="600" y="54" text-anchor="middle" font-size="12" fill="#5f6368">屏</text>
+
+  <g fill="#5f6368">
+    <rect x="520" y="78" width="14" height="12"/><rect x="520" y="108" width="14" height="12"/>
+    <rect x="520" y="138" width="14" height="12"/><rect x="520" y="168" width="14" height="12"/>
+    <rect x="520" y="198" width="14" height="12"/><rect x="520" y="228" width="14" height="12"/>
+  </g>
+  <g fill="#5f6368">
+    <rect x="548" y="90" width="14" height="12"/><rect x="548" y="120" width="14" height="12"/>
+    <rect x="548" y="150" width="14" height="12"/><rect x="548" y="180" width="14" height="12"/>
+    <rect x="548" y="210" width="14" height="12"/><rect x="548" y="240" width="14" height="12"/>
+  </g>
+  <g fill="#cfd4dc">
+    <rect x="576" y="78" width="14" height="12"/><rect x="576" y="108" width="14" height="12"/>
+    <rect x="576" y="138" width="14" height="12"/><rect x="576" y="168" width="14" height="12"/>
+    <rect x="576" y="198" width="14" height="12"/><rect x="576" y="228" width="14" height="12"/>
+  </g>
+  <text x="527" y="262" text-anchor="middle" font-size="11" font-style="italic" fill="#a8322b">A</text>
+  <text x="555" y="262" text-anchor="middle" font-size="11" font-style="italic" fill="#a8322b">B</text>
+  <text x="583" y="262" text-anchor="middle" font-size="11" fill="#5f6368">A+B</text>
+  <text x="350" y="286" text-anchor="middle" font-size="11.5" fill="#1c1c1e">A、B 的条纹互相错开；叠加后暗处被填亮、亮处被压暗，光源越宽条纹越淡</text>
+
+  <!-- 下：角度放大示意 -->
+  <rect x="30" y="310" width="640" height="210" rx="14" fill="#f5f7fa" stroke="#dde1e8"/>
+  <text x="350" y="336" text-anchor="middle" font-size="13" fill="#1c1c1e">放大看角度：α = d/l（双缝对光源的张角）与相干孔径角 θ_c = λ₀/b</text>
+
+  <circle cx="110" cy="455" r="4" fill="#1c1c1e"/>
+  <text x="96" y="460" text-anchor="end" font-size="12" font-style="italic" fill="#1c1c1e">O</text>
+  <circle cx="520" cy="435" r="4" fill="#8d6e63"/>
+  <circle cx="520" cy="475" r="4" fill="#8d6e63"/>
+  <text x="532" y="433" font-size="12" font-style="italic" fill="#5f6368">S₁</text>
+  <text x="532" y="481" font-size="12" font-style="italic" fill="#5f6368">S₂</text>
+
+  <line x1="110" y1="455" x2="520" y2="435" stroke="#5f6368" stroke-width="1.6"/>
+  <line x1="110" y1="455" x2="520" y2="475" stroke="#5f6368" stroke-width="1.6"/>
+  <line x1="110" y1="455" x2="545" y2="415" stroke="#a8322b" stroke-width="1.4" stroke-dasharray="6 4"/>
+  <line x1="110" y1="455" x2="545" y2="495" stroke="#a8322b" stroke-width="1.4" stroke-dasharray="6 4"/>
+  <path d="M200,451 A90,90 0 0 1 200,459" fill="none" stroke="#a8322b" stroke-width="1.8"/>
+  <text x="210" y="446" font-size="13" font-style="italic" fill="#a8322b">α</text>
+  <text x="360" y="392" font-size="11.5" fill="#a8322b">虚线：允许的最大张角 θ_c = λ₀/b</text>
+
+  <text x="350" y="500" text-anchor="middle" font-size="12.5" fill="#1c1c1e">相干条件：α = d/l ≤ θ_c = λ₀/b　⇔　b/l ≤ λ₀/d</text>
+</svg>

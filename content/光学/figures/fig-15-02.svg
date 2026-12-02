@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 340" width="640" height="340">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="arr15h" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9aa3b2"/></marker>
+    <marker id="arr15i" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9aa3b2"/></marker>
+    <marker id="arr15j" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#a8322b"/></marker>
+  </defs>
+
+  <text x="320" y="26" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="14" fill="#1c1c1e">成像的矩阵条件：B = 0</text>
+  <text x="320" y="48" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="11.5" fill="#5f6368">各条光线在像面的高度 y′ = A·y 与入射角无关，故汇聚于同一点</text>
+
+  <line x1="40" y1="200" x2="612" y2="200" stroke="#9aa3b2" stroke-width="1" stroke-dasharray="6 4" marker-end="url(#arr15h)"/>
+
+  <line x1="80" y1="118" x2="80" y2="275" stroke="#c8ced9" stroke-width="1.2"/>
+  <line x1="580" y1="118" x2="580" y2="290" stroke="#c8ced9" stroke-width="1.2"/>
+  <path d="M340,130 Q358,200 340,275 Q322,200 340,130" fill="rgba(31,60,136,0.06)" stroke="#1f3c88" stroke-width="2"/>
+
+  <line x1="80" y1="150" x2="340" y2="150" stroke="#1f3c88" stroke-width="1.6"/>
+  <line x1="340" y1="150" x2="580" y2="246.2" stroke="#1f3c88" stroke-width="1.6"/>
+  <line x1="80" y1="150" x2="340" y2="200" stroke="#1f3c88" stroke-width="1.6"/>
+  <line x1="340" y1="200" x2="580" y2="246.2" stroke="#1f3c88" stroke-width="1.6"/>
+  <line x1="80" y1="150" x2="340" y2="246.2" stroke="#1f3c88" stroke-width="1.6"/>
+  <line x1="340" y1="246.2" x2="580" y2="246.2" stroke="#1f3c88" stroke-width="1.6"/>
+
+  <circle cx="80" cy="150" r="3.5" fill="#a8322b"/>
+  <circle cx="580" cy="246.2" r="3.5" fill="#a8322b"/>
+  <circle cx="215.2" cy="200" r="3" fill="#a8322b"/>
+  <circle cx="464.8" cy="200" r="3" fill="#a8322b"/>
+  <text x="205" y="220" text-anchor="end" font-family="Cambria Math, Times New Roman, serif" font-size="13" font-style="italic" fill="#a8322b">F</text>
+  <text x="474" y="220" font-family="Cambria Math, Times New Roman, serif" font-size="13" font-style="italic" fill="#a8322b">F′</text>
+
+  <line x1="80" y1="200" x2="80" y2="150" stroke="#a8322b" stroke-width="2" marker-end="url(#arr15j)"/>
+  <line x1="580" y1="200" x2="580" y2="246.2" stroke="#a8322b" stroke-width="2" marker-end="url(#arr15j)"/>
+  <text x="70" y="176" text-anchor="end" font-family="Cambria Math, Times New Roman, serif" font-size="13" font-style="italic" fill="#a8322b">y</text>
+  <text x="592" y="234" font-family="Cambria Math, Times New Roman, serif" font-size="13" font-style="italic" fill="#a8322b">y′</text>
+
+  <line x1="80" y1="300" x2="340" y2="300" stroke="#9aa3b2" stroke-width="1" marker-start="url(#arr15i)" marker-end="url(#arr15i)"/>
+  <line x1="340" y1="300" x2="580" y2="300" stroke="#9aa3b2" stroke-width="1" marker-start="url(#arr15i)" marker-end="url(#arr15i)"/>
+  <text x="210" y="293" text-anchor="middle" font-family="Cambria Math, Times New Roman, serif" font-size="14" font-style="italic" fill="#5f6368">s</text>
+  <text x="460" y="293" text-anchor="middle" font-family="Cambria Math, Times New Roman, serif" font-size="14" font-style="italic" fill="#5f6368">s′</text>
+
+  <text x="80" y="110" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="11.5" fill="#5f6368">物面</text>
+  <text x="580" y="110" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="11.5" fill="#5f6368">像面</text>
+  <text x="330" y="330" text-anchor="middle" font-family="Cambria Math, Times New Roman, serif" font-size="13" font-style="italic" fill="#5f6368">B = s + s′ − ss′/f = 0  ⟹  1/s + 1/s′ = 1/f</text>
+</svg>

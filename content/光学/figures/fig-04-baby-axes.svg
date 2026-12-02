@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 520" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif">
+  <!-- 背景 -->
+  <rect x="0" y="0" width="720" height="520" rx="16" fill="#FFFFFF"/>
+  <text x="28" y="40" font-size="20" font-weight="700" fill="#b06a00">x 方向与 z 方向垂直（夹角 90°）</text>
+  <text x="28" y="66" font-size="13" fill="#5f6368">波沿 z 往前跑，电场沿 x 横着抖；x、y、z 三轴两两垂直</text>
+
+  <!-- 左卡：x-z 坐标系 -->
+  <rect x="20" y="88" width="430" height="330" rx="12" fill="#f1f4fa"/>
+  <text x="40" y="120" font-size="15" font-weight="700" fill="#b06a00">x-z 平面：传播方向与振动方向</text>
+  <!-- z 轴 -->
+  <line x1="70" y1="330" x2="420" y2="330" stroke="#b06a00" stroke-width="3"/>
+  <path d="M420 330 l-13 -7 v14 z" fill="#b06a00"/>
+  <text x="388" y="360" font-size="13" fill="#b06a00">z：传播方向</text>
+  <!-- x 轴 -->
+  <line x1="110" y1="372" x2="110" y2="148" stroke="#1f3c88" stroke-width="3"/>
+  <path d="M110 148 l-7 13 h14 z" fill="#1f3c88"/>
+  <path d="M110 372 l-7 -13 h14 z" fill="#1f3c88"/>
+  <text x="124" y="166" font-size="13" fill="#1f3c88">x：振动方向（E 沿这来回指）</text>
+  <!-- 直角标记 -->
+  <path d="M110 330 l24 0 l0 -24" fill="none" stroke="#1c1c1e" stroke-width="1.8"/>
+  <text x="142" y="322" font-size="13" fill="#1c1c1e">90°</text>
+  <!-- 小波 -->
+  <path d="M170 330 C 186 303, 202 303, 218 330 S 250 357, 266 330 S 298 303, 314 330 S 346 357, 362 330"
+        fill="none" stroke="#1f3c88" stroke-width="2.2" opacity="0.85"/>
+  <text x="266" y="288" text-anchor="middle" font-size="12" fill="#5f6368">波沿 z 走，振动沿 x</text>
+
+  <!-- 右卡：三维轴 -->
+  <rect x="470" y="88" width="230" height="330" rx="12" fill="#f1f4fa"/>
+  <text x="490" y="120" font-size="14" font-weight="700" fill="#b06a00">完整三维：两两垂直</text>
+  <!-- y 轴（斜） -->
+  <line x1="585" y1="290" x2="525" y2="230" stroke="#5f6368" stroke-width="2.4"/>
+  <path d="M525 230 l5 12 l10 -7 z" fill="#5f6368"/>
+  <text x="506" y="226" font-size="12" fill="#5f6368">y</text>
+  <!-- z 轴 -->
+  <line x1="585" y1="290" x2="675" y2="290" stroke="#b06a00" stroke-width="2.8"/>
+  <path d="M675 290 l-12 -6 v12 z" fill="#b06a00"/>
+  <text x="678" y="294" font-size="12" fill="#b06a00">z</text>
+  <!-- x 轴 -->
+  <line x1="585" y1="290" x2="585" y2="170" stroke="#1f3c88" stroke-width="2.8"/>
+  <path d="M585 170 l-6 12 h12 z" fill="#1f3c88"/>
+  <text x="593" y="176" font-size="12" fill="#1f3c88">x</text>
+  <text x="585" y="320" text-anchor="middle" font-size="12" fill="#5f6368">原点 O</text>
+  <text x="585" y="356" text-anchor="middle" font-size="11.5" fill="#1c1c1e">x⊥y，y⊥z，x⊥z</text>
+  <text x="585" y="378" text-anchor="middle" font-size="11.5" fill="#1c1c1e">任意两轴夹角都是 90°</text>
+
+  <!-- 底部说明卡 -->
+  <rect x="20" y="436" width="680" height="60" rx="10" fill="#f1f4fa"/>
+  <text x="36" y="464" font-size="13" fill="#1c1c1e">把 z 轴摆到传播方向是我们自己的选择（为了式子简单）；换个方向传播时，把坐标系一起转过去即可。</text>
+  <text x="36" y="486" font-size="12.5" fill="#5f6368">生活类比：手上下甩绳（x），波沿绳子水平往前跑（z）——两个方向垂直。</text>
+</svg>

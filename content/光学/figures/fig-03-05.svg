@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 540" width="700" height="540" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif" role="img" aria-label="E与B同相与相差90度对比示意">
+  <rect width="700" height="540" rx="16" fill="#FFFFFF"/>
+
+  <!-- 面板1：同相 -->
+  <text x="26" y="44" fill="#b06a00" font-size="17" font-weight="700">① 同相：E 与 B 同时到峰、同时过零、同时反向</text>
+  <text x="26" y="66" fill="#1c1c1e" font-size="13">步调完全一致——就像两人齐步走，脚步同时落地</text>
+
+  <line x1="20" y1="130" x2="680" y2="130" stroke="rgba(255,255,255,.25)" stroke-width="1"/>
+  <line x1="20" y1="190" x2="680" y2="190" stroke="rgba(255,255,255,.25)" stroke-width="1"/>
+  <path d="M20 130 L32.5 158.3 L45 170 L57.5 158.3 L70 130 L82.5 101.7 L95 90 L107.5 101.7 L120 130 L132.5 158.3 L145 170 L157.5 158.3 L170 130 L182.5 101.7 L195 90 L207.5 101.7 L220 130 L232.5 158.3 L245 170 L257.5 158.3 L270 130 L282.5 101.7 L295 90 L307.5 101.7 L320 130 L332.5 158.3 L345 170 L357.5 158.3 L370 130 L382.5 101.7 L395 90 L407.5 101.7 L420 130 L432.5 158.3 L445 170 L457.5 158.3 L470 130 L482.5 101.7 L495 90 L507.5 101.7 L520 130 L532.5 158.3 L545 170 L557.5 158.3 L570 130 L582.5 101.7 L595 90 L607.5 101.7 L620 130" fill="none" stroke="#1f3c88" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M20 190 L32.5 218.3 L45 230 L57.5 218.3 L70 190 L82.5 161.7 L95 150 L107.5 161.7 L120 190 L132.5 218.3 L145 230 L157.5 218.3 L170 190 L182.5 161.7 L195 150 L207.5 161.7 L220 190 L232.5 218.3 L245 230 L257.5 218.3 L270 190 L282.5 161.7 L295 150 L307.5 161.7 L320 190 L332.5 218.3 L345 230 L357.5 218.3 L370 190 L382.5 161.7 L395 150 L407.5 161.7 L420 190 L432.5 218.3 L445 230 L457.5 218.3 L470 190 L482.5 161.7 L495 150 L507.5 161.7 L520 190 L532.5 218.3 L545 230 L557.5 218.3 L570 190 L582.5 161.7 L595 150 L607.5 161.7 L620 190" fill="none" stroke="#b06a00" stroke-width="2.4" stroke-linejoin="round"/>
+
+  <line x1="45" y1="106" x2="45" y2="252" stroke="#b06a00" stroke-width="1.6" stroke-dasharray="5 4"/>
+  <text x="52" y="248" fill="#b06a00" font-size="13">同时到最高点</text>
+  <line x1="70" y1="106" x2="70" y2="252" stroke="#5f6368" stroke-width="1.4" stroke-dasharray="4 4"/>
+  <text x="77" y="118" fill="#5f6368" font-size="13">同时过零</text>
+  <text x="20" y="116" fill="#1f3c88" font-size="13" font-weight="700">E</text>
+  <text x="20" y="176" fill="#b06a00" font-size="13" font-weight="700">B</text>
+
+  <line x1="26" y1="272" x2="674" y2="272" stroke="rgba(255,255,255,.12)" stroke-width="1"/>
+
+  <!-- 面板2：相差90° -->
+  <text x="26" y="304" fill="#b06a00" font-size="17" font-weight="700">② 相差 90°（反例）：一个到峰，另一个正好过零</text>
+  <text x="26" y="326" fill="#1c1c1e" font-size="13">如果是这种关系，E 和 B 永远不同步——行波里不是这样</text>
+
+  <line x1="20" y1="370" x2="680" y2="370" stroke="rgba(255,255,255,.25)" stroke-width="1"/>
+  <line x1="20" y1="430" x2="680" y2="430" stroke="rgba(255,255,255,.25)" stroke-width="1"/>
+  <path d="M20 370 L32.5 398.3 L45 410 L57.5 398.3 L70 370 L82.5 341.7 L95 330 L107.5 341.7 L120 370 L132.5 398.3 L145 410 L157.5 398.3 L170 370 L182.5 341.7 L195 330 L207.5 341.7 L220 370 L232.5 398.3 L245 410 L257.5 398.3 L270 370 L282.5 341.7 L295 330 L307.5 341.7 L320 370 L332.5 398.3 L345 410 L357.5 398.3 L370 370 L382.5 341.7 L395 330 L407.5 341.7 L420 370 L432.5 398.3 L445 410 L457.5 398.3 L470 370 L482.5 341.7 L495 330 L507.5 341.7 L520 370 L532.5 398.3 L545 410 L557.5 398.3 L570 370 L582.5 341.7 L595 330 L607.5 341.7 L620 370" fill="none" stroke="#1f3c88" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M20 470 L32.5 458.3 L45 430 L57.5 401.7 L70 390 L82.5 401.7 L95 430 L107.5 458.3 L120 470 L132.5 458.3 L145 430 L157.5 401.7 L170 390 L182.5 401.7 L195 430 L207.5 458.3 L220 470 L232.5 458.3 L245 430 L257.5 401.7 L270 390 L282.5 401.7 L295 430 L307.5 458.3 L320 470 L332.5 458.3 L345 430 L357.5 401.7 L370 390 L382.5 401.7 L395 430 L407.5 458.3 L420 470 L432.5 458.3 L445 430 L457.5 401.7 L470 390 L482.5 401.7 L495 430 L507.5 458.3 L520 470 L532.5 458.3 L545 430 L557.5 401.7 L570 390 L582.5 401.7 L595 430 L607.5 458.3 L620 470" fill="none" stroke="#b06a00" stroke-width="2.4" stroke-linejoin="round"/>
+
+  <line x1="45" y1="346" x2="45" y2="492" stroke="#b06a00" stroke-width="1.6" stroke-dasharray="5 4"/>
+  <text x="52" y="366" fill="#b06a00" font-size="13">E'到峰时，B'正好过零</text>
+  <line x1="70" y1="346" x2="70" y2="492" stroke="#5f6368" stroke-width="1.4" stroke-dasharray="4 4"/>
+  <text x="77" y="488" fill="#5f6368" font-size="13">E'过零时，B'到最低点</text>
+  <text x="20" y="356" fill="#1f3c88" font-size="13" font-weight="700">E'</text>
+  <text x="20" y="416" fill="#b06a00" font-size="13" font-weight="700">B'</text>
+
+  <text x="26" y="524" fill="#5f6368" font-size="12">示意：正弦波仅用于展示相位关系，非精确波形</text>
+</svg>

@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 620" width="700" height="620">
+  <rect x="0" y="0" width="700" height="620" rx="16" fill="#FFFFFF"/>
+  <text x="30" y="40" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="20" font-weight="bold" fill="#b06a00">五种典型腔型：镜子怎么摆，g 各是多少</text>
+  <text x="30" y="66" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="13" fill="#5f6368">判稳定的唯一依据是 g₁g₂；镜型只决定 g₁、g₂ 各取什么值</text>
+  <text x="40" y="134" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="bold" fill="#1c1c1e">平行平面腔</text>
+  <line x1="200" y1="130" x2="520" y2="130" stroke="#c9cdd6" stroke-width="1.2" stroke-dasharray="6 5"/>
+  <line x1="225" y1="102" x2="225" y2="158" stroke="#b06a00" stroke-width="6"/>
+  <line x1="495" y1="102" x2="495" y2="158" stroke="#b06a00" stroke-width="6"/>
+  <text x="540" y="112" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="11.5" fill="#5f6368">R₁ = R₂ = ∞</text>
+  <text x="540" y="131" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="11.5" fill="#5f6368">g₁ = 1，g₂ = 1</text>
+  <text x="540" y="150" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="11.5" fill="#1f3c88">g₁g₂ = 1 → 临界</text>
+  <text x="40" y="230" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="bold" fill="#1c1c1e">对称共焦腔</text>
+  <line x1="200" y1="226" x2="520" y2="226" stroke="#c9cdd6" stroke-width="1.2" stroke-dasharray="6 5"/>
+  <path d="M225,198 Q205,226 225,254" fill="none" stroke="#b06a00" stroke-width="6"/>
+  <path d="M495,198 Q515,226 495,254" fill="none" stroke="#b06a00" stroke-width="6"/>
+  <circle cx="215" cy="226" r="4" fill="#FFFFFF" stroke="#1f3c88" stroke-width="1.6"/>
+  <circle cx="505" cy="226" r="4" fill="#FFFFFF" stroke="#1f3c88" stroke-width="1.6"/>
+  <text x="205" y="230" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="10.5" text-anchor="end" fill="#1f3c88">C₂</text>
+  <text x="515" y="230" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="10.5" fill="#1f3c88">C₁</text>
+  <circle cx="360" cy="226" r="4.5" fill="#1f3c88"/>
+  <text x="370" y="222" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="10.5" fill="#1f3c88">F 两焦点重合</text>
+  <text x="540" y="208" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="11.5" fill="#5f6368">R₁ = R₂ = L</text>
+  <text x="540" y="227" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="11.5" fill="#5f6368">g₁ = 0，g₂ = 0</text>
+  <text x="540" y="246" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="11.5" fill="#1f3c88">g₁g₂ = 0 → 临界</text>
+  <text x="40" y="326" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="bold" fill="#1c1c1e">对称共心腔</text>
+  <line x1="200" y1="322" x2="520" y2="322" stroke="#c9cdd6" stroke-width="1.2" stroke-dasharray="6 5"/>
+  <path d="M225,294 Q185,322 225,350" fill="none" stroke="#b06a00" stroke-width="6"/>
+  <path d="M495,294 Q535,322 495,350" fill="none" stroke="#b06a00" stroke-width="6"/>
+  <circle cx="360" cy="322" r="4.5" fill="#1f3c88"/>
+  <text x="370" y="318" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="10.5" fill="#1f3c88">C₁、C₂ 同在中心</text>
+  <text x="540" y="304" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="11.5" fill="#5f6368">R₁ = R₂ = L/2</text>
+  <text x="540" y="323" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="11.5" fill="#5f6368">g₁ = −1，g₂ = −1</text>
+  <text x="540" y="342" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="11.5" fill="#1f3c88">g₁g₂ = 1 → 临界</text>
+  <text x="40" y="422" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="bold" fill="#1c1c1e">平凹腔</text>
+  <line x1="200" y1="418" x2="520" y2="418" stroke="#c9cdd6" stroke-width="1.2" stroke-dasharray="6 5"/>
+  <line x1="225" y1="390" x2="225" y2="446" stroke="#b06a00" stroke-width="6"/>
+  <path d="M495,390 Q505,418 495,446" fill="none" stroke="#b06a00" stroke-width="6"/>
+  <text x="236" y="439" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="10.5" fill="#5f6368">C₂ 在左侧腔外</text>
+  <text x="540" y="400" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="11.5" fill="#5f6368">R₁ = ∞，R₂ = 2L</text>
+  <text x="540" y="419" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="11.5" fill="#5f6368">g₁ = 1，g₂ = 0.5</text>
+  <text x="540" y="438" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="11.5" fill="#1f3c88">g₁g₂ = 0.5 → 稳定</text>
+  <text x="40" y="518" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="bold" fill="#1c1c1e">半共心腔</text>
+  <line x1="200" y1="514" x2="520" y2="514" stroke="#c9cdd6" stroke-width="1.2" stroke-dasharray="6 5"/>
+  <line x1="225" y1="486" x2="225" y2="542" stroke="#b06a00" stroke-width="6"/>
+  <path d="M495,486 Q515,514 495,542" fill="none" stroke="#b06a00" stroke-width="6"/>
+  <circle cx="225" cy="514" r="4.5" fill="#1f3c88"/>
+  <text x="234" y="530" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="10.5" fill="#1f3c88">C₂ 落在平面镜上</text>
+  <text x="540" y="496" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="11.5" fill="#5f6368">R₁ = ∞，R₂ = L</text>
+  <text x="540" y="515" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="11.5" fill="#5f6368">g₁ = 1，g₂ = 0</text>
+  <text x="540" y="534" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="11.5" fill="#1f3c88">g₁g₂ = 0 → 临界</text>
+  <text x="30" y="586" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="11.5" fill="#5f6368">灰虚线 = 腔轴；金线 = 镜面；实心蓝点 = 焦点或重合的曲率中心；空心圈 = 共焦腔两片镜各自的曲率中心（各落在对面镜顶点）。镜面弯曲为看清已夸张放大</text>
+</svg>

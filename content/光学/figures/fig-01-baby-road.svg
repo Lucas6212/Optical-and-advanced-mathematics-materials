@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 520" font-family="'Segoe UI','Microsoft YaHei','PingFang SC',sans-serif">
+  <rect width="700" height="520" rx="16" fill="#FFFFFF"/>
+  <text x="350" y="40" text-anchor="middle" font-size="22" font-weight="bold" fill="#b06a00">90 天学习路线：先打地基，再攻重点</text>
+  <text x="350" y="66" text-anchor="middle" font-size="14" fill="#5f6368">每天 2–3 小时、一天不断；光学是链式学科，断三天直觉就散</text>
+
+  <!-- 轴线 -->
+  <line x1="150" y1="96" x2="150" y2="470" stroke="#1f3c88" stroke-width="4"/>
+
+  <!-- 阶段 1 -->
+  <circle cx="150" cy="116" r="8" fill="#b06a00"/>
+  <rect x="185" y="92" width="470" height="46" rx="12" fill="#f1f4fa"/>
+  <text x="200" y="112" font-size="15" font-weight="bold" fill="#b06a00">第 1–12 天 · 打地基</text>
+  <text x="200" y="132" font-size="13" fill="#1c1c1e">第 0/2/3/4/5 章：能手写波动方程推导链，能算菲涅耳反射率</text>
+
+  <!-- 阶段 2 -->
+  <circle cx="150" cy="176" r="8" fill="#1f3c88"/>
+  <rect x="185" y="152" width="470" height="46" rx="12" fill="#f1f4fa"/>
+  <text x="200" y="172" font-size="15" font-weight="bold" fill="#1f3c88">第 13–32 天 · 攻干涉</text>
+  <text x="200" y="192" font-size="13" fill="#1c1c1e">第 6–9 章：能推双缝条纹间距、牛顿环半径、F-P 精细度</text>
+
+  <!-- 阶段 3 -->
+  <circle cx="150" cy="236" r="8" fill="#1f3c88"/>
+  <rect x="185" y="212" width="470" height="46" rx="12" fill="#f1f4fa"/>
+  <text x="200" y="232" font-size="15" font-weight="bold" fill="#1f3c88">第 33–48 天 · 攻衍射</text>
+  <text x="200" y="252" font-size="13" fill="#1c1c1e">第 10–12 章：能画单缝强度曲线标暗纹，能算光栅缺级</text>
+
+  <!-- 阶段 4 -->
+  <circle cx="150" cy="296" r="8" fill="#1f3c88"/>
+  <rect x="185" y="272" width="470" height="46" rx="12" fill="#f1f4fa"/>
+  <text x="200" y="292" font-size="15" font-weight="bold" fill="#1f3c88">第 49–55 天 · 偏振</text>
+  <text x="200" y="312" font-size="13" fill="#1c1c1e">第 13 章：能完成琼斯矩阵乘法，会算波片厚度</text>
+
+  <!-- 阶段 5 -->
+  <circle cx="150" cy="356" r="8" fill="#b06a00"/>
+  <rect x="185" y="332" width="470" height="46" rx="12" fill="#f1f4fa"/>
+  <text x="200" y="352" font-size="15" font-weight="bold" fill="#b06a00">第 56–68 天 · 激光上</text>
+  <text x="200" y="372" font-size="13" fill="#1c1c1e">第 14–16 章：能画三/四能级图，会算束腰与腔稳定条件</text>
+
+  <!-- 阶段 6 -->
+  <circle cx="150" cy="416" r="8" fill="#b06a00"/>
+  <rect x="185" y="392" width="470" height="46" rx="12" fill="#f1f4fa"/>
+  <text x="200" y="412" font-size="15" font-weight="bold" fill="#b06a00">第 69–78 天 · 激光下</text>
+  <text x="200" y="432" font-size="13" fill="#1c1c1e">第 17–18 章：能默写速率方程，会算阈值与输出功率</text>
+
+  <!-- 阶段 7 -->
+  <circle cx="150" cy="476" r="8" fill="#b06a00"/>
+  <rect x="185" y="452" width="470" height="46" rx="12" fill="#f1f4fa"/>
+  <text x="200" y="472" font-size="15" font-weight="bold" fill="#b06a00">第 79–90 天 · 套卷</text>
+  <text x="200" y="492" font-size="13" fill="#1c1c1e">附录模拟卷 + 历年真题：3 小时完成，步骤规范、量纲正确</text>
+</svg>

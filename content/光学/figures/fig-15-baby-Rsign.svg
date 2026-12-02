@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 520" width="720" height="520" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif" role="img" aria-label="曲率半径 R 的正负：等相位面往外扩还是往里收">
+  <defs>
+    <marker id="ar15b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#1f3c88"/>
+    </marker>
+    <marker id="ar15a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#b06a00"/>
+    </marker>
+  </defs>
+  <rect width="720" height="520" rx="16" fill="#FFFFFF"/>
+
+  <text x="30" y="42" fill="#b06a00" font-size="18" font-weight="700">曲率半径 R 的符号：看等相位面往哪边弯</text>
+  <text x="30" y="66" fill="#1c1c1e" font-size="12.5">光沿 +z 向右传播；R 的正负由曲率中心落在波前上游还是下游决定</text>
+
+  <!-- 左：R 大于 0 -->
+  <rect x="20" y="88" width="336" height="306" rx="14" fill="#f1f4fa"/>
+  <text x="44" y="122" fill="#1f3c88" font-size="15" font-weight="700">R 大于 0：往外扩（发散）</text>
+
+  <line x1="48" y1="262" x2="330" y2="262" stroke="#c9d2e6" stroke-width="1.2" stroke-dasharray="6 5"/>
+  <text x="332" y="278" fill="#5f6368" font-size="11">z</text>
+
+  <!-- 光线 -->
+  <line x1="98" y1="252" x2="330" y2="200" stroke="#1f3c88" stroke-width="1.6" marker-end="url(#ar15b)"/>
+  <line x1="98" y1="272" x2="330" y2="324" stroke="#1f3c88" stroke-width="1.6" marker-end="url(#ar15b)"/>
+
+  <!-- 等相位面：凸向 +z，球心在左 -->
+  <path d="M198 173 A138 138 0 0 1 198 351" fill="none" stroke="#b06a00" stroke-width="3.2"/>
+  <text x="238" y="180" fill="#b06a00" font-size="11.5">等相位面</text>
+
+  <!-- 曲率中心与 R -->
+  <circle cx="92" cy="262" r="4" fill="#a8322b"/>
+  <text x="80" y="246" fill="#a8322b" font-size="12.5" font-weight="700">C</text>
+  <line x1="228" y1="262" x2="102" y2="262" stroke="#b06a00" stroke-width="2" marker-end="url(#ar15a)"/>
+  <text x="162" y="252" text-anchor="middle" fill="#b06a00" font-size="13" font-weight="700">R</text>
+
+  <text x="44" y="378" fill="#1c1c1e" font-size="11.5">波前凸向 +z，球心 C 在波前上游，R 取正</text>
+
+  <!-- 右：R 为负 -->
+  <rect x="364" y="88" width="336" height="306" rx="14" fill="#f1f4fa"/>
+  <text x="388" y="122" fill="#1f3c88" font-size="15" font-weight="700">R 为负：往里收（会聚）</text>
+
+  <line x1="392" y1="262" x2="676" y2="262" stroke="#c9d2e6" stroke-width="1.2" stroke-dasharray="6 5"/>
+  <text x="678" y="278" fill="#5f6368" font-size="11">z</text>
+
+  <!-- 光线：向球心收 -->
+  <line x1="396" y1="184" x2="606" y2="252" stroke="#1f3c88" stroke-width="1.6" marker-end="url(#ar15b)"/>
+  <line x1="396" y1="340" x2="606" y2="272" stroke="#1f3c88" stroke-width="1.6" marker-end="url(#ar15b)"/>
+
+  <!-- 等相位面：凹向 +z，球心在右 -->
+  <path d="M506 351 A138 138 0 0 1 506 173" fill="none" stroke="#b06a00" stroke-width="3.2"/>
+  <text x="430" y="180" fill="#b06a00" font-size="11.5">等相位面</text>
+
+  <!-- 曲率中心与 R -->
+  <circle cx="612" cy="262" r="4" fill="#a8322b"/>
+  <text x="622" y="246" fill="#a8322b" font-size="12.5" font-weight="700">C</text>
+  <line x1="476" y1="262" x2="602" y2="262" stroke="#b06a00" stroke-width="2" marker-end="url(#ar15a)"/>
+  <text x="540" y="252" text-anchor="middle" fill="#b06a00" font-size="13" font-weight="700">R</text>
+
+  <text x="388" y="378" fill="#1c1c1e" font-size="11.5">波前凹向 +z，球心 C 在波前下游，R 取负</text>
+
+  <!-- 底部约定条 -->
+  <rect x="20" y="412" width="680" height="72" rx="14" fill="#f1f4fa"/>
+  <text x="40" y="440" fill="#1c1c1e" font-size="12.5">约定：R 大于 0 表示等相位面朝 +z 外凸（光束在扩，球心在上游）；R 为负表示内凹（光束在收，球心在下游）。</text>
+  <text x="40" y="466" fill="#5f6368" font-size="12.5">R 为无穷大即平面（束腰处）；往前走依次是：无穷大 → 2z_R（最弯）→ 约等于 z（远场）。</text>
+</svg>

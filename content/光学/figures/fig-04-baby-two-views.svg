@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 560" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif">
+  <!-- 背景 -->
+  <rect x="0" y="0" width="720" height="560" rx="16" fill="#FFFFFF"/>
+  <text x="28" y="40" font-size="20" font-weight="700" fill="#b06a00">同一列波，两种“切法”</text>
+  <text x="28" y="66" font-size="13" fill="#5f6368">波沿 z 方向往前走，但每个点自己不往前走——它只在原地上下抖</text>
+
+  <!-- 左卡：固定 z -->
+  <rect x="20" y="88" width="330" height="300" rx="12" fill="#f1f4fa"/>
+  <text x="36" y="118" font-size="15" font-weight="700" fill="#1f3c88">① 固定 z：盯住绳子上一个珠子</text>
+  <text x="36" y="140" font-size="12" fill="#5f6368">只让时间 t 走 → 看它随时间怎么动（E-t 图）</text>
+
+  <!-- 珠子上下振动 -->
+  <line x1="60" y1="158" x2="60" y2="200" stroke="#b06a00" stroke-width="2"/>
+  <path d="M60 154 l-6 10 h12 z" fill="#b06a00"/>
+  <path d="M60 204 l-6 -10 h12 z" fill="#b06a00"/>
+  <circle cx="60" cy="179" r="8" fill="#b06a00"/>
+  <text x="76" y="183" font-size="12" fill="#b06a00">珠子原地上下抖</text>
+
+  <!-- 坐标轴 -->
+  <line x1="50" y1="300" x2="332" y2="300" stroke="rgba(255,255,255,.35)" stroke-width="1.5"/>
+  <line x1="50" y1="212" x2="50" y2="352" stroke="rgba(255,255,255,.35)" stroke-width="1.5"/>
+  <text x="330" y="318" font-size="12" fill="#5f6368" text-anchor="end">t（时间）→</text>
+  <text x="58" y="216" font-size="12" fill="#5f6368">E</text>
+  <!-- E-t 振荡曲线 -->
+  <path d="M50 300 C 70 255, 90 255, 120 300 S 170 345, 190 300 S 230 255, 260 300 S 310 345, 330 300"
+        fill="none" stroke="#1f3c88" stroke-width="2.8"/>
+  <text x="185" y="374" font-size="12" fill="#1f3c88" text-anchor="middle">这个点在原地来回振荡（振动）</text>
+
+  <!-- 右卡：固定 t -->
+  <rect x="370" y="88" width="330" height="300" rx="12" fill="#f1f4fa"/>
+  <text x="386" y="118" font-size="15" font-weight="700" fill="#b06a00">② 固定 t：在某一刻拍张照片</text>
+  <text x="386" y="140" font-size="12" fill="#5f6368">时间停住，只看位置 z → 看沿途形状（E-z 图）</text>
+
+  <!-- 相机图标 -->
+  <g transform="translate(400,156)">
+    <rect x="0" y="0" width="30" height="22" rx="4" fill="none" stroke="#b06a00" stroke-width="1.8"/>
+    <circle cx="15" cy="11" r="6" fill="none" stroke="#b06a00" stroke-width="1.8"/>
+  </g>
+  <text x="440" y="172" font-size="12" fill="#b06a00">咔嚓！时间冻结</text>
+
+  <!-- 坐标轴 -->
+  <line x1="400" y1="300" x2="682" y2="300" stroke="rgba(255,255,255,.35)" stroke-width="1.5"/>
+  <line x1="400" y1="212" x2="400" y2="352" stroke="rgba(255,255,255,.35)" stroke-width="1.5"/>
+  <text x="680" y="318" font-size="12" fill="#5f6368" text-anchor="end">z（位置）→</text>
+  <text x="408" y="216" font-size="12" fill="#5f6368">E</text>
+  <!-- E-z 波浪曲线 -->
+  <path d="M400 300 C 420 255, 440 255, 470 300 S 520 345, 540 300 S 580 255, 610 300 S 660 345, 680 300"
+        fill="none" stroke="#b06a00" stroke-width="2.8"/>
+  <text x="535" y="374" font-size="12" fill="#b06a00" text-anchor="middle">这一瞬间沿途是一条波浪线（波形）</text>
+
+  <!-- 底部说明卡 -->
+  <rect x="20" y="404" width="680" height="130" rx="10" fill="#f1f4fa"/>
+  <text x="36" y="436" font-size="14" font-weight="700" fill="#b06a00">两张图为什么长得几乎一样？</text>
+  <text x="36" y="464" font-size="13" fill="#1c1c1e">它们是同一列波的两个“切片”：左图问“这一个点在不同时刻多高”，</text>
+  <text x="36" y="488" font-size="13" fill="#1c1c1e">右图问“这一个时刻不同位置多高”。固定 z 时 E 只随 t 变，</text>
+  <text x="36" y="512" font-size="13" fill="#1c1c1e">固定 t 时 E 只随 z 变——对应公式里每次只让一个字母动。</text>
+</svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 520" width="720" height="520" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif" role="img" aria-label="焦面判据：系统矩阵的 A 元素为零时同一方向的光聚成一点、不同方向落到不同位置">
+  <rect width="720" height="520" rx="16" fill="#FFFFFF"/>
+  <defs>
+    <marker id="ar15h" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#1f3c88"/>
+    </marker>
+    <marker id="ar15up" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#5f6368"/>
+    </marker>
+  </defs>
+  <text x="30" y="42" font-size="18" font-weight="700" fill="#b06a00">焦面：为什么是 A = 0</text>
+  <text x="30" y="70" font-size="12.5" fill="#1c1c1e">入射位置 y 不同、方向相同（蓝）→ 焦面上同一点 F；方向换一个（琥珀）→ 落点平移到 G</text>
+  <line x1="46.0" y1="185.0" x2="690.0" y2="185.0" stroke="#c9d2e6" stroke-width="1.1" stroke-dasharray="6 4"/>
+  <text x="678" y="166" font-size="11" fill="#5f6368" text-anchor="end" font-weight="400">光轴</text>
+  <line x1="510.0" y1="120.0" x2="510.0" y2="300.0" stroke="#0f766e" stroke-width="1.8"/>
+  <text x="510" y="318" font-size="11.5" fill="#0f766e" text-anchor="middle" font-weight="400">焦面</text>
+  <path d="M360.0,113.0 Q369.0,185.0 360.0,257.0" fill="none" stroke="#1f3c88" stroke-width="2"/>
+  <path d="M360.0,113.0 Q351.0,185.0 360.0,257.0" fill="none" stroke="#1f3c88" stroke-width="2"/>
+  <text x="360" y="104" font-size="11" fill="#5f6368" text-anchor="middle" font-weight="400">薄透镜</text>
+  <text x="46" y="116" font-size="11" fill="#1f3c88" text-anchor="start" font-weight="700">同一方向（θ = 0）</text>
+  <line x1="70.0" y1="130.0" x2="360.0" y2="130.0" stroke="#1f3c88" stroke-width="1.7"/>
+  <line x1="360.0" y1="130.0" x2="510.0" y2="185.0" stroke="#1f3c88" stroke-width="1.7" marker-start="url(#ar15h)" marker-end="url(#ar15h)"/>
+  <line x1="70.0" y1="185.0" x2="360.0" y2="185.0" stroke="#1f3c88" stroke-width="1.7"/>
+  <line x1="360.0" y1="185.0" x2="510.0" y2="185.0" stroke="#1f3c88" stroke-width="1.7" marker-start="url(#ar15h)" marker-end="url(#ar15h)"/>
+  <line x1="70.0" y1="240.0" x2="360.0" y2="240.0" stroke="#1f3c88" stroke-width="1.7"/>
+  <line x1="360.0" y1="240.0" x2="510.0" y2="185.0" stroke="#1f3c88" stroke-width="1.7" marker-start="url(#ar15h)" marker-end="url(#ar15h)"/>
+  <text x="200" y="88" font-size="11" fill="#b06a00" text-anchor="start" font-weight="700">另一方向（θ ≠ 0）</text>
+  <line x1="200.0" y1="107.3" x2="360.0" y2="150.0" stroke="#b06a00" stroke-width="1.6"/>
+  <line x1="360.0" y1="150.0" x2="510.0" y2="225.0" stroke="#b06a00" stroke-width="1.6" marker-start="url(#ar15h)" marker-end="url(#ar15h)"/>
+  <line x1="200.0" y1="162.3" x2="360.0" y2="205.0" stroke="#b06a00" stroke-width="1.6"/>
+  <line x1="360.0" y1="205.0" x2="510.0" y2="225.0" stroke="#b06a00" stroke-width="1.6" marker-start="url(#ar15h)" marker-end="url(#ar15h)"/>
+  <circle cx="510.0" cy="185.0" r="3.6" fill="#b06a00"/>
+  <text x="520" y="179" font-size="12.5" fill="#b06a00" text-anchor="start" font-weight="700">F</text>
+  <circle cx="510.0" cy="225.0" r="3.6" fill="#a8322b"/>
+  <text x="520" y="241" font-size="12.5" fill="#a8322b" text-anchor="start" font-weight="700">G</text>
+  <line x1="556.0" y1="185.0" x2="556.0" y2="225.0" stroke="#a8322b" stroke-width="1.3"/>
+  <text x="568" y="209.0" font-size="11" fill="#a8322b" text-anchor="start" font-weight="400">落点平移 B·θ</text>
+  <line x1="360.0" y1="330.0" x2="510.0" y2="330.0" stroke="#5f6368" stroke-width="1.2" marker-start="url(#ar15up)" marker-end="url(#ar15up)"/>
+  <text x="435.0" y="324" font-size="12.5" fill="#5f6368" text-anchor="middle" font-weight="700">f</text>
+  <rect x="46" y="400" width="628" height="100" rx="14" fill="#f1f4fa"/>
+  <text x="64" y="428" font-size="12.5" fill="#1c1c1e" text-anchor="start" font-weight="400">A = 0 → y′ = B θ：出射高度只由入射方向决定，与入射位置 y 无关</text>
+  <text x="64" y="454" font-size="12" fill="#1c1c1e" text-anchor="start" font-weight="400">同一方向的光全部聚到焦面上同一点（F）；方向变了，落点就平移（G）——这就是焦面，也叫傅里叶变换面</text>
+  <text x="64" y="480" font-size="11.5" fill="#5f6368" text-anchor="start" font-weight="400">对照：B = 0 是"位置 → 位置"（物点 → 像点，见上一张图）；A = 0 是"方向 → 位置"（频谱面）</text>
+</svg>

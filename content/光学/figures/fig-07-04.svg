@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" width="640" height="380">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="arr07e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9aa3b2"/></marker>
+    <marker id="arr07f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#a8322b"/></marker>
+  </defs>
+
+  <text x="320" y="30" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="14" fill="#1c1c1e">洛埃镜：直射光与反射光干涉（反射光有半波损失）</text>
+
+  <line x1="110" y1="270" x2="520" y2="270" stroke="#8d6e63" stroke-width="3"/>
+  <line x1="120" y1="272" x2="112" y2="282" stroke="#c4b4a8" stroke-width="1"/>
+  <line x1="154" y1="272" x2="146" y2="282" stroke="#c4b4a8" stroke-width="1"/>
+  <line x1="188" y1="272" x2="180" y2="282" stroke="#c4b4a8" stroke-width="1"/>
+  <line x1="222" y1="272" x2="214" y2="282" stroke="#c4b4a8" stroke-width="1"/>
+  <line x1="256" y1="272" x2="248" y2="282" stroke="#c4b4a8" stroke-width="1"/>
+  <line x1="290" y1="272" x2="282" y2="282" stroke="#c4b4a8" stroke-width="1"/>
+  <line x1="324" y1="272" x2="316" y2="282" stroke="#c4b4a8" stroke-width="1"/>
+  <line x1="358" y1="272" x2="350" y2="282" stroke="#c4b4a8" stroke-width="1"/>
+  <line x1="392" y1="272" x2="384" y2="282" stroke="#c4b4a8" stroke-width="1"/>
+  <line x1="426" y1="272" x2="418" y2="282" stroke="#c4b4a8" stroke-width="1"/>
+  <line x1="460" y1="272" x2="452" y2="282" stroke="#c4b4a8" stroke-width="1"/>
+  <line x1="494" y1="272" x2="486" y2="282" stroke="#c4b4a8" stroke-width="1"/>
+  <text x="510" y="262" text-anchor="end" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="12" fill="#8d6e63">平面镜</text>
+
+  <line x1="150" y1="340" x2="560" y2="150" stroke="#d8b0b0" stroke-width="1.2" stroke-dasharray="5 4"/>
+
+  <line x1="150" y1="200" x2="301" y2="270" stroke="#1f3c88" stroke-width="1.6"/>
+  <line x1="301" y1="270" x2="560" y2="150" stroke="#1f3c88" stroke-width="1.6"/>
+  <line x1="150" y1="200" x2="560" y2="150" stroke="#1f3c88" stroke-width="1.6"/>
+
+  <circle cx="150" cy="200" r="4.5" fill="#a8322b"/>
+  <text x="150" y="188" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="12" fill="#a8322b">S 实光源</text>
+  <circle cx="150" cy="340" r="4.5" fill="none" stroke="#a8322b" stroke-width="1.6"/>
+  <text x="150" y="364" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="12" fill="#a8322b">S′ 虚光源</text>
+  <circle cx="301" cy="270" r="3.5" fill="#a8322b"/>
+  <text x="301" y="258" text-anchor="middle" font-family="Cambria Math, Times New Roman, serif" font-size="13" font-style="italic" fill="#a8322b">M</text>
+
+  <line x1="125" y1="200" x2="125" y2="270" stroke="#9aa3b2" stroke-width="1" marker-start="url(#arr07e)" marker-end="url(#arr07e)"/>
+  <text x="117" y="240" text-anchor="end" font-family="Cambria Math, Times New Roman, serif" font-size="14" font-style="italic" fill="#5f6368">h</text>
+
+  <line x1="150" y1="96" x2="560" y2="96" stroke="#9aa3b2" stroke-width="1" marker-start="url(#arr07e)" marker-end="url(#arr07e)"/>
+  <text x="355" y="90" text-anchor="middle" font-family="Cambria Math, Times New Roman, serif" font-size="14" font-style="italic" fill="#5f6368">D</text>
+
+  <line x1="560" y1="80" x2="560" y2="312" stroke="#5f6368" stroke-width="2"/>
+  <text x="578" y="76" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="12" fill="#5f6368">屏</text>
+  <circle cx="560" cy="150" r="3.5" fill="#a8322b"/>
+  <text x="568" y="144" font-family="Cambria Math, Times New Roman, serif" font-size="14" font-style="italic" fill="#a8322b">P</text>
+
+  <line x1="352" y1="330" x2="306" y2="276" stroke="#a8322b" stroke-width="1"/>
+  <text x="358" y="334" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="12" fill="#a8322b">M 处反射：半波损失，附加相位 π</text>
+  <text x="60" y="240" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="11.5" fill="#5f6368">d = 2h</text>
+</svg>

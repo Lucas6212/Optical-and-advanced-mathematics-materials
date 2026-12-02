@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" width="640" height="380">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="arr08c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f3c88"/></marker>
+    <marker id="arr08d" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5f6368"/></marker>
+  </defs>
+
+  <text x="180" y="30" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="13" fill="#1c1c1e">平行平板：同一倾角的光互相干涉</text>
+
+  <rect x="30" y="150" width="300" height="60" fill="rgba(141,110,99,0.10)"/>
+  <line x1="30" y1="150" x2="330" y2="150" stroke="#8d6e63" stroke-width="2"/>
+  <line x1="30" y1="210" x2="330" y2="210" stroke="#8d6e63" stroke-width="2"/>
+
+  <line x1="138" y1="95" x2="138" y2="215" stroke="#9aa3b2" stroke-width="1" stroke-dasharray="6 4"/>
+
+  <line x1="80" y1="50" x2="138" y2="150" stroke="#1f3c88" stroke-width="1.8" marker-end="url(#arr08c)"/>
+  <line x1="138" y1="150" x2="196" y2="50" stroke="#1f3c88" stroke-width="1.8" marker-end="url(#arr08c)"/>
+  <text x="203" y="62" font-family="Cambria Math, Times New Roman, serif" font-size="14" font-style="italic" fill="#1f3c88">1</text>
+
+  <line x1="138" y1="150" x2="159" y2="210" stroke="#1f3c88" stroke-width="1.8" marker-end="url(#arr08c)"/>
+  <line x1="159" y1="210" x2="180" y2="150" stroke="#1f3c88" stroke-width="1.8" marker-end="url(#arr08c)"/>
+  <line x1="180" y1="150" x2="238" y2="50" stroke="#1f3c88" stroke-width="1.8" marker-end="url(#arr08c)"/>
+  <text x="245" y="62" font-family="Cambria Math, Times New Roman, serif" font-size="14" font-style="italic" fill="#1f3c88">2</text>
+
+  <path d="M121,120.6 A34,34 0 0 1 138,116" fill="none" stroke="#a8322b" stroke-width="1.2"/>
+  <text x="121" y="107" font-family="Cambria Math, Times New Roman, serif" font-size="14" font-style="italic" fill="#a8322b" text-anchor="middle">θ₁</text>
+
+  <path d="M159,182 A28,28 0 0 1 168.3,183.6" fill="none" stroke="#a8322b" stroke-width="1.2"/>
+  <text x="164" y="169" font-family="Cambria Math, Times New Roman, serif" font-size="14" font-style="italic" fill="#a8322b" text-anchor="middle">θ₂</text>
+
+  <line x1="306" y1="150" x2="306" y2="210" stroke="#5f6368" stroke-width="1" marker-start="url(#arr08d)" marker-end="url(#arr08d)"/>
+  <text x="315" y="186" font-family="Cambria Math, Times New Roman, serif" font-size="13" font-style="italic" fill="#5f6368">d</text>
+  <text x="120" y="201" font-family="Cambria Math, Times New Roman, serif" font-size="13" font-style="italic" fill="#8d6e63">n</text>
+
+  <text x="180" y="252" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="12.5" fill="#1c1c1e">Δ = 2nd cosθ₂ 只由倾角 θ₁ 决定</text>
+  <text x="180" y="276" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="12.5" fill="#5f6368">同一倾角 ⟹ 同一光程差 ⟹ 同一条纹</text>
+
+  <line x1="334" y1="180" x2="352" y2="180" stroke="#5f6368" stroke-width="1.4" marker-end="url(#arr08d)"/>
+  <text x="343" y="168" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="11" fill="#5f6368">会聚</text>
+
+  <rect x="356" y="45" width="270" height="307" fill="none" stroke="#9aa3b2" stroke-width="1" stroke-dasharray="6 4"/>
+  <text x="491" y="68" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="12.5" fill="#1c1c1e">焦面：同一圆环 = 同一倾角 θ</text>
+
+  <g fill="none" stroke="#1f3c88" stroke-width="1.7">
+    <circle cx="491" cy="190" r="22"/>
+    <circle cx="491" cy="190" r="31"/>
+    <circle cx="491" cy="190" r="38"/>
+    <circle cx="491" cy="190" r="44"/>
+    <circle cx="491" cy="190" r="49"/>
+    <circle cx="491" cy="190" r="54"/>
+    <circle cx="491" cy="190" r="58"/>
+  </g>
+  <line x1="491" y1="190" x2="534" y2="190" stroke="#a8322b" stroke-width="1.3" marker-end="url(#arr08d)"/>
+  <text x="512" y="182" font-family="Cambria Math, Times New Roman, serif" font-size="13" font-style="italic" fill="#a8322b" text-anchor="middle">r</text>
+  <circle cx="491" cy="190" r="2.5" fill="#a8322b"/>
+
+  <text x="491" y="340" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="12.5" fill="#5f6368">由内向外：θ 增大 → Δ 减小 → 环越挤越密</text>
+</svg>

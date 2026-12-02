@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 520" width="700" height="520" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif" role="img" aria-label="三张基本矩阵与倒着乘">
+  <defs>
+    <marker id="m15g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#b06a00"/>
+    </marker>
+    <marker id="m15b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#1f3c88"/>
+    </marker>
+  </defs>
+  <rect width="700" height="520" rx="16" fill="#FFFFFF"/>
+
+  <text x="28" y="38" fill="#b06a00" font-size="18" font-weight="700">三张基本矩阵与“倒着乘”</text>
+  <text x="28" y="62" fill="#1c1c1e" font-size="13">同一张 2×2 表：右上管高度、左下掰角度；总矩阵与光路顺序相反</text>
+
+  <!-- 卡1 自由空间 -->
+  <rect x="20" y="84" width="215" height="212" rx="14" fill="#f1f4fa"/>
+  <text x="127" y="110" text-anchor="middle" fill="#1c1c1e" font-size="14" font-weight="700">① 自由空间 T(d)</text>
+  <path d="M96 128 L86 128 L86 182 L96 182" fill="none" stroke="#1f3c88" stroke-width="1.8"/>
+  <path d="M158 128 L168 128 L168 182 L158 182" fill="none" stroke="#1f3c88" stroke-width="1.8"/>
+  <text x="106" y="148" fill="#1c1c1e" font-size="16">1</text>
+  <text x="140" y="148" fill="#b06a00" font-size="16" font-weight="700">d</text>
+  <text x="106" y="176" fill="#1c1c1e" font-size="16">0</text>
+  <text x="140" y="176" fill="#1c1c1e" font-size="16">1</text>
+  <text x="127" y="212" text-anchor="middle" fill="#5f6368" font-size="11.5">右上 d：高度被角度带跑</text>
+  <text x="127" y="232" text-anchor="middle" fill="#5f6368" font-size="11.5">左下 0：走路不拐弯</text>
+  <text x="127" y="262" text-anchor="middle" fill="#1f3c88" font-size="12">y₂ = y₁ + d·θ₁</text>
+  <text x="127" y="282" text-anchor="middle" fill="#5f6368" font-size="11.5">det = 1</text>
+
+  <!-- 卡2 薄透镜 -->
+  <rect x="245" y="84" width="215" height="212" rx="14" fill="#f1f4fa"/>
+  <text x="352" y="110" text-anchor="middle" fill="#1c1c1e" font-size="14" font-weight="700">② 薄透镜 L(f)</text>
+  <path d="M321 128 L311 128 L311 182 L321 182" fill="none" stroke="#1f3c88" stroke-width="1.8"/>
+  <path d="M383 128 L393 128 L393 182 L383 182" fill="none" stroke="#1f3c88" stroke-width="1.8"/>
+  <text x="331" y="148" fill="#1c1c1e" font-size="16">1</text>
+  <text x="365" y="148" fill="#1c1c1e" font-size="16">0</text>
+  <text x="323" y="176" fill="#b06a00" font-size="15" font-weight="700">−1/f</text>
+  <text x="365" y="176" fill="#1c1c1e" font-size="16">1</text>
+  <text x="352" y="212" text-anchor="middle" fill="#5f6368" font-size="11.5">左下 −1/f：高度变成角度</text>
+  <text x="352" y="232" text-anchor="middle" fill="#5f6368" font-size="11.5">右上 0：薄，高度不变</text>
+  <text x="352" y="262" text-anchor="middle" fill="#1f3c88" font-size="12">θ₂ = θ₁ − y₁/f</text>
+  <text x="352" y="282" text-anchor="middle" fill="#5f6368" font-size="11.5">det = 1</text>
+
+  <!-- 卡3 球面镜 -->
+  <rect x="470" y="84" width="210" height="212" rx="14" fill="#f1f4fa"/>
+  <text x="575" y="110" text-anchor="middle" fill="#1c1c1e" font-size="14" font-weight="700">③ 球面镜（f = R/2）</text>
+  <path d="M546 128 L536 128 L536 182 L546 182" fill="none" stroke="#1f3c88" stroke-width="1.8"/>
+  <path d="M608 128 L618 128 L618 182 L608 182" fill="none" stroke="#1f3c88" stroke-width="1.8"/>
+  <text x="556" y="148" fill="#1c1c1e" font-size="16">1</text>
+  <text x="590" y="148" fill="#1c1c1e" font-size="16">0</text>
+  <text x="548" y="176" fill="#b06a00" font-size="15" font-weight="700">−2/R</text>
+  <text x="590" y="176" fill="#1c1c1e" font-size="16">1</text>
+  <text x="575" y="212" text-anchor="middle" fill="#5f6368" font-size="11.5">把 −1/f 换成 −2/R 即可</text>
+  <text x="575" y="232" text-anchor="middle" fill="#5f6368" font-size="11.5">凹面镜 R 为正：会聚</text>
+  <text x="575" y="262" text-anchor="middle" fill="#1f3c88" font-size="12">θ₂ = θ₁ − 2y₁/R</text>
+  <text x="575" y="282" text-anchor="middle" fill="#5f6368" font-size="11.5">det = 1</text>
+
+  <!-- 下卡：倒着乘 -->
+  <rect x="20" y="312" width="660" height="188" rx="14" fill="#f1f4fa"/>
+  <text x="40" y="342" fill="#b06a00" font-size="15" font-weight="700">④ 一串元件：倒着乘 M = M₃M₂M₁</text>
+
+  <text x="42" y="392" fill="#1c1c1e" font-size="13">r₀</text>
+  <rect x="66" y="370" width="80" height="42" rx="9" fill="#e8edf7" stroke="#1f3c88" stroke-width="1.4"/>
+  <text x="106" y="397" text-anchor="middle" fill="#1c1c1e" font-size="13">M₁</text>
+  <line x1="148" y1="391" x2="172" y2="391" stroke="#b06a00" stroke-width="1.8" marker-end="url(#m15g)"/>
+  <rect x="176" y="370" width="80" height="42" rx="9" fill="#e8edf7" stroke="#1f3c88" stroke-width="1.4"/>
+  <text x="216" y="397" text-anchor="middle" fill="#1c1c1e" font-size="13">M₂</text>
+  <line x1="258" y1="391" x2="282" y2="391" stroke="#b06a00" stroke-width="1.8" marker-end="url(#m15g)"/>
+  <rect x="286" y="370" width="80" height="42" rx="9" fill="#e8edf7" stroke="#1f3c88" stroke-width="1.4"/>
+  <text x="326" y="397" text-anchor="middle" fill="#1c1c1e" font-size="13">M₃</text>
+
+  <text x="392" y="382" fill="#b06a00" font-size="17" font-weight="700">M = M₃ M₂ M₁</text>
+  <text x="392" y="406" fill="#1c1c1e" font-size="12">最先作用的 M₁ 紧贴 r₀，写最右边</text>
+
+  <text x="40" y="446" fill="#1c1c1e" font-size="12.5">为什么：状态是列矢量，矩阵只能左乘——先作用的紧贴矢量，后作用的包在外层。</text>
+  <text x="40" y="468" fill="#5f6368" font-size="12.5">写反了的后果：同一组数，终点高度从 0.6 mm 变成 1.1 mm（那其实是另一条光路）。</text>
+  <text x="40" y="490" fill="#5f6368" font-size="12.5">结合律成立（先乘哪两个都行），交换律不成立（左、右不能对调）。</text>
+</svg>

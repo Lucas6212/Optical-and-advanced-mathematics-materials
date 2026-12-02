@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 520" width="700" height="520" role="img" aria-label="g 参数的三种情形：曲率中心分别落在腔外、另一面镜上、腔内">
+  <rect x="0" y="0" width="700" height="520" rx="16" fill="#FFFFFF"/>
+  <text x="30" y="40" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="19" font-weight="bold" fill="#b06a00">g 参数的三种情形：曲率中心在腔外、镜面上、腔内</text>
+  <text x="30" y="66" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="13" fill="#5f6368">以右镜（镜 2，曲率半径 R）为例；两镜间距就是腔长 L，曲率中心 C 到镜顶点的距离等于 R</text>
+
+  <rect x="25" y="102" width="650" height="118" rx="12" fill="#f1f4fa"/>
+  <rect x="25" y="227" width="650" height="118" rx="12" fill="#f1f4fa"/>
+  <rect x="25" y="352" width="650" height="118" rx="12" fill="#f1f4fa"/>
+
+  <text x="42" y="119" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="13.5" font-weight="bold" fill="#1f3c88">① R &gt; L　→　g &gt; 0：C 落在左镜之外（腔外），拢得温和</text>
+  <text x="42" y="244" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="13.5" font-weight="bold" fill="#1f3c88">② R = L　→　g = 0：C 正好落在左镜上，腔到达临界</text>
+  <text x="42" y="369" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="13.5" font-weight="bold" fill="#1f3c88">③ R &lt; L　→　g &lt; 0：C 落进腔内，拢得太猛</text>
+
+  <line x1="95" y1="160" x2="600" y2="160" stroke="#c9d2e6" stroke-width="1.5"/>
+  <line x1="95" y1="285" x2="600" y2="285" stroke="#c9d2e6" stroke-width="1.5"/>
+  <line x1="95" y1="410" x2="600" y2="410" stroke="#c9d2e6" stroke-width="1.5"/>
+  <text x="604" y="164" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="11.5" fill="#5f6368">光轴</text>
+
+  <path d="M158,120 Q182,160 158,200" fill="none" stroke="#1f3c88" stroke-width="3"/>
+  <path d="M482,120 Q458,160 482,200" fill="none" stroke="#1f3c88" stroke-width="3"/>
+  <path d="M158,245 Q182,285 158,325" fill="none" stroke="#1f3c88" stroke-width="3"/>
+  <path d="M482,245 Q458,285 482,325" fill="none" stroke="#1f3c88" stroke-width="3"/>
+  <path d="M158,370 Q182,410 158,450" fill="none" stroke="#1f3c88" stroke-width="3"/>
+  <path d="M482,370 Q458,410 482,450" fill="none" stroke="#1f3c88" stroke-width="3"/>
+
+  <line x1="80" y1="160" x2="470" y2="160" stroke="#0f766e" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <line x1="170" y1="285" x2="470" y2="285" stroke="#0f766e" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <line x1="330" y1="410" x2="470" y2="410" stroke="#0f766e" stroke-width="1.5" stroke-dasharray="6 4"/>
+
+  <circle cx="80" cy="160" r="4" fill="#0f766e"/>
+  <circle cx="170" cy="285" r="4" fill="#0f766e"/>
+  <circle cx="330" cy="410" r="4" fill="#0f766e"/>
+
+  <text x="70" y="152" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="12" fill="#0f766e">C</text>
+  <text x="176" y="277" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="12" fill="#0f766e">C</text>
+  <text x="318" y="402" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="12" fill="#0f766e">C</text>
+
+  <text x="268" y="152" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="12.5" fill="#0f766e">R</text>
+  <text x="310" y="277" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="12.5" fill="#0f766e">R</text>
+  <text x="392" y="402" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="12.5" fill="#0f766e">R</text>
+
+  <line x1="170" y1="188" x2="470" y2="188" stroke="#a8322b" stroke-width="1.4"/>
+  <line x1="170" y1="183" x2="170" y2="193" stroke="#a8322b" stroke-width="1.4"/>
+  <line x1="470" y1="183" x2="470" y2="193" stroke="#a8322b" stroke-width="1.4"/>
+  <text x="315" y="184" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="12" fill="#a8322b">L</text>
+
+  <text x="30" y="492" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="12.5" fill="#1c1c1e">读法：g = 1 − L/R，只看曲率中心 C 落在哪里。R 越大于 L，g 越接近 1（平面镜 R 无穷大时 g = 1）；</text>
+  <text x="30" y="510" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="12.5" fill="#5f6368">R 恰好等于 L 是临界；R 一旦短于 L，g 变负，两面镜子把光往同一侧推，腔就不稳了。</text>
+</svg>

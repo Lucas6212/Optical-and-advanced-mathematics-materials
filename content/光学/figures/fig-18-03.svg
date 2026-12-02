@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" width="640" height="320">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="arr18e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9aa3b2"/></marker>
+  </defs>
+
+  <text x="320" y="26" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="14" fill="#1c1c1e">阈值：增益线追上损耗线</text>
+
+  <polygon points="335,180 600,100 600,180" fill="rgba(31,60,136,0.08)"/>
+  <line x1="70" y1="260" x2="604" y2="260" stroke="#9aa3b2" stroke-width="1" marker-end="url(#arr18e)"/>
+  <line x1="75" y1="260" x2="75" y2="58" stroke="#9aa3b2" stroke-width="1" marker-end="url(#arr18e)"/>
+  <text x="56" y="54" font-family="Cambria Math, Times New Roman, serif" font-size="13" font-style="italic" fill="#1c1c1e">g0l</text>
+  <text x="518" y="282" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="12.5" fill="#5f6368">泵浦功率</text>
+
+  <line x1="70" y1="180" x2="600" y2="180" stroke="#8d6e63" stroke-width="1.6" stroke-dasharray="7 4"/>
+  <text x="426" y="172" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="12" fill="#8d6e63">损耗线 a_i+T/2</text>
+  <line x1="70" y1="260" x2="600" y2="100" stroke="#1f3c88" stroke-width="2.2"/>
+  <text x="96" y="234" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="12" fill="#1f3c88">增益线</text>
+
+  <circle cx="335" cy="180" r="4.5" fill="#a8322b"/>
+  <line x1="335" y1="180" x2="335" y2="256" stroke="#a8322b" stroke-width="1.2" stroke-dasharray="4 4"/>
+  <text x="335" y="280" text-anchor="middle" font-family="Cambria Math, Times New Roman, serif" font-size="12" font-style="italic" fill="#a8322b">Pth</text>
+  <text x="350" y="200" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="12" fill="#a8322b">阈值点</text>
+  <text x="470" y="155" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="12" fill="#1f3c88">净增益区（能起振）</text>
+
+  <text x="320" y="306" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="12" fill="#5f6368">增益正比于泵浦功率，与损耗线交点即阈值</text>
+</svg>

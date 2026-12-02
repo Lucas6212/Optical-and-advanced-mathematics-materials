@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 560" width="720" height="560" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif" role="img" aria-label="边界条件总图：法向看D、B，切向看E、H">
+  <defs>
+    <marker id="bcB" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#1f3c88"/></marker>
+    <marker id="bcG" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#b06a00"/></marker>
+    <marker id="bcW" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#1c1c1e"/></marker>
+  </defs>
+  <rect width="720" height="560" rx="16" fill="#FFFFFF"/>
+
+  <text x="30" y="40" fill="#b06a00" font-size="18" font-weight="700">边界条件：光碰到"分界面"要守四条规矩</text>
+  <text x="30" y="62" fill="#1c1c1e" font-size="13">记忆锚点：法向看 D、B（无源）；切向看 E、H（引擎）</text>
+
+  <!-- 介质 1 -->
+  <rect x="40" y="82" width="380" height="108" rx="10" fill="rgba(62,95,224,.16)" stroke="rgba(255,255,255,.14)"/>
+  <text x="60" y="112" fill="#1c1c1e" font-size="14">介质 1（比如空气，n₁）</text>
+  <text x="60" y="136" fill="#5f6368" font-size="12">场记下标 1：E₁、D₁、B₁、H₁</text>
+
+  <!-- 分界面（金带） -->
+  <rect x="40" y="190" width="380" height="16" rx="4" fill="rgba(233,196,106,.35)"/>
+  <text x="60" y="202" fill="#1c1c1e" font-size="12" font-weight="700">分界面（两种介质的分界，零厚度）</text>
+
+  <!-- 介质 2 -->
+  <rect x="40" y="206" width="380" height="108" rx="10" fill="rgba(233,196,106,.12)" stroke="rgba(255,255,255,.14)"/>
+  <text x="60" y="236" fill="#1c1c1e" font-size="14">介质 2（比如玻璃，n₂）</text>
+  <text x="60" y="260" fill="#5f6368" font-size="12">场记下标 2：E₂、D₂、B₂、H₂</text>
+
+  <!-- 法向箭头（垂直界面） -->
+  <line x1="470" y1="120" x2="470" y2="186" stroke="#1f3c88" stroke-width="2.6" marker-end="url(#bcB)"/>
+  <line x1="470" y1="222" x2="470" y2="288" stroke="#b06a00" stroke-width="2.6" marker-end="url(#bcG)"/>
+  <text x="480" y="132" fill="#1c1c1e" font-size="13" font-weight="700">法向 n̂</text>
+  <text x="480" y="152" fill="#5f6368" font-size="12">垂直分界面</text>
+
+  <!-- 切向箭头（沿界面） -->
+  <line x1="120" y1="178" x2="250" y2="178" stroke="#b06a00" stroke-width="2.4" marker-end="url(#bcG)"/>
+  <text x="120" y="166" fill="#1c1c1e" font-size="13" font-weight="700">切向 t̂</text>
+  <text x="180" y="166" fill="#5f6368" font-size="12">沿分界面</text>
+
+  <!-- 四条结论 -->
+  <rect x="40" y="336" width="640" height="40" rx="8" fill="#f1f4fa" stroke="rgba(126,151,242,.4)"/>
+  <text x="56" y="362" fill="#1f3c88" font-size="13.5" font-weight="700">① D 法向连续　D₁ₙ = D₂ₙ</text>
+  <text x="360" y="362" fill="#5f6368" font-size="12">来自"电有源"（盒内无自由电荷）</text>
+
+  <rect x="40" y="382" width="640" height="40" rx="8" fill="#f1f4fa" stroke="rgba(126,151,242,.4)"/>
+  <text x="56" y="408" fill="#1f3c88" font-size="13.5" font-weight="700">② B 法向连续　B₁ₙ = B₂ₙ</text>
+  <text x="360" y="408" fill="#5f6368" font-size="12">来自"磁无源"（磁力线不断开）</text>
+
+  <rect x="40" y="428" width="640" height="40" rx="8" fill="#f1f4fa" stroke="rgba(233,196,106,.4)"/>
+  <text x="56" y="454" fill="#b06a00" font-size="13.5" font-weight="700">③ E 切向连续　E₁ₜ = E₂ₜ</text>
+  <text x="360" y="454" fill="#5f6368" font-size="12">来自"磁变生电"（圈越扁环流趋于零）</text>
+
+  <rect x="40" y="474" width="640" height="40" rx="8" fill="#f1f4fa" stroke="rgba(233,196,106,.4)"/>
+  <text x="56" y="500" fill="#b06a00" font-size="13.5" font-weight="700">④ H 切向连续　H₁ₜ = H₂ₜ</text>
+  <text x="360" y="500" fill="#5f6368" font-size="12">来自"电变生磁"（界面上无面电流）</text>
+
+  <text x="360" y="540" text-anchor="middle" fill="#1c1c1e" font-size="12.5">用途：决定光在界面上怎么反射、折射（第 5 章菲涅耳公式的地基）</text>
+</svg>

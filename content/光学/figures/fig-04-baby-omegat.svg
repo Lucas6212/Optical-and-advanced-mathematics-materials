@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 520" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif">
+  <!-- 背景 -->
+  <rect x="0" y="0" width="720" height="520" rx="16" fill="#FFFFFF"/>
+  <text x="28" y="40" font-size="20" font-weight="700" fill="#b06a00">ωt：时间 t 折算成“累计转过的角度”</text>
+  <text x="28" y="66" font-size="13" fill="#5f6368">ω=2πν 每秒转角（rad·s⁻¹）；乘 t（s）得累计角度 ωt（rad）</text>
+
+  <!-- 左卡：角度盘 -->
+  <rect x="20" y="88" width="330" height="300" rx="12" fill="#f1f4fa"/>
+  <text x="40" y="120" font-size="15" font-weight="700" fill="#1f3c88">角度盘：每秒转 ω，t 秒累计 ωt</text>
+  <circle cx="185" cy="250" r="95" fill="none" stroke="#5f6368" stroke-width="1.6"/>
+  <path d="M185 250 L 280 250 A 95 95 0 0 1 230 332 Z" fill="#1f3c88" opacity="0.35"/>
+  <line x1="185" y1="250" x2="280" y2="250" stroke="#1c1c1e" stroke-width="2"/>
+  <line x1="185" y1="250" x2="230" y2="332" stroke="#b06a00" stroke-width="2.4"/>
+  <text x="220" y="296" font-size="14" fill="#b06a00" font-weight="700">ωt</text>
+  <text x="185" y="368" text-anchor="middle" font-size="12.5" fill="#5f6368">ω=2πν：每秒转角</text>
+
+  <!-- 右卡：对照 -->
+  <rect x="370" y="88" width="330" height="300" rx="12" fill="#f1f4fa"/>
+  <text x="390" y="120" font-size="15" font-weight="700" fill="#b06a00">公式里两项各管一件事</text>
+  <rect x="390" y="140" width="290" height="96" rx="10" fill="#1c1c1e" stroke="#1f3c88" stroke-width="1.4"/>
+  <text x="408" y="176" font-size="14" fill="#F5F7FA" font-weight="700">k·r：空间项</text>
+  <text x="408" y="206" font-size="12.5" fill="#F5F7FA">位置 → 角度</text>
+  <rect x="390" y="252" width="290" height="96" rx="10" fill="#1c1c1e" stroke="#b06a00" stroke-width="1.4"/>
+  <text x="408" y="288" font-size="14" fill="#F5F7FA" font-weight="700">ωt：时间项</text>
+  <text x="408" y="318" font-size="12.5" fill="#F5F7FA">时间 → 角度</text>
+  <text x="535" y="372" text-anchor="middle" font-size="12.5" fill="#1c1c1e">单位：rad·s⁻¹ × s = rad</text>
+
+  <!-- 底部说明卡 -->
+  <rect x="20" y="408" width="680" height="80" rx="10" fill="#f1f4fa"/>
+  <text x="36" y="440" font-size="13" fill="#1c1c1e">数值例子：红光 ν=5×10¹⁴ Hz → ω≈3.14×10¹⁵ rad·s⁻¹；t=1 fs（10⁻¹⁵ s）时 ωt≈3.14 rad（约 π，半圈）。</text>
+  <text x="36" y="468" font-size="12.5" fill="#5f6368">减号 −ωt：等相位面随时间向 +k 移动，波往前传播。</text>
+</svg>

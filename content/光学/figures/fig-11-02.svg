@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" width="640" height="300">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="arr11c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9aa3b2"/></marker>
+  </defs>
+
+  <text x="320" y="22" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="14" fill="#1c1c1e">单缝衍射强度：中央明纹 + 次极大（包络虚线）</text>
+
+  <line x1="40" y1="250" x2="610" y2="250" stroke="#9aa3b2" stroke-width="1" marker-end="url(#arr11c)"/>
+  <line x1="40" y1="250" x2="40" y2="45" stroke="#9aa3b2" stroke-width="1" marker-end="url(#arr11c)"/>
+  <text x="26" y="44" font-family="Cambria Math, Times New Roman, serif" font-size="13" font-style="italic" fill="#5f6368">I</text>
+  <text x="524" y="276" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="11.5" fill="#5f6368">u/π（与 sinθ 成正比）</text>
+
+  <polyline fill="none" stroke="#a8322b" stroke-width="1.2" stroke-dasharray="6 4" points="210,250 220,248.5 230,243.1 240,232.9 250,217.5 260,197.2 270,173 280,146.5 290,120.1 300,96 310,76.7 320,64.3 330,60 340,64.3 350,76.7 360,96 370,120.1 380,146.5 390,173 400,197.2 410,217.5 420,232.9 430,243.1 440,248.5 450,250"/>
+
+  <polyline fill="none" stroke="#1f3c88" stroke-width="2" points="120,250 140,250 146,249.8 158,248.3 172.4,246.9 188,248.6 200,250 212,247.9 224,243.2 234.2,241.1 248,245.4 260,250 272,239.6 284,201.7 296,141.1 308,83.6 320,60 332,83.6 344,141.1 356,201.7 368,239.6 380,250 392,245.4 405.8,241.1 416,243.2 428,247.9 440,250 452,248.6 467.6,246.9 482,248.3 494,249.8 500,250 520,250"/>
+
+  <line x1="380" y1="250" x2="380" y2="258" stroke="#9aa3b2" stroke-width="1"/>
+  <line x1="260" y1="250" x2="260" y2="258" stroke="#9aa3b2" stroke-width="1"/>
+  <line x1="440" y1="250" x2="440" y2="258" stroke="#9aa3b2" stroke-width="1"/>
+  <line x1="200" y1="250" x2="200" y2="258" stroke="#9aa3b2" stroke-width="1"/>
+  <line x1="500" y1="250" x2="500" y2="258" stroke="#9aa3b2" stroke-width="1"/>
+  <line x1="140" y1="250" x2="140" y2="258" stroke="#9aa3b2" stroke-width="1"/>
+  <text x="380" y="272" text-anchor="middle" font-family="Cambria Math, Times New Roman, serif" font-size="12" fill="#5f6368">1</text>
+  <text x="260" y="272" text-anchor="middle" font-family="Cambria Math, Times New Roman, serif" font-size="12" fill="#5f6368">-1</text>
+  <text x="440" y="272" text-anchor="middle" font-family="Cambria Math, Times New Roman, serif" font-size="12" fill="#5f6368">2</text>
+  <text x="200" y="272" text-anchor="middle" font-family="Cambria Math, Times New Roman, serif" font-size="12" fill="#5f6368">-2</text>
+  <text x="500" y="272" text-anchor="middle" font-family="Cambria Math, Times New Roman, serif" font-size="12" fill="#5f6368">3</text>
+  <text x="140" y="272" text-anchor="middle" font-family="Cambria Math, Times New Roman, serif" font-size="12" fill="#5f6368">-3</text>
+
+  <text x="320" y="46" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="11.5" fill="#a8322b">中央明纹 I₀</text>
+  <text x="394" y="268" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="11" fill="#5f6368">暗纹</text>
+  <text x="404" y="232" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="11" fill="#5f6368">次极大 4.7%</text>
+  <text x="300" y="286" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="11.5" fill="#5f6368">阴影区包络 ≈ (sin u / u)²，虚线为 1/u² 型包络</text>
+</svg>

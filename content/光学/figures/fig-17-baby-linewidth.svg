@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 520" width="700" height="520" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif" role="img" aria-label="洛伦兹线型与高斯线型的形状和线宽对比">
+  <rect width="700" height="520" rx="16" fill="#FFFFFF"/>
+
+  <text x="28" y="40" fill="#b06a00" font-size="18" font-weight="700">两条谱线，同一个线宽：曲线下面积都等于 1</text>
+  <text x="28" y="64" fill="#1c1c1e" font-size="13">横轴是频率 ν，纵轴是强度；金色虚线标出半高全宽 Δν（读“德尔塔 nu”，FWHM）</text>
+
+  <!-- 左：洛伦兹 -->
+  <rect x="20" y="84" width="320" height="300" rx="14" fill="#f1f4fa"/>
+  <text x="180" y="112" text-anchor="middle" fill="#1c1c1e" font-size="15" font-weight="700">洛伦兹型（自然、碰撞加宽）</text>
+  <text x="180" y="136" text-anchor="middle" fill="#5f6368" font-size="12">峰高 2/(πΔν)，尾巴“胖”</text>
+  <line x1="50" y1="330" x2="310" y2="330" stroke="rgba(255,255,255,.25)" stroke-width="1.5"/>
+  <polyline fill="none" stroke="#b06a00" stroke-width="2.4" stroke-linejoin="round"
+    points="100,295 108,288.7 114,283.0 120,276.2 126,268.0 132,258.3 138,246.8 144,233.3 150,218.0 156,201.3 162,184.5 168,169.5 174,158.4 180,155.0 186,158.4 192,169.5 198,184.5 204,201.3 210,218.0 216,233.3 222,246.8 228,258.3 234,268.0 240,276.2 246,283.0 252,288.7 260,295"/>
+  <line x1="140" y1="242.5" x2="220" y2="242.5" stroke="#b06a00" stroke-width="1.3" stroke-dasharray="5 4"/>
+  <line x1="140" y1="242.5" x2="140" y2="330" stroke="#b06a00" stroke-width="1" stroke-dasharray="3 4" opacity="0.7"/>
+  <line x1="220" y1="242.5" x2="220" y2="330" stroke="#b06a00" stroke-width="1" stroke-dasharray="3 4" opacity="0.7"/>
+  <text x="180" y="236" text-anchor="middle" fill="#b06a00" font-size="12">Δν</text>
+  <text x="180" y="352" text-anchor="middle" fill="#5f6368" font-size="11.5">半高处的宽度就是 Δν</text>
+  <text x="306" y="300" text-anchor="end" fill="#5f6368" font-size="11">胖尾</text>
+
+  <!-- 右：高斯 -->
+  <rect x="360" y="84" width="320" height="300" rx="14" fill="#f1f4fa"/>
+  <text x="520" y="112" text-anchor="middle" fill="#1c1c1e" font-size="15" font-weight="700">高斯型（多普勒加宽）</text>
+  <text x="520" y="136" text-anchor="middle" fill="#5f6368" font-size="12">峰高 ≈0.939/Δν，尾巴“瘦”</text>
+  <line x1="390" y1="330" x2="650" y2="330" stroke="rgba(255,255,255,.25)" stroke-width="1.5"/>
+  <polyline fill="none" stroke="#1f3c88" stroke-width="2.4" stroke-linejoin="round"
+    points="437,321.8 443,317.5 449,311.5 455,303.5 461,293.2 467,280.5 473,265.5 479,248.5 485,230.2 491,211.5 497,193.6 503,177.9 509,165.6 515,157.7 521,155.0 527,157.7 533,165.6 539,177.9 545,193.6 551,211.5 557,230.2 563,248.5 569,265.5 575,280.5 581,293.2 587,303.5 593,311.5 599,317.5 605,321.8"/>
+  <line x1="481" y1="242.5" x2="561" y2="242.5" stroke="#b06a00" stroke-width="1.3" stroke-dasharray="5 4"/>
+  <line x1="481" y1="242.5" x2="481" y2="330" stroke="#b06a00" stroke-width="1" stroke-dasharray="3 4" opacity="0.7"/>
+  <line x1="561" y1="242.5" x2="561" y2="330" stroke="#b06a00" stroke-width="1" stroke-dasharray="3 4" opacity="0.7"/>
+  <text x="521" y="236" text-anchor="middle" fill="#b06a00" font-size="12">Δν</text>
+  <text x="520" y="352" text-anchor="middle" fill="#5f6368" font-size="11.5">同一 Δν，峰比洛伦兹高一点</text>
+  <text x="646" y="300" text-anchor="end" fill="#5f6368" font-size="11">瘦尾</text>
+
+  <!-- 底部结论 -->
+  <rect x="20" y="404" width="660" height="96" rx="14" fill="#f1f4fa"/>
+  <text x="40" y="434" fill="#b06a00" font-size="14" font-weight="700">面积守恒：线宽越宽，峰值越低（曲线下面积恒为 1）</text>
+  <text x="40" y="459" fill="#1c1c1e" font-size="12.5">同样多的发光原子，摊到更宽的频率上，每个频率自然分得少——这就是“线宽一宽、增益就低”的源头。</text>
+  <text x="40" y="484" fill="#5f6368" font-size="12">洛伦兹：峰×宽≈0.64；高斯：峰×宽≈0.94；两者都约等于 1，正是归一化面积等于 1 的验算。</text>
+</svg>

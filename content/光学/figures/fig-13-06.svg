@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="arr13l" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f3c88"/></marker>
+    <marker id="arr13m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#a8322b"/></marker>
+  </defs>
+
+  <text x="165" y="32" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="12.5" fill="#1c1c1e">尼科尔棱镜：只让 e 光通过</text>
+  <text x="475" y="32" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="12.5" fill="#1c1c1e">沃拉斯顿棱镜：把两束光分开</text>
+
+  <!-- 尼科尔 -->
+  <rect x="60" y="110" width="180" height="140" fill="rgba(141,110,99,0.10)" stroke="#8d6e63" stroke-width="2"/>
+  <line x1="60" y1="110" x2="240" y2="250" stroke="#8d6e63" stroke-width="2"/>
+  <text x="150" y="152" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="10.5" fill="#5f6368">树胶层</text>
+  <line x1="155" y1="157" x2="140" y2="182" stroke="#9aa3b2" stroke-width="1"/>
+
+  <line x1="10" y1="180" x2="56" y2="180" stroke="#1f3c88" stroke-width="1.8" marker-end="url(#arr13l)"/>
+  <text x="12" y="168" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="11" fill="#1c1c1e">自然光</text>
+  <line x1="60" y1="180" x2="146" y2="180" stroke="#1f3c88" stroke-width="1.8"/>
+  <line x1="150" y1="180" x2="240" y2="180" stroke="#1f3c88" stroke-width="1.8"/>
+  <line x1="240" y1="180" x2="318" y2="180" stroke="#1f3c88" stroke-width="1.8" marker-end="url(#arr13l)"/>
+  <text x="252" y="168" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="11" fill="#1f3c88">e 光</text>
+
+  <line x1="150" y1="180" x2="150" y2="250" stroke="#a8322b" stroke-width="1.8"/>
+  <line x1="150" y1="250" x2="150" y2="278" stroke="#a8322b" stroke-width="1.8" marker-end="url(#arr13m)"/>
+  <text x="158" y="272" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="11" fill="#a8322b">o 光被全反射、吸收</text>
+
+  <text x="165" y="316" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="11.5" fill="#5f6368">nₒ = 1.658 &gt; 树胶 1.55 &gt; nₑ = 1.486</text>
+
+  <!-- 沃拉斯顿 -->
+  <rect x="360" y="120" width="200" height="120" fill="rgba(141,110,99,0.10)" stroke="#8d6e63" stroke-width="2"/>
+  <line x1="360" y1="240" x2="500" y2="120" stroke="#8d6e63" stroke-width="2"/>
+  <line x1="330" y1="180" x2="356" y2="180" stroke="#1f3c88" stroke-width="1.8" marker-end="url(#arr13l)"/>
+  <line x1="360" y1="180" x2="426" y2="180" stroke="#1f3c88" stroke-width="1.8"/>
+  <line x1="430" y1="180" x2="560" y2="150" stroke="#1f3c88" stroke-width="1.8"/>
+  <line x1="560" y1="150" x2="610" y2="140" stroke="#1f3c88" stroke-width="1.8" marker-end="url(#arr13l)"/>
+  <line x1="430" y1="180" x2="560" y2="212" stroke="#a8322b" stroke-width="1.8"/>
+  <line x1="560" y1="212" x2="610" y2="222" stroke="#a8322b" stroke-width="1.8" marker-end="url(#arr13m)"/>
+
+  <line x1="378" y1="222" x2="378" y2="196" stroke="#a8322b" stroke-width="1.4" marker-end="url(#arr13m)"/>
+  <text x="386" y="222" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="10.5" fill="#a8322b">光轴 ∥ 入射面</text>
+  <line x1="486" y1="140" x2="486" y2="128" stroke="#a8322b" stroke-width="1.4" marker-end="url(#arr13m)"/>
+  <text x="494" y="146" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="10.5" fill="#a8322b">光轴 ⊥ 入射面</text>
+
+  <text x="460" y="316" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="11.5" fill="#5f6368">两束光振动方向互相垂直，出射后对称分开</text>
+</svg>

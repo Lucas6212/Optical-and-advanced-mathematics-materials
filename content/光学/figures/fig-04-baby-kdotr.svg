@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 560" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif">
+  <!-- 背景 -->
+  <rect x="0" y="0" width="720" height="560" rx="16" fill="#FFFFFF"/>
+  <text x="28" y="40" font-size="20" font-weight="700" fill="#b06a00">k·r：r 在 k 方向上的投影 × k</text>
+  <text x="28" y="66" font-size="13" fill="#5f6368">点乘几何意义：投影 = |r|cosθ；k·r = k·|r|·cosθ</text>
+
+  <!-- 主卡：几何图 -->
+  <rect x="20" y="88" width="680" height="330" rx="12" fill="#f1f4fa"/>
+  <!-- k 轴 -->
+  <line x1="80" y1="330" x2="650" y2="330" stroke="#b06a00" stroke-width="3"/>
+  <path d="M650 330 l-13 -7 v14 z" fill="#b06a00"/>
+  <text x="660" y="335" font-size="14" fill="#b06a00">k</text>
+  <!-- 等相位面 -->
+  <line x1="360" y1="120" x2="360" y2="330" stroke="#5f6368" stroke-width="1.8" stroke-dasharray="6 5"/>
+  <text x="372" y="140" font-size="12.5" fill="#5f6368">等相位面（垂直于 k）</text>
+  <!-- r 向量 -->
+  <line x1="80" y1="330" x2="360" y2="150" stroke="#1f3c88" stroke-width="3.2"/>
+  <path d="M360 150 l-13 1 l7 11 z" fill="#1f3c88"/>
+  <text x="372" y="154" font-size="14" fill="#1f3c88">r</text>
+  <!-- 投影段 -->
+  <line x1="80" y1="330" x2="360" y2="330" stroke="#1f3c88" stroke-width="7" opacity="0.55"/>
+  <text x="220" y="362" text-anchor="middle" font-size="13" fill="#1f3c88" font-weight="700">投影 = |r|cosθ</text>
+  <!-- 垂足 -->
+  <circle cx="360" cy="330" r="5" fill="#1c1c1e"/>
+  <!-- 夹角 -->
+  <path d="M132 330 A 52 52 0 0 0 118 282" fill="none" stroke="#1c1c1e" stroke-width="1.6"/>
+  <text x="128" y="308" font-size="13" fill="#1c1c1e">θ</text>
+  <text x="66" y="348" font-size="13" fill="#1c1c1e">O</text>
+  <!-- 公式 -->
+  <text x="372" y="200" font-size="14.5" fill="#b06a00">k·r = k·|r|·cosθ</text>
+  <text x="372" y="228" font-size="13" fill="#5f6368">= 投影长度 × k</text>
+
+  <!-- 底部两个特例卡 -->
+  <rect x="20" y="436" width="330" height="96" rx="10" fill="#f1f4fa"/>
+  <text x="38" y="468" font-size="14" font-weight="700" fill="#b06a00">θ=0：r 沿 k 方向</text>
+  <text x="38" y="494" font-size="12.5" fill="#1c1c1e">投影=|r|，k·r=kr</text>
+  <text x="38" y="516" font-size="12" fill="#5f6368">一维式 kz 就是这个情况</text>
+
+  <rect x="370" y="436" width="330" height="96" rx="10" fill="#f1f4fa"/>
+  <text x="388" y="468" font-size="14" font-weight="700" fill="#b06a00">θ=90°：r 垂直 k</text>
+  <text x="388" y="494" font-size="12.5" fill="#1c1c1e">投影=0，k·r=0</text>
+  <text x="388" y="516" font-size="12" fill="#5f6368">同一面等相位墙上，相位相同</text>
+</svg>

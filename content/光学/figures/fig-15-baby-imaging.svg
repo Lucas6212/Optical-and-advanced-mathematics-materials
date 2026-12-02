@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 520" width="720" height="520" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif" role="img" aria-label="成像判据：系统矩阵的 B 元素为零时物点发出的光线重新聚成一个像点">
+  <rect width="720" height="520" rx="16" fill="#FFFFFF"/>
+  <defs>
+    <marker id="ar15h" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#1f3c88"/>
+    </marker>
+    <marker id="ar15up" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#5f6368"/>
+    </marker>
+  </defs>
+  <text x="30" y="42" font-size="18" font-weight="700" fill="#b06a00">成像判据：为什么只是 B = 0</text>
+  <text x="30" y="70" font-size="12.5" fill="#1c1c1e">同一物点（高度 y）发出三条方向不同的光线（三色），出射后都落到像面上同一点（高度 y′）</text>
+  <line x1="46.0" y1="185.0" x2="690.0" y2="185.0" stroke="#c9d2e6" stroke-width="1.1" stroke-dasharray="6 4"/>
+  <text x="678" y="177" font-size="11" fill="#5f6368" text-anchor="end" font-weight="400">光轴</text>
+  <line x1="110.0" y1="118.0" x2="110.0" y2="256.0" stroke="#0f766e" stroke-width="1.8"/>
+  <line x1="600.0" y1="118.0" x2="600.0" y2="256.0" stroke="#0f766e" stroke-width="1.8"/>
+  <text x="110" y="276" font-size="11" fill="#0f766e" text-anchor="middle" font-weight="400">物面</text>
+  <text x="600" y="276" font-size="11" fill="#0f766e" text-anchor="middle" font-weight="400">像面</text>
+  <path d="M360.0,113.0 Q369.0,185.0 360.0,257.0" fill="none" stroke="#1f3c88" stroke-width="2"/>
+  <path d="M360.0,113.0 Q351.0,185.0 360.0,257.0" fill="none" stroke="#1f3c88" stroke-width="2"/>
+  <text x="360" y="104" font-size="11" fill="#5f6368" text-anchor="middle" font-weight="400">薄透镜</text>
+  <line x1="110.0" y1="132.0" x2="360.0" y2="118.0" stroke="#1f3c88" stroke-width="1.7"/>
+  <line x1="360.0" y1="118.0" x2="600.0" y2="236.0" stroke="#1f3c88" stroke-width="1.7" marker-start="url(#ar15h)" marker-end="url(#ar15h)"/>
+  <line x1="110.0" y1="132.0" x2="360.0" y2="185.0" stroke="#0f766e" stroke-width="1.7"/>
+  <line x1="360.0" y1="185.0" x2="600.0" y2="236.0" stroke="#0f766e" stroke-width="1.7" marker-start="url(#ar15h)" marker-end="url(#ar15h)"/>
+  <line x1="110.0" y1="132.0" x2="360.0" y2="250.0" stroke="#b06a00" stroke-width="1.7"/>
+  <line x1="360.0" y1="250.0" x2="600.0" y2="236.0" stroke="#b06a00" stroke-width="1.7" marker-start="url(#ar15h)" marker-end="url(#ar15h)"/>
+  <circle cx="110.0" cy="132.0" r="3.6" fill="#b06a00"/>
+  <circle cx="600.0" cy="236.0" r="3.6" fill="#b06a00"/>
+  <line x1="110.0" y1="132.0" x2="110.0" y2="185.0" stroke="#5f6368" stroke-width="1.1" stroke-dasharray="4 3"/>
+  <text x="100" y="146" font-size="12.5" fill="#5f6368" text-anchor="end" font-weight="700">y</text>
+  <line x1="600.0" y1="236.0" x2="600.0" y2="185.0" stroke="#5f6368" stroke-width="1.1" stroke-dasharray="4 3"/>
+  <text x="612" y="230" font-size="12.5" fill="#5f6368" text-anchor="start" font-weight="700">y′</text>
+  <text x="122" y="118" font-size="11.5" fill="#b06a00" text-anchor="start" font-weight="400">物点</text>
+  <text x="612" y="262" font-size="11.5" fill="#b06a00" text-anchor="start" font-weight="400">像点</text>
+  <line x1="110.0" y1="296.0" x2="360.0" y2="296.0" stroke="#5f6368" stroke-width="1.2" marker-start="url(#ar15up)" marker-end="url(#ar15up)"/>
+  <text x="235.0" y="290" font-size="12.5" fill="#5f6368" text-anchor="middle" font-weight="700">s</text>
+  <line x1="360.0" y1="296.0" x2="600.0" y2="296.0" stroke="#5f6368" stroke-width="1.2" marker-start="url(#ar15up)" marker-end="url(#ar15up)"/>
+  <text x="480.0" y="290" font-size="12.5" fill="#5f6368" text-anchor="middle" font-weight="700">s′</text>
+  <rect x="46" y="312" width="308" height="150" rx="14" fill="#f1f4fa"/>
+  <text x="64" y="338" font-size="13.5" fill="#1f3c88" text-anchor="start" font-weight="700">B = 0　成像</text>
+  <text x="64" y="364" font-size="13" fill="#1c1c1e" text-anchor="start" font-weight="400">y′ = A y + B θ</text>
+  <text x="64" y="386" font-size="12" fill="#1c1c1e" text-anchor="start" font-weight="400">B = 0 → y′ = A y，与方向 θ 无关</text>
+  <text x="64" y="408" font-size="12" fill="#1c1c1e" text-anchor="start" font-weight="400">一个物点 ⇒ 一个像点</text>
+  <text x="64" y="430" font-size="12" fill="#1c1c1e" text-anchor="start" font-weight="400">β = A = − s′ / s（负号＝倒立）</text>
+  <text x="64" y="452" font-size="11.5" fill="#5f6368" text-anchor="start" font-weight="400">照相机、投影仪按这一条对焦</text>
+  <rect x="366" y="312" width="308" height="150" rx="14" fill="#f1f4fa"/>
+  <text x="384" y="338" font-size="13.5" fill="#a8322b" text-anchor="start" font-weight="700">A = 0　焦面</text>
+  <text x="384" y="364" font-size="13" fill="#1c1c1e" text-anchor="start" font-weight="400">y′ = A y + B θ</text>
+  <text x="384" y="386" font-size="12" fill="#1c1c1e" text-anchor="start" font-weight="400">A = 0 → y′ = B θ，与位置 y 无关</text>
+  <text x="384" y="408" font-size="12" fill="#1c1c1e" text-anchor="start" font-weight="400">同一方向的光聚成一点</text>
+  <text x="384" y="430" font-size="12" fill="#1c1c1e" text-anchor="start" font-weight="400">不同方向落到不同位置</text>
+  <text x="384" y="452" font-size="11.5" fill="#5f6368" text-anchor="start" font-weight="400">4f 系统的频谱面就是这一条</text>
+</svg>

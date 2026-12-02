@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 340" width="640" height="340">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="arr13g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f3c88"/></marker>
+    <marker id="arr13h" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#a8322b"/></marker>
+  </defs>
+
+  <text x="320" y="28" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="13" fill="#1c1c1e">双折射：一束自然光在晶体里分成 o 光与 e 光</text>
+
+  <rect x="70" y="110" width="210" height="140" fill="rgba(141,110,99,0.10)" stroke="#8d6e63" stroke-width="2"/>
+  <text x="175" y="238" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="12" fill="#5f6368">单轴晶体（方解石）</text>
+
+  <line x1="105" y1="232" x2="238" y2="142" stroke="#a8322b" stroke-width="1.3" stroke-dasharray="6 4" marker-end="url(#arr13h)"/>
+  <text x="244" y="138" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="11.5" fill="#a8322b">光轴</text>
+
+  <line x1="8" y1="160" x2="66" y2="160" stroke="#1f3c88" stroke-width="1.8" marker-end="url(#arr13g)"/>
+  <text x="10" y="148" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="11.5" fill="#1c1c1e">自然光</text>
+
+  <line x1="70" y1="160" x2="280" y2="160" stroke="#1f3c88" stroke-width="1.8"/>
+  <line x1="280" y1="160" x2="330" y2="160" stroke="#1f3c88" stroke-width="1.8" marker-end="url(#arr13g)"/>
+  <circle cx="150" cy="168" r="1.8" fill="#1f3c88"/>
+  <circle cx="195" cy="168" r="1.8" fill="#1f3c88"/>
+  <circle cx="240" cy="168" r="1.8" fill="#1f3c88"/>
+
+  <line x1="70" y1="160" x2="280" y2="132" stroke="#a8322b" stroke-width="1.8"/>
+  <line x1="280" y1="132" x2="330" y2="132" stroke="#a8322b" stroke-width="1.8" marker-end="url(#arr13h)"/>
+  <text x="345" y="158" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="12" fill="#1f3c88">o 光：遵守折射定律，振动 ⊥ 主截面</text>
+  <text x="345" y="130" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="12" fill="#a8322b">e 光：不遵守折射定律，振动在 主截面内</text>
+
+  <text x="345" y="58" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="12" fill="#5f6368">主截面：光轴与光线构成的平面</text>
+
+  <rect x="345" y="185" width="275" height="120" fill="rgba(31,60,136,0.04)" stroke="#d5d9e2" stroke-width="1"/>
+  <text x="360" y="210" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="12" fill="#1c1c1e">正晶体：nₑ &gt; nₒ（石英，e 光慢）</text>
+  <text x="360" y="236" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="12" fill="#1c1c1e">负晶体：nₑ &lt; nₒ（方解石，e 光快）</text>
+  <text x="360" y="262" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="11.5" fill="#5f6368">沿光轴方向传播时 nₑ = nₒ，不双折射</text>
+  <text x="360" y="288" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="11.5" fill="#5f6368">方解石：nₒ = 1.658，nₑ = 1.486</text>
+</svg>

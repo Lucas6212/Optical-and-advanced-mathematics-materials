@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 540" width="760" height="540" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif" role="img" aria-label="激光器三部分：泵浦源提供能量、增益介质提供增益、谐振腔提供正反馈与选模">
+  <defs>
+    <marker id="aOrange" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#c46a00"/>
+    </marker>
+    <marker id="aBlue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#1f3c88"/>
+    </marker>
+  </defs>
+
+  <rect width="760" height="540" fill="#FFFFFF"/>
+
+  <text x="30" y="34" fill="#1c1c1e" font-size="17.5" font-weight="700">激光器的三个组成部分：泵浦源给能量、介质给增益、腔给反馈</text>
+  <text x="30" y="58" fill="#555555" font-size="12">三者缺一不可：无泵浦则无反转；无介质则无可放大的增益；无腔则只是一次性放大，方向与频率均不受控。</text>
+
+  <!-- 起振判据 -->
+  <rect x="248" y="70" width="482" height="52" rx="10" fill="#f6f8fd" stroke="#c9d4ea" stroke-width="1.2"/>
+  <text x="489" y="93" text-anchor="middle" fill="#1f3c88" font-size="13" font-weight="700">起振判据：K = R₁R₂ exp[2(g−α)L] &gt; 1 ⇔ g &gt; g_th</text>
+  <text x="489" y="112" text-anchor="middle" fill="#555555" font-size="11.5">往返一趟的增益须盖过腔内损耗 α 与两镜漏光；等号处即阈值 g_th。</text>
+
+  <!-- M1 全反镜 -->
+  <path d="M150 172 Q138 255 150 338" fill="none" stroke="#333333" stroke-width="4.5"/>
+  <g stroke="#9a9a9a" stroke-width="1.2">
+    <line x1="147.8" y1="190" x2="136" y2="181"/>
+    <line x1="145" y1="225" x2="133" y2="216"/>
+    <line x1="144" y1="255" x2="132" y2="246"/>
+    <line x1="145" y1="285" x2="133" y2="294"/>
+    <line x1="147.8" y1="320" x2="136" y2="329"/>
+  </g>
+  <text x="150" y="162" text-anchor="middle" fill="#333333" font-size="11.5" font-weight="700">M₁ 全反镜</text>
+  <text x="150" y="147" text-anchor="middle" fill="#666666" font-size="10.5">R₁ ≈ 1</text>
+
+  <!-- M2 输出镜 -->
+  <path d="M612 172 Q624 255 612 338" fill="none" stroke="#333333" stroke-width="2" stroke-dasharray="9 6"/>
+  <text x="612" y="162" text-anchor="middle" fill="#333333" font-size="11.5" font-weight="700">M₂ 输出镜</text>
+  <text x="612" y="147" text-anchor="middle" fill="#666666" font-size="10.5">R₂ &lt; 1（部分透射）</text>
+
+  <!-- 增益介质 -->
+  <rect x="295" y="208" width="170" height="94" rx="12" fill="#eef3ff" stroke="#1f3c88" stroke-width="2"/>
+  <text x="380" y="240" text-anchor="middle" fill="#1c1c1e" font-size="15" font-weight="700">增益介质</text>
+  <text x="380" y="262" text-anchor="middle" fill="#1f3c88" font-size="11.5">g &gt; 0，ΔN &gt; 0（粒子数反转）</text>
+  <text x="380" y="282" text-anchor="middle" fill="#555555" font-size="11">红宝石 / Nd:YAG / He-Ne</text>
+
+  <!-- 腔内往返 -->
+  <line x1="164" y1="222" x2="598" y2="222" stroke="#1f3c88" stroke-width="2.2" marker-end="url(#aBlue)"/>
+  <line x1="598" y1="288" x2="164" y2="288" stroke="#1f3c88" stroke-width="2.2" marker-end="url(#aBlue)"/>
+  <text x="380" y="201" text-anchor="middle" fill="#1f3c88" font-size="11.5" font-weight="700">往返放大（正反馈）：M₁ 反射 → 再过介质 → M₂ 反射</text>
+
+  <!-- 输出 -->
+  <line x1="620" y1="240" x2="706" y2="240" stroke="#1f3c88" stroke-width="2.2" marker-end="url(#aBlue)"/>
+  <line x1="620" y1="255" x2="722" y2="255" stroke="#1f3c88" stroke-width="2.6" marker-end="url(#aBlue)"/>
+  <line x1="620" y1="270" x2="706" y2="270" stroke="#1f3c88" stroke-width="2.2" marker-end="url(#aBlue)"/>
+  <text x="668" y="306" text-anchor="middle" fill="#1f3c88" font-size="12" font-weight="700">输出激光 P_out</text>
+  <text x="668" y="322" text-anchor="middle" fill="#555555" font-size="10.5">经 M₂ 透射取出</text>
+
+  <!-- 泵浦源 -->
+  <rect x="315" y="352" width="150" height="44" rx="10" fill="#fff3e3" stroke="#c46a00" stroke-width="1.6"/>
+  <text x="390" y="371" text-anchor="middle" fill="#1c1c1e" font-size="13" font-weight="700">泵浦源</text>
+  <text x="390" y="388" text-anchor="middle" fill="#8a4b00" font-size="10.5">光泵 / 电泵 / 化学泵</text>
+  <g stroke="#c46a00" stroke-width="2.2">
+    <line x1="345" y1="348" x2="345" y2="308" marker-end="url(#aOrange)"/>
+    <line x1="390" y1="348" x2="390" y2="308" marker-end="url(#aOrange)"/>
+    <line x1="435" y1="348" x2="435" y2="308" marker-end="url(#aOrange)"/>
+  </g>
+  <text x="40" y="360" fill="#8a4b00" font-size="11.5">泵浦光的作用：把原子从 E₁ 抬到 E₂，</text>
+  <text x="40" y="378" fill="#8a4b00" font-size="11.5">使上能级每个状态的占据数 N₂/g₂</text>
+  <text x="40" y="396" fill="#8a4b00" font-size="11.5">超过下能级 N₁/g₁，形成反转（热平衡做不到）</text>
+
+  <!-- 三张职责卡 -->
+  <rect x="20" y="410" width="232" height="112" rx="10" fill="#f6f8fd" stroke="#c9d4ea" stroke-width="1.2"/>
+  <text x="36" y="434" fill="#c46a00" font-size="13" font-weight="700">① 泵浦源：给能量</text>
+  <text x="36" y="456" fill="#333333" font-size="11.5">把原子从 E₁ 泵到 E₂，</text>
+  <text x="36" y="474" fill="#333333" font-size="11.5">形成反转 ΔN &gt; 0（热平衡做不到）</text>
+  <text x="36" y="494" fill="#333333" font-size="11.5">要求：泵浦功率超过阈值</text>
+
+  <rect x="264" y="410" width="232" height="112" rx="10" fill="#f6f8fd" stroke="#c9d4ea" stroke-width="1.2"/>
+  <text x="280" y="434" fill="#1f3c88" font-size="13" font-weight="700">② 增益介质：给增益</text>
+  <text x="280" y="456" fill="#333333" font-size="11.5">受激辐射：1 个光子进、2 个出；</text>
+  <text x="280" y="474" fill="#333333" font-size="11.5">光强按 exp(gz) 增长，g &gt; 0</text>
+  <text x="280" y="494" fill="#333333" font-size="11.5">前提：ΔN &gt; 0，否则 g &lt; 0 为吸收</text>
+
+  <rect x="508" y="410" width="232" height="112" rx="10" fill="#f6f8fd" stroke="#c9d4ea" stroke-width="1.2"/>
+  <text x="524" y="434" fill="#333333" font-size="13" font-weight="700">③ 谐振腔：给反馈与选模</text>
+  <text x="524" y="456" fill="#333333" font-size="11.5">往返多趟，使增益逐趟累加；</text>
+  <text x="524" y="474" fill="#333333" font-size="11.5">只留轴向光与满足驻波条件的频率；</text>
+  <text x="524" y="494" fill="#333333" font-size="11.5">输出经 M₂ 透射取出（有用损耗）</text>
+</svg>

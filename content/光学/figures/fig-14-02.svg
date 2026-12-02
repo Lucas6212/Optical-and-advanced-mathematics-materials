@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" width="640" height="300">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="arr14a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#a8322b"/></marker>
+    <marker id="arr14b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f3c88"/></marker>
+  </defs>
+
+  <text x="320" y="26" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="13" fill="#1c1c1e">光与原子相互作用的三种基本过程</text>
+
+  <!-- 自发辐射 -->
+  <line x1="45" y1="230" x2="165" y2="230" stroke="#1f3c88" stroke-width="2.4"/>
+  <line x1="45" y1="140" x2="165" y2="140" stroke="#1f3c88" stroke-width="2.4"/>
+  <text x="36" y="234" text-anchor="end" font-family="Cambria Math, Times New Roman, serif" font-style="italic" font-size="13" fill="#1c1c1e">E₁</text>
+  <text x="36" y="144" text-anchor="end" font-family="Cambria Math, Times New Roman, serif" font-style="italic" font-size="13" fill="#1c1c1e">E₂</text>
+  <circle cx="105" cy="140" r="5" fill="#1f3c88"/>
+  <line x1="105" y1="150" x2="105" y2="220" stroke="#a8322b" stroke-width="2" marker-end="url(#arr14a)"/>
+  <polyline points="115,135 125.7,133.5 130.4,121.6 143,123.6 147.7,111.7 160.4,113.7 165,101.7 177.7,103.8 184.4,95.3" fill="none" stroke="#a8322b" stroke-width="1.6" marker-end="url(#arr14a)"/>
+  <text x="188" y="90" font-family="Cambria Math, Times New Roman, serif" font-style="italic" font-size="12.5" fill="#a8322b">hν</text>
+  <text x="105" y="268" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="12.5" fill="#1c1c1e">自发辐射</text>
+  <text x="105" y="288" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="10.5" fill="#5f6368">方向、相位、偏振都随机</text>
+
+  <!-- 受激辐射 -->
+  <line x1="260" y1="230" x2="380" y2="230" stroke="#1f3c88" stroke-width="2.4"/>
+  <line x1="260" y1="140" x2="380" y2="140" stroke="#1f3c88" stroke-width="2.4"/>
+  <circle cx="320" cy="140" r="5" fill="#1f3c88"/>
+  <polyline points="250,105 256.6,112.3 268.1,108.6 273.1,119.6 284.5,115.9 289.5,126.9 301,123.2 306,134.2 312.2,133.1" fill="none" stroke="#1f3c88" stroke-width="1.6" marker-end="url(#arr14b)"/>
+  <polyline points="330,137 339.8,136 343.5,124.7 355.3,127.1 359.1,115.7 370.8,118.2 374.6,106.8 381.8,107.1" fill="none" stroke="#a8322b" stroke-width="1.6" marker-end="url(#arr14a)"/>
+  <polyline points="330,143 335.6,151.1 347.4,149.1 350.9,160.6 362.7,158.6 366.2,170.2 378.1,168.2 381.5,175.5" fill="none" stroke="#a8322b" stroke-width="1.6" marker-end="url(#arr14a)"/>
+  <text x="234" y="100" font-family="Cambria Math, Times New Roman, serif" font-style="italic" font-size="12.5" fill="#1f3c88">hν</text>
+  <text x="386" y="100" font-family="Cambria Math, Times New Roman, serif" font-style="italic" font-size="12.5" fill="#a8322b">hν</text>
+  <text x="386" y="184" font-family="Cambria Math, Times New Roman, serif" font-style="italic" font-size="12.5" fill="#a8322b">hν</text>
+  <text x="320" y="268" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="12.5" fill="#1c1c1e">受激辐射</text>
+  <text x="320" y="288" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="10.5" fill="#5f6368">一进二出，同方向、同相位（放大）</text>
+
+  <!-- 受激吸收 -->
+  <line x1="475" y1="230" x2="595" y2="230" stroke="#1f3c88" stroke-width="2.4"/>
+  <line x1="475" y1="140" x2="595" y2="140" stroke="#1f3c88" stroke-width="2.4"/>
+  <circle cx="535" cy="230" r="5" fill="#1f3c88"/>
+  <polyline points="470,195 475.4,202.1 486.1,198.6 489.7,209.3 500.4,205.7 504,216.4 514.8,212.9 521.9,216.4 523,221" fill="none" stroke="#1f3c88" stroke-width="1.6" marker-end="url(#arr14b)"/>
+  <line x1="535" y1="222" x2="535" y2="150" stroke="#a8322b" stroke-width="2" marker-end="url(#arr14a)"/>
+  <text x="452" y="190" font-family="Cambria Math, Times New Roman, serif" font-style="italic" font-size="12.5" fill="#1f3c88">hν</text>
+  <text x="535" y="268" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="12.5" fill="#1c1c1e">受激吸收</text>
+  <text x="535" y="288" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="10.5" fill="#5f6368">光子被吃掉，原子跃迁到 E₂</text>
+</svg>

@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 580" width="760" height="580">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="lenzBlue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f3c88"/></marker>
+    <marker id="lenzRed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#a8322b"/></marker>
+    <marker id="lenzGray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5f6368"/></marker>
+  </defs>
+
+  <!-- ================= 左栏：磁铁靠近 ================= -->
+  <rect x="20" y="45" width="350" height="375" rx="8" fill="#f7f9fc" stroke="#d0d7e2" stroke-width="1"/>
+  <text x="195" y="70" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="13.5" fill="#1c1c1e">① 磁铁 N 极靠近（插入）</text>
+  <text x="195" y="90" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="11.5" fill="#5f6368">向下磁通增大 → 感应 B 向上 → 上端 N 极</text>
+
+  <!-- 磁铁 -->
+  <rect x="165" y="110" width="60" height="52" fill="#1f3c88"/>
+  <rect x="165" y="162" width="60" height="53" fill="#a8322b"/>
+  <text x="195" y="143" text-anchor="middle" font-family="Cambria Math, Times New Roman, serif" font-size="18" fill="#ffffff">S</text>
+  <text x="195" y="199" text-anchor="middle" font-family="Cambria Math, Times New Roman, serif" font-size="18" fill="#ffffff">N</text>
+
+  <!-- 磁铁运动方向 -->
+  <line x1="262" y1="100" x2="262" y2="158" stroke="#a8322b" stroke-width="2.2" marker-end="url(#lenzRed)"/>
+  <text x="270" y="128" font-family="Cambria Math, Times New Roman, serif" font-size="14" font-style="italic" fill="#a8322b">v</text>
+
+  <!-- 排斥力 -->
+  <line x1="138" y1="238" x2="138" y2="196" stroke="#a8322b" stroke-width="1.8" marker-end="url(#lenzRed)"/>
+  <text x="128" y="232" text-anchor="end" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="11.5" fill="#a8322b">排斥</text>
+
+  <!-- 线圈 -->
+  <ellipse cx="195" cy="262" rx="55" ry="12" fill="none" stroke="#5f6368" stroke-width="1.6"/>
+  <ellipse cx="195" cy="382" rx="55" ry="12" fill="none" stroke="#5f6368" stroke-width="1.6"/>
+  <line x1="140" y1="262" x2="140" y2="382" stroke="#5f6368" stroke-width="1.6"/>
+  <line x1="250" y1="262" x2="250" y2="382" stroke="#5f6368" stroke-width="1.6"/>
+  <path d="M140,286 C140,272 250,272 250,286" fill="none" stroke="#5f6368" stroke-width="1.6"/>
+  <path d="M140,310 C140,296 250,296 250,310" fill="none" stroke="#5f6368" stroke-width="1.6"/>
+  <path d="M140,334 C140,320 250,320 250,334" fill="none" stroke="#5f6368" stroke-width="1.6"/>
+  <path d="M140,358 C140,344 250,344 250,358" fill="none" stroke="#5f6368" stroke-width="1.6"/>
+
+  <!-- 感应 B -->
+  <line x1="195" y1="352" x2="195" y2="292" stroke="#1f3c88" stroke-width="2.2" marker-end="url(#lenzBlue)"/>
+  <text x="205" y="325" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="11.5" fill="#1f3c88">感应 B 向上</text>
+
+  <!-- 磁极标注 -->
+  <text x="195" y="246" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="12" fill="#a8322b">上端 N 极</text>
+  <text x="195" y="404" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="12" fill="#1f3c88">下端 S 极</text>
+
+  <!-- ================= 右栏：磁铁远离 ================= -->
+  <rect x="390" y="45" width="350" height="375" rx="8" fill="#f7f9fc" stroke="#d0d7e2" stroke-width="1"/>
+  <text x="565" y="70" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="13.5" fill="#1c1c1e">② 磁铁 N 极远离（拔出）</text>
+  <text x="565" y="90" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="11.5" fill="#5f6368">向下磁通减小 → 感应 B 向下 → 上端 S 极</text>
+
+  <!-- 磁铁 -->
+  <rect x="535" y="110" width="60" height="52" fill="#1f3c88"/>
+  <rect x="535" y="162" width="60" height="53" fill="#a8322b"/>
+  <text x="565" y="143" text-anchor="middle" font-family="Cambria Math, Times New Roman, serif" font-size="18" fill="#ffffff">S</text>
+  <text x="565" y="199" text-anchor="middle" font-family="Cambria Math, Times New Roman, serif" font-size="18" fill="#ffffff">N</text>
+
+  <!-- 磁铁运动方向 -->
+  <line x1="632" y1="168" x2="632" y2="110" stroke="#a8322b" stroke-width="2.2" marker-end="url(#lenzRed)"/>
+  <text x="640" y="145" font-family="Cambria Math, Times New Roman, serif" font-size="14" font-style="italic" fill="#a8322b">v</text>
+
+  <!-- 吸引力 -->
+  <line x1="508" y1="196" x2="508" y2="238" stroke="#a8322b" stroke-width="1.8" marker-end="url(#lenzRed)"/>
+  <text x="498" y="232" text-anchor="end" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="11.5" fill="#a8322b">吸引</text>
+
+  <!-- 线圈 -->
+  <ellipse cx="565" cy="262" rx="55" ry="12" fill="none" stroke="#5f6368" stroke-width="1.6"/>
+  <ellipse cx="565" cy="382" rx="55" ry="12" fill="none" stroke="#5f6368" stroke-width="1.6"/>
+  <line x1="510" y1="262" x2="510" y2="382" stroke="#5f6368" stroke-width="1.6"/>
+  <line x1="620" y1="262" x2="620" y2="382" stroke="#5f6368" stroke-width="1.6"/>
+  <path d="M510,286 C510,272 620,272 620,286" fill="none" stroke="#5f6368" stroke-width="1.6"/>
+  <path d="M510,310 C510,296 620,296 620,310" fill="none" stroke="#5f6368" stroke-width="1.6"/>
+  <path d="M510,334 C510,320 620,320 620,334" fill="none" stroke="#5f6368" stroke-width="1.6"/>
+  <path d="M510,358 C510,344 620,344 620,358" fill="none" stroke="#5f6368" stroke-width="1.6"/>
+
+  <!-- 感应 B -->
+  <line x1="565" y1="292" x2="565" y2="352" stroke="#1f3c88" stroke-width="2.2" marker-end="url(#lenzBlue)"/>
+  <text x="575" y="325" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="11.5" fill="#1f3c88">感应 B 向下</text>
+
+  <!-- 磁极标注 -->
+  <text x="565" y="246" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="12" fill="#1f3c88">上端 S 极</text>
+  <text x="565" y="404" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="12" fill="#a8322b">下端 N 极</text>
+
+  <!-- ================= 底部判据 ================= -->
+  <rect x="20" y="436" width="720" height="128" rx="8" fill="#fbf7f2" stroke="#e3d5c5" stroke-width="1"/>
+  <text x="36" y="460" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="12.5" fill="#1c1c1e">楞次定律：感应电流的磁场总是阻碍引起感应电流的磁通量的变化。判断三步：</text>
+  <text x="36" y="484" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="12" fill="#5f6368">① 看原磁通的方向，以及它在“增大”还是“减小”；</text>
+  <text x="36" y="506" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="12" fill="#5f6368">② 感应 B 取“反抗”方向：磁通增大→反向，磁通减小→同向；</text>
+  <text x="36" y="528" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="12" fill="#5f6368">③ 用右手螺旋定则，由感应 B 的方向定出感应电流的绕行方向。</text>
+  <text x="380" y="550" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="12" fill="#a8322b">口诀：来拒去留——靠近就排斥，远离就吸引（本质是能量守恒）</text>
+</svg>

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" width="640" height="320">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="arr13e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f3c88"/></marker>
+    <marker id="arr13f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#a8322b"/></marker>
+  </defs>
+
+  <rect x="50" y="210" width="540" height="110" fill="rgba(141,110,99,0.10)"/>
+  <line x1="50" y1="210" x2="590" y2="210" stroke="#8d6e63" stroke-width="2"/>
+  <line x1="320" y1="56" x2="320" y2="300" stroke="#9aa3b2" stroke-width="1" stroke-dasharray="6 4"/>
+  <text x="326" y="70" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="11" fill="#5f6368">法线</text>
+
+  <!-- 入射光：自然光 -->
+  <line x1="172" y1="110" x2="316" y2="207" stroke="#1f3c88" stroke-width="1.8" marker-end="url(#arr13e)"/>
+  <circle cx="216" cy="140" r="2" fill="#1f3c88"/>
+  <line x1="250.4" y1="160.1" x2="258" y2="171.4" stroke="#1f3c88" stroke-width="1.6"/>
+  <circle cx="253" cy="165" r="2" fill="#1f3c88"/>
+  <circle cx="290" cy="190" r="2" fill="#1f3c88"/>
+  <text x="112" y="82" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="12.5" fill="#1c1c1e">入射光：自然光</text>
+
+  <!-- 反射光：纯 s 偏振 -->
+  <line x1="324" y1="207" x2="468" y2="110" stroke="#1f3c88" stroke-width="1.8" marker-end="url(#arr13e)"/>
+  <circle cx="356" cy="186" r="2.1" fill="#1f3c88"/>
+  <circle cx="394" cy="162" r="2.1" fill="#1f3c88"/>
+  <circle cx="432" cy="136" r="2.1" fill="#1f3c88"/>
+  <text x="470" y="74" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="12.5" fill="#a8322b">反射光：完全线偏振（只有 s 分量）</text>
+
+  <!-- 折射光：部分偏振 -->
+  <line x1="324" y1="213" x2="374" y2="290" stroke="#1f3c88" stroke-width="1.8" marker-end="url(#arr13e)"/>
+  <circle cx="340" cy="237" r="2.1" fill="#1f3c88"/>
+  <line x1="351.6" y1="250.3" x2="360.6" y2="244.1" stroke="#1f3c88" stroke-width="1.6"/>
+  <circle cx="356" cy="258" r="2.1" fill="#1f3c88"/>
+  <text x="392" y="300" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="12" fill="#5f6368">折射光：部分偏振</text>
+
+  <!-- 角度标注 -->
+  <path d="M320,165 A45,45 0 0 0 282.8,184.8" fill="none" stroke="#a8322b" stroke-width="1.3"/>
+  <text x="292" y="160" font-family="Cambria Math, Times New Roman, serif" font-style="italic" font-size="13" fill="#a8322b">θ_B</text>
+  <path d="M320,255 A45,45 0 0 1 345.2,247.3" fill="none" stroke="#a8322b" stroke-width="1.3"/>
+  <text x="332" y="272" font-family="Cambria Math, Times New Roman, serif" font-style="italic" font-size="13" fill="#a8322b">θ₂</text>
+  <text x="390" y="202" font-family="Cambria Math, Times New Roman, serif" font-style="italic" font-size="12.5" fill="#a8322b">θ_B + θ₂ = 90°</text>
+
+  <text x="70" y="196" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="12.5" fill="#5f6368">n₁（空气）</text>
+  <text x="70" y="238" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="12.5" fill="#5f6368">n₂（玻璃）</text>
+
+  <text x="470" y="150" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="11.5" fill="#5f6368">● 振动垂直入射面（s 分量）</text>
+  <text x="470" y="174" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="11.5" fill="#5f6368">｜振动在入射面内（p 分量）</text>
+</svg>

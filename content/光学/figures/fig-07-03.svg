@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 340" width="640" height="340">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="arr07c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9aa3b2"/></marker>
+    <marker id="arr07d" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#a8322b"/></marker>
+  </defs>
+
+  <text x="320" y="28" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="14" fill="#1c1c1e">屏上的条纹坐标与级次：亮纹等间距排列</text>
+
+  <line x1="90" y1="265" x2="90" y2="132" stroke="#9aa3b2" stroke-width="1" marker-end="url(#arr07c)"/>
+  <text x="80" y="142" text-anchor="end" font-family="Cambria Math, Times New Roman, serif" font-size="14" font-style="italic" fill="#5f6368">I</text>
+  <line x1="82" y1="260" x2="615" y2="260" stroke="#9aa3b2" stroke-width="1" marker-end="url(#arr07c)"/>
+  <text x="608" y="278" text-anchor="end" font-family="Cambria Math, Times New Roman, serif" font-size="14" font-style="italic" fill="#5f6368">x</text>
+
+  <path d="M95,260 C107,260 118,150 130,150 C142,150 153,260 165,260 C177,260 188,150 200,150 C212,150 223,260 235,260 C247,260 258,150 270,150 C282,150 293,260 305,260 C317,260 328,150 340,150 C352,150 363,260 375,260 C387,260 398,150 410,150 C422,150 433,260 445,260 C457,260 468,150 480,150 C492,150 503,260 515,260 C527,260 538,150 550,150 C562,150 573,260 585,260" fill="none" stroke="#1f3c88" stroke-width="2"/>
+
+  <line x1="165" y1="260" x2="165" y2="268" stroke="#9aa3b2" stroke-width="1"/>
+  <line x1="235" y1="260" x2="235" y2="268" stroke="#9aa3b2" stroke-width="1"/>
+  <line x1="305" y1="260" x2="305" y2="268" stroke="#9aa3b2" stroke-width="1"/>
+  <line x1="375" y1="260" x2="375" y2="268" stroke="#9aa3b2" stroke-width="1"/>
+  <line x1="445" y1="260" x2="445" y2="268" stroke="#9aa3b2" stroke-width="1"/>
+  <line x1="515" y1="260" x2="515" y2="268" stroke="#9aa3b2" stroke-width="1"/>
+
+  <line x1="340" y1="150" x2="340" y2="285" stroke="#c8ccd4" stroke-width="1" stroke-dasharray="5 4"/>
+
+  <text x="130" y="140" text-anchor="middle" font-family="Cambria Math, Times New Roman, serif" font-size="13" font-style="italic" fill="#a8322b">−3</text>
+  <text x="200" y="140" text-anchor="middle" font-family="Cambria Math, Times New Roman, serif" font-size="13" font-style="italic" fill="#a8322b">−2</text>
+  <text x="270" y="140" text-anchor="middle" font-family="Cambria Math, Times New Roman, serif" font-size="13" font-style="italic" fill="#a8322b">−1</text>
+  <text x="340" y="140" text-anchor="middle" font-family="Cambria Math, Times New Roman, serif" font-size="13" font-style="italic" fill="#a8322b">0</text>
+  <text x="410" y="140" text-anchor="middle" font-family="Cambria Math, Times New Roman, serif" font-size="13" font-style="italic" fill="#a8322b">1</text>
+  <text x="480" y="140" text-anchor="middle" font-family="Cambria Math, Times New Roman, serif" font-size="13" font-style="italic" fill="#a8322b">2</text>
+  <text x="550" y="140" text-anchor="middle" font-family="Cambria Math, Times New Roman, serif" font-size="13" font-style="italic" fill="#a8322b">3</text>
+  <text x="340" y="124" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="11" fill="#5f6368">级次 m</text>
+
+  <line x1="272" y1="298" x2="338" y2="298" stroke="#a8322b" stroke-width="1.2" marker-start="url(#arr07d)" marker-end="url(#arr07d)"/>
+  <text x="305" y="292" text-anchor="middle" font-family="Cambria Math, Times New Roman, serif" font-size="13" font-style="italic" fill="#a8322b">Δx</text>
+  <text x="320" y="326" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="12" fill="#1c1c1e">相邻亮纹间距 Δx = λD/d，与级次 m 无关；暗纹位于相邻亮纹正中间</text>
+</svg>

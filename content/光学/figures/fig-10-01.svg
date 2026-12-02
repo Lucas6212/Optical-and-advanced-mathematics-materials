@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 330" width="640" height="330">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="arr10a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f3c88"/></marker>
+    <marker id="arr10b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5f6368"/></marker>
+  </defs>
+
+  <text x="320" y="26" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="14" fill="#1c1c1e">光遇到缝：几何阴影被"抹开"，阴影里出现明暗条纹</text>
+
+  <line x1="40" y1="115" x2="228" y2="115" stroke="#1f3c88" stroke-width="1.8" marker-end="url(#arr10a)"/>
+  <line x1="40" y1="165" x2="228" y2="165" stroke="#1f3c88" stroke-width="1.8" marker-end="url(#arr10a)"/>
+  <line x1="40" y1="215" x2="228" y2="215" stroke="#1f3c88" stroke-width="1.8" marker-end="url(#arr10a)"/>
+  <line x1="80" y1="98" x2="80" y2="232" stroke="#9aa3b2" stroke-width="1" stroke-dasharray="5 4"/>
+  <line x1="125" y1="98" x2="125" y2="232" stroke="#9aa3b2" stroke-width="1" stroke-dasharray="5 4"/>
+
+  <rect x="240" y="66" width="13" height="84" fill="#8d6e63" opacity="0.85"/>
+  <rect x="240" y="180" width="13" height="84" fill="#8d6e63" opacity="0.85"/>
+
+  <line x1="253" y1="165" x2="540" y2="78" stroke="#1f3c88" stroke-width="1.5"/>
+  <line x1="253" y1="165" x2="540" y2="118" stroke="#1f3c88" stroke-width="1.5"/>
+  <line x1="253" y1="165" x2="540" y2="165" stroke="#1f3c88" stroke-width="1.5"/>
+  <line x1="253" y1="165" x2="540" y2="212" stroke="#1f3c88" stroke-width="1.5"/>
+  <line x1="253" y1="165" x2="540" y2="252" stroke="#1f3c88" stroke-width="1.5"/>
+
+  <line x1="253" y1="150" x2="540" y2="150" stroke="#9aa3b2" stroke-width="1" stroke-dasharray="6 4"/>
+  <line x1="253" y1="180" x2="540" y2="180" stroke="#9aa3b2" stroke-width="1" stroke-dasharray="6 4"/>
+
+  <rect x="542" y="60" width="13" height="220" fill="#f0f1f3" stroke="#9aa3b2" stroke-width="1"/>
+  <rect x="542" y="148" width="13" height="34" fill="#a8322b" opacity="0.62"/>
+  <rect x="542" y="136" width="13" height="12" fill="#a8322b" opacity="0.30"/>
+  <rect x="542" y="182" width="13" height="12" fill="#a8322b" opacity="0.30"/>
+  <rect x="542" y="127" width="13" height="9" fill="#a8322b" opacity="0.15"/>
+  <rect x="542" y="194" width="13" height="9" fill="#a8322b" opacity="0.15"/>
+  <rect x="542" y="120" width="13" height="7" fill="#a8322b" opacity="0.08"/>
+  <rect x="542" y="203" width="13" height="7" fill="#a8322b" opacity="0.08"/>
+
+  <text x="36" y="52" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="12.5" fill="#5f6368">平行光</text>
+  <text x="298" y="64" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="12.5" fill="#1f3c88">衍射光拐进几何阴影</text>
+  <text x="322" y="141" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="11.5" fill="#5f6368">几何阴影边界</text>
+  <text x="238" y="302" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="12.5" fill="#1c1c1e">带缝的障碍物</text>
+  <line x1="288" y1="292" x2="250" y2="266" stroke="#9aa3b2" stroke-width="1"/>
+  <text x="472" y="302" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="12.5" fill="#1c1c1e">屏：中央亮纹 + 两侧明暗条纹</text>
+  <line x1="500" y1="292" x2="549" y2="272" stroke="#9aa3b2" stroke-width="1"/>
+  <text x="266" y="158" font-family="Cambria Math, Times New Roman, serif" font-size="14" font-style="italic" fill="#a8322b">a</text>
+  <line x1="262" y1="150" x2="262" y2="180" stroke="#a8322b" stroke-width="1.2"/>
+</svg>

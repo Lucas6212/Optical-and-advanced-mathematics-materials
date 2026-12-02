@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 560" width="700" height="560">
+  <rect x="0" y="0" width="700" height="560" rx="16" fill="#FFFFFF"/>
+  <text x="30" y="40" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="20" font-weight="bold" fill="#b06a00">各纵模：频率严格等间隔，波长几乎重合</text>
+  <text x="30" y="66" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="13" fill="#5f6368">q 每加 1，频率加 Δν = c/2L（每一对都一样）；波长 λ_q = 2nL/q 越往下越短，相邻只差 Δλ ≈ λ²/(2nL)</text>
+
+  <text x="60" y="106" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="14" fill="#b06a00">① 频率轴（L = 0.50 m，n ≈ 1）：Δν = 300 MHz，梳齿严格等距</text>
+  <text x="62" y="214" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="12" fill="#5f6368">频率 ν</text>
+  <line x1="95" y1="225" x2="655" y2="225" stroke="#1c1c1e" stroke-width="1.6"/>
+  <line x1="122" y1="225" x2="122" y2="196" stroke="#b06a00" stroke-width="3"/>
+  <line x1="196" y1="225" x2="196" y2="196" stroke="#b06a00" stroke-width="3"/>
+  <line x1="270" y1="225" x2="270" y2="196" stroke="#b06a00" stroke-width="3"/>
+  <line x1="344" y1="225" x2="344" y2="196" stroke="#b06a00" stroke-width="3"/>
+  <line x1="418" y1="225" x2="418" y2="196" stroke="#b06a00" stroke-width="3"/>
+  <line x1="492" y1="225" x2="492" y2="196" stroke="#b06a00" stroke-width="3"/>
+  <line x1="566" y1="225" x2="566" y2="196" stroke="#b06a00" stroke-width="3"/>
+  <line x1="640" y1="225" x2="640" y2="196" stroke="#b06a00" stroke-width="3"/>
+
+  <line x1="270" y1="184" x2="344" y2="184" stroke="#1f3c88" stroke-width="1.4"/>
+  <path d="M270,184 l7,-3 l0,6 z" fill="#1f3c88"/>
+  <path d="M344,184 l-7,-3 l0,6 z" fill="#1f3c88"/>
+  <text x="307" y="174" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="13" fill="#1f3c88">Δν = c/2L = 300 MHz</text>
+
+  <text x="196" y="247" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="13" fill="#1f3c88">ν<tspan font-size="9" dy="4">q−1</tspan></text>
+  <text x="270" y="247" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="13" fill="#1f3c88">ν<tspan font-size="9" dy="4">q</tspan></text>
+  <text x="344" y="247" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="13" fill="#1f3c88">ν<tspan font-size="9" dy="4">q+1</tspan></text>
+  <text x="90" y="247" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="12" fill="#5f6368">…</text>
+  <text x="555" y="247" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="12" fill="#5f6368">ν 增大 →</text>
+  <text x="430" y="247" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="12" fill="#5f6368">…</text>
+
+  <text x="60" y="300" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="14" fill="#0f766e">② 波长轴：越往短波（左边）梳齿越密；相邻只差 Δλ ≈ λ²/(2nL) ≈ 0.4 pm</text>
+  <text x="512" y="412" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="12" fill="#5f6368">波长 λ（往右变长）</text>
+  <line x1="95" y1="390" x2="655" y2="390" stroke="#1c1c1e" stroke-width="1.6"/>
+  <line x1="100" y1="390" x2="100" y2="364" stroke="#0f766e" stroke-width="2.6"/>
+  <line x1="152" y1="390" x2="152" y2="364" stroke="#0f766e" stroke-width="2.6"/>
+  <line x1="205" y1="390" x2="205" y2="364" stroke="#0f766e" stroke-width="2.6"/>
+  <line x1="259" y1="390" x2="259" y2="364" stroke="#0f766e" stroke-width="2.6"/>
+  <line x1="314" y1="390" x2="314" y2="364" stroke="#0f766e" stroke-width="2.6"/>
+  <line x1="370" y1="390" x2="370" y2="364" stroke="#0f766e" stroke-width="2.6"/>
+  <line x1="427" y1="390" x2="427" y2="364" stroke="#0f766e" stroke-width="2.6"/>
+  <line x1="485" y1="390" x2="485" y2="364" stroke="#0f766e" stroke-width="2.6"/>
+  <line x1="544" y1="390" x2="544" y2="364" stroke="#0f766e" stroke-width="2.6"/>
+  <line x1="604" y1="390" x2="604" y2="364" stroke="#0f766e" stroke-width="2.6"/>
+
+  <line x1="485" y1="352" x2="544" y2="352" stroke="#a8322b" stroke-width="1.4"/>
+  <path d="M485,352 l7,-3 l0,6 z" fill="#a8322b"/>
+  <path d="M544,352 l-7,-3 l0,6 z" fill="#a8322b"/>
+  <text x="515" y="344" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="12" fill="#a8322b">Δλ ≈ 0.4 pm</text>
+
+  <text x="100" y="412" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="12" fill="#1f3c88">← q 增大（波长变短）</text>
+  <text x="60" y="434" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="12" fill="#5f6368">真实差异只有相对 6×10⁻⁷（百万分之零点几），为了让你看清，图里把疏密差别夸大了</text>
+
+  <rect x="55" y="452" width="590" height="92" rx="10" fill="#f1f4fa"/>
+  <text x="75" y="478" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="13" fill="#1c1c1e">同一横模的两个纵模：光斑形状与尺寸完全一样（同一个 w₀，同一个 w(z)）</text>
+  <text x="75" y="500" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="13" fill="#1f3c88">换纵模只是换 q：q 差 1 → 频率差 300 MHz、波长差 0.4 pm</text>
+  <text x="75" y="522" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="13" fill="#1f3c88">所以纵模管频率，横模管形状</text>
+</svg>

@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 590" width="760" height="590">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="motBlue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f3c88"/></marker>
+    <marker id="motRed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#a8322b"/></marker>
+    <marker id="motGray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5f6368"/></marker>
+  </defs>
+
+  <!-- ================= 左栏：棒向右 ================= -->
+  <rect x="20" y="45" width="350" height="375" rx="8" fill="#f7f9fc" stroke="#d0d7e2" stroke-width="1"/>
+  <text x="195" y="70" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="13.5" fill="#1c1c1e">① 导体棒向右滑：回路面积增大</text>
+  <text x="195" y="90" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="11.5" fill="#5f6368">向里的磁通增大 → 感应 B 向外 → 电流逆时针</text>
+
+  <!-- 导轨 -->
+  <line x1="60" y1="180" x2="340" y2="180" stroke="#5f6368" stroke-width="3"/>
+  <line x1="60" y1="330" x2="340" y2="330" stroke="#5f6368" stroke-width="3"/>
+  <line x1="60" y1="180" x2="60" y2="330" stroke="#5f6368" stroke-width="3"/>
+  <!-- 电阻 -->
+  <rect x="48" y="230" width="24" height="44" fill="#ffffff" stroke="#5f6368" stroke-width="1.5"/>
+  <text x="60" y="256" text-anchor="middle" font-family="Cambria Math, Times New Roman, serif" font-size="13" font-style="italic" fill="#5f6368">R</text>
+
+  <!-- 导体棒 -->
+  <line x1="250" y1="180" x2="250" y2="330" stroke="#a8322b" stroke-width="4"/>
+  <text x="250" y="352" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="11" fill="#a8322b">导体棒</text>
+
+  <!-- 速度 -->
+  <line x1="258" y1="270" x2="316" y2="270" stroke="#a8322b" stroke-width="2.2" marker-end="url(#motRed)"/>
+  <text x="322" y="266" font-family="Cambria Math, Times New Roman, serif" font-size="15" font-style="italic" fill="#a8322b">v</text>
+
+  <!-- B 符号 -->
+  <text x="300" y="112" text-anchor="end" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="11.5" fill="#5f6368">⊗ B 垂直纸面向里</text>
+  <g stroke="#5f6368" stroke-width="1.2">
+    <g><circle cx="95" cy="215" r="7" fill="none"/><line x1="91" y1="211" x2="99" y2="219"/><line x1="91" y1="219" x2="99" y2="211"/></g>
+    <g><circle cx="155" cy="215" r="7" fill="none"/><line x1="151" y1="211" x2="159" y2="219"/><line x1="151" y1="219" x2="159" y2="211"/></g>
+    <g><circle cx="215" cy="215" r="7" fill="none"/><line x1="211" y1="211" x2="219" y2="219"/><line x1="211" y1="219" x2="219" y2="211"/></g>
+    <g><circle cx="310" cy="215" r="7" fill="none"/><line x1="306" y1="211" x2="314" y2="219"/><line x1="306" y1="219" x2="314" y2="211"/></g>
+    <g><circle cx="95" cy="295" r="7" fill="none"/><line x1="91" y1="291" x2="99" y2="299"/><line x1="91" y1="299" x2="99" y2="291"/></g>
+    <g><circle cx="155" cy="295" r="7" fill="none"/><line x1="151" y1="291" x2="159" y2="299"/><line x1="151" y1="299" x2="159" y2="291"/></g>
+    <g><circle cx="215" cy="295" r="7" fill="none"/><line x1="211" y1="291" x2="219" y2="299"/><line x1="211" y1="299" x2="219" y2="291"/></g>
+    <g><circle cx="310" cy="295" r="7" fill="none"/><line x1="306" y1="291" x2="314" y2="299"/><line x1="306" y1="299" x2="314" y2="291"/></g>
+  </g>
+
+  <!-- 电流箭头（逆时针） -->
+  <line x1="250" y1="305" x2="250" y2="212" stroke="#1f3c88" stroke-width="2" marker-end="url(#motBlue)"/>
+  <text x="258" y="258" font-family="Cambria Math, Times New Roman, serif" font-size="14" font-style="italic" fill="#1f3c88">I</text>
+  <line x1="238" y1="168" x2="130" y2="168" stroke="#1f3c88" stroke-width="2" marker-end="url(#motBlue)"/>
+  <line x1="74" y1="190" x2="74" y2="222" stroke="#1f3c88" stroke-width="2" marker-end="url(#motBlue)"/>
+  <line x1="74" y1="282" x2="74" y2="316" stroke="#1f3c88" stroke-width="2" marker-end="url(#motBlue)"/>
+  <line x1="120" y1="342" x2="228" y2="342" stroke="#1f3c88" stroke-width="2" marker-end="url(#motBlue)"/>
+  <text x="195" y="405" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="12" fill="#1f3c88">感应电流：逆时针（棒中电流向上）</text>
+
+  <!-- ================= 右栏：棒向左 ================= -->
+  <rect x="390" y="45" width="350" height="375" rx="8" fill="#f7f9fc" stroke="#d0d7e2" stroke-width="1"/>
+  <text x="565" y="70" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="13.5" fill="#1c1c1e">② 导体棒向左滑：回路面积减小</text>
+  <text x="565" y="90" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="11.5" fill="#5f6368">向里的磁通减小 → 感应 B 向里 → 电流顺时针</text>
+
+  <!-- 导轨 -->
+  <line x1="410" y1="180" x2="690" y2="180" stroke="#5f6368" stroke-width="3"/>
+  <line x1="410" y1="330" x2="690" y2="330" stroke="#5f6368" stroke-width="3"/>
+  <line x1="410" y1="180" x2="410" y2="330" stroke="#5f6368" stroke-width="3"/>
+  <rect x="398" y="230" width="24" height="44" fill="#ffffff" stroke="#5f6368" stroke-width="1.5"/>
+  <text x="410" y="256" text-anchor="middle" font-family="Cambria Math, Times New Roman, serif" font-size="13" font-style="italic" fill="#5f6368">R</text>
+
+  <!-- 导体棒 -->
+  <line x1="560" y1="180" x2="560" y2="330" stroke="#a8322b" stroke-width="4"/>
+  <text x="560" y="352" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="11" fill="#a8322b">导体棒</text>
+
+  <!-- 速度 -->
+  <line x1="552" y1="270" x2="494" y2="270" stroke="#a8322b" stroke-width="2.2" marker-end="url(#motRed)"/>
+  <text x="486" y="266" text-anchor="end" font-family="Cambria Math, Times New Roman, serif" font-size="15" font-style="italic" fill="#a8322b">v</text>
+
+  <!-- B 符号 -->
+  <text x="670" y="112" text-anchor="end" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="11.5" fill="#5f6368">⊗ B 垂直纸面向里</text>
+  <g stroke="#5f6368" stroke-width="1.2">
+    <g><circle cx="445" cy="215" r="7" fill="none"/><line x1="441" y1="211" x2="449" y2="219"/><line x1="441" y1="219" x2="449" y2="211"/></g>
+    <g><circle cx="505" cy="215" r="7" fill="none"/><line x1="501" y1="211" x2="509" y2="219"/><line x1="501" y1="219" x2="509" y2="211"/></g>
+    <g><circle cx="565" cy="215" r="7" fill="none"/><line x1="561" y1="211" x2="569" y2="219"/><line x1="561" y1="219" x2="569" y2="211"/></g>
+    <g><circle cx="650" cy="215" r="7" fill="none"/><line x1="646" y1="211" x2="654" y2="219"/><line x1="646" y1="219" x2="654" y2="211"/></g>
+    <g><circle cx="445" cy="295" r="7" fill="none"/><line x1="441" y1="291" x2="449" y2="299"/><line x1="441" y1="299" x2="449" y2="291"/></g>
+    <g><circle cx="505" cy="295" r="7" fill="none"/><line x1="501" y1="291" x2="509" y2="299"/><line x1="501" y1="299" x2="509" y2="291"/></g>
+    <g><circle cx="565" cy="295" r="7" fill="none"/><line x1="561" y1="291" x2="569" y2="299"/><line x1="561" y1="299" x2="569" y2="291"/></g>
+    <g><circle cx="650" cy="295" r="7" fill="none"/><line x1="646" y1="291" x2="654" y2="299"/><line x1="646" y1="299" x2="654" y2="291"/></g>
+  </g>
+
+  <!-- 电流箭头（顺时针） -->
+  <line x1="560" y1="212" x2="560" y2="305" stroke="#1f3c88" stroke-width="2" marker-end="url(#motBlue)"/>
+  <text x="570" y="258" font-family="Cambria Math, Times New Roman, serif" font-size="14" font-style="italic" fill="#1f3c88">I</text>
+  <line x1="572" y1="168" x2="680" y2="168" stroke="#1f3c88" stroke-width="2" marker-end="url(#motBlue)"/>
+  <line x1="424" y1="316" x2="424" y2="282" stroke="#1f3c88" stroke-width="2" marker-end="url(#motBlue)"/>
+  <line x1="424" y1="222" x2="424" y2="190" stroke="#1f3c88" stroke-width="2" marker-end="url(#motBlue)"/>
+  <line x1="680" y1="342" x2="572" y2="342" stroke="#1f3c88" stroke-width="2" marker-end="url(#motBlue)"/>
+  <text x="565" y="405" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="12" fill="#1f3c88">感应电流：顺时针（棒中电流向下）</text>
+
+  <!-- ================= 底部约定 ================= -->
+  <rect x="20" y="440" width="720" height="132" rx="8" fill="#fbf7f2" stroke="#e3d5c5" stroke-width="1"/>
+  <text x="36" y="464" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="12.5" fill="#1c1c1e">读图约定：纸面＝屏幕平面；观察者站在纸面前方。</text>
+  <text x="36" y="486" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="12" fill="#5f6368">⊗ ＝ 垂直纸面向里（远离你）；⊙ ＝ 垂直纸面向外（朝你）。</text>
+  <text x="36" y="508" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="12" fill="#5f6368">顺时针/逆时针均指“从纸面前方看”；若从纸面背后看，两者互换。</text>
+  <text x="36" y="530" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="12" fill="#5f6368">判方向两条路：① 面积增→阻碍增（增反减同）；② v×B 指向正电荷受力方向 → 棒中电流方向。</text>
+  <text x="36" y="552" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="12" fill="#a8322b">本例：棒向右（v 向右）× B 向里 ⇒ v×B 向上 ⇒ 棒中电流向上 ⇒ 回路逆时针。</text>
+</svg>

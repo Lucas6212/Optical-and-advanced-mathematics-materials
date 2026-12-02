@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 520" width="720" height="520" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif" role="img" aria-label="三维平面波：等相位面是平面，E 垂直 B 垂直 k">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#5f6368"/>
+    </marker>
+  </defs>
+  <rect width="720" height="520" rx="16" fill="#FFFFFF"/>
+
+  <text x="30" y="40" fill="#b06a00" font-size="18" font-weight="700">三维平面波：等相位面是一族平行的"相位墙"</text>
+  <text x="30" y="64" fill="#1c1c1e" font-size="13">相位 k·r = 常数的点构成垂直于 k 的平面；E、B 都垂直于 k，且互成右手系</text>
+
+  <!-- 等相位面（竖条） -->
+  <g fill="rgba(62,95,224,.16)" stroke="rgba(126,151,242,.55)" stroke-width="1.6">
+    <rect x="90" y="150" width="10" height="210" rx="2"/>
+    <rect x="160" y="150" width="10" height="210" rx="2"/>
+    <rect x="230" y="150" width="10" height="210" rx="2"/>
+    <rect x="300" y="150" width="10" height="210" rx="2"/>
+    <rect x="370" y="150" width="10" height="210" rx="2"/>
+    <rect x="440" y="150" width="10" height="210" rx="2"/>
+  </g>
+
+  <!-- 波长标注 -->
+  <path d="M100 420 L390 420" stroke="rgba(255,255,255,.3)" stroke-width="1.2"/>
+  <path d="M100 414 L100 426 M390 414 L390 426" stroke="rgba(255,255,255,.3)" stroke-width="1.2"/>
+  <text x="245" y="412" text-anchor="middle" fill="#1c1c1e" font-size="13">一个波长 λ（波峰到波峰）</text>
+
+  <!-- 传播方向 k 箭头 -->
+  <path d="M60 300 L600 300" stroke="#b06a00" stroke-width="3.2" marker-end="url(#arrow)"/>
+  <text x="640" y="290" fill="#b06a00" font-size="16" font-weight="700">k</text>
+  <text x="640" y="310" fill="#5f6368" font-size="12">传播方向</text>
+
+  <!-- E 向量（竖直） -->
+  <path d="M310 150 L310 110" stroke="#1f3c88" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M310 360 L310 400" stroke="#1f3c88" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="336" y="106" fill="#1f3c88" font-size="15" font-weight="700">E</text>
+  <text x="336" y="128" fill="#5f6368" font-size="11.5">振动方向</text>
+
+  <!-- B 向量（垂直纸面：⊙ 表示指向读者） -->
+  <circle cx="310" cy="255" r="16" fill="none" stroke="#b06a00" stroke-width="2.6"/>
+  <circle cx="310" cy="255" r="4.5" fill="#b06a00"/>
+  <text x="340" y="248" fill="#b06a00" font-size="15" font-weight="700">B</text>
+  <text x="340" y="266" fill="#5f6368" font-size="11.5">指向读者（⊙）</text>
+
+  <!-- 右手系提示 -->
+  <rect x="470" y="96" width="196" height="128" rx="12" fill="#f1f4fa" stroke="rgba(255,255,255,.16)"/>
+  <text x="490" y="122" fill="#b06a00" font-size="13.5" font-weight="700">右手系规则</text>
+  <text x="490" y="146" fill="#1c1c1e" font-size="12.5">四指：从 E 弯向 B</text>
+  <text x="490" y="168" fill="#1c1c1e" font-size="12.5">拇指：指向 k</text>
+  <text x="490" y="196" fill="#5f6368" font-size="12">E ⊥ B ⊥ k 两两垂直</text>
+
+  <!-- 底部横式 -->
+  <text x="360" y="470" text-anchor="middle" fill="#1c1c1e" font-size="13">B = (1/v) k̂ × E　→　E 和 B 同相（同一个 cos），振幅之比 B₀ = E₀/v</text>
+</svg>

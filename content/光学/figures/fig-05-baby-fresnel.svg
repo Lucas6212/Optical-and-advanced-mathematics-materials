@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 600" width="720" height="600" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif" role="img" aria-label="菲涅耳公式推导的几何设置：s 偏振与 p 偏振">
+  <defs>
+    <marker id="fGold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#b06a00"/></marker>
+    <marker id="fBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#1f3c88"/></marker>
+    <marker id="fTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#0f766e"/></marker>
+  </defs>
+  <rect width="720" height="600" fill="#FFFFFF"/>
+
+  <text x="360" y="36" text-anchor="middle" fill="#b06a00" font-size="19" font-weight="700">菲涅耳公式的推导：先分 s / p，再解两个边界方程</text>
+  <text x="360" y="58" text-anchor="middle" fill="#5f6368" font-size="13">切向 E 连续 + 切向 H 连续 → 两个方程、两个未知数（r 和 t）</text>
+
+  <!-- ===== 左：s 偏振 ===== -->
+  <rect x="22" y="76" width="326" height="352" rx="12" fill="rgba(255,255,255,.03)" stroke="rgba(255,255,255,.10)"/>
+  <text x="185" y="102" text-anchor="middle" fill="#1c1c1e" font-size="14" font-weight="700">s 偏振：E 垂直纸面（⊙ 朝外）</text>
+
+  <line x1="42" y1="300" x2="328" y2="300" stroke="#1f3c88" stroke-width="2"/>
+  <line x1="185" y1="112" x2="185" y2="418" stroke="#5f6368" stroke-width="1.2" stroke-dasharray="5 4"/>
+  <text x="196" y="128" fill="#5f6368" font-size="11.5">法线</text>
+  <text x="310" y="292" text-anchor="end" fill="#1c1c1e" font-size="11.5">分界面</text>
+
+  <!-- 三束光 -->
+  <line x1="78" y1="158" x2="178" y2="292" stroke="#b06a00" stroke-width="2.6" marker-end="url(#fGold)"/>
+  <line x1="192" y1="292" x2="292" y2="158" stroke="#1f3c88" stroke-width="2.6" marker-end="url(#fBlue)"/>
+  <line x1="192" y1="308" x2="252" y2="404" stroke="#0f766e" stroke-width="2.6" marker-end="url(#fTeal)"/>
+  <text x="92" y="180" fill="#b06a00" font-size="11.5">入射</text>
+  <text x="240" y="180" fill="#1f3c88" font-size="11.5">反射</text>
+  <text x="258" y="392" fill="#0f766e" font-size="11.5">折射</text>
+
+  <!-- 角度标注 -->
+  <text x="160" y="262" fill="#1c1c1e" font-size="11.5">θ₁</text>
+  <text x="206" y="262" fill="#1c1c1e" font-size="11.5">θ₁′</text>
+  <text x="202" y="332" fill="#1c1c1e" font-size="11.5">θ₂</text>
+
+  <!-- E 符号：圆点 -->
+  <g fill="none" stroke="#b06a00" stroke-width="1.6">
+    <circle cx="122" cy="206" r="8"/><circle cx="248" cy="206" r="8"/><circle cx="222" cy="362" r="8"/>
+  </g>
+  <g fill="#b06a00">
+    <circle cx="122" cy="206" r="2.6"/><circle cx="248" cy="206" r="2.6"/><circle cx="222" cy="362" r="2.6"/>
+  </g>
+  <text x="185" y="420" text-anchor="middle" fill="#1c1c1e" font-size="11.5">三个波的 E 都同向（⊙ 垂直纸面向外）</text>
+
+  <!-- ===== 右：p 偏振 ===== -->
+  <rect x="372" y="76" width="326" height="352" rx="12" fill="rgba(255,255,255,.03)" stroke="rgba(255,255,255,.10)"/>
+  <text x="535" y="102" text-anchor="middle" fill="#1c1c1e" font-size="14" font-weight="700">p 偏振：E 在纸面内（箭头）</text>
+
+  <line x1="392" y1="300" x2="678" y2="300" stroke="#1f3c88" stroke-width="2"/>
+  <line x1="535" y1="112" x2="535" y2="418" stroke="#5f6368" stroke-width="1.2" stroke-dasharray="5 4"/>
+  <text x="546" y="128" fill="#5f6368" font-size="11.5">法线</text>
+  <text x="660" y="292" text-anchor="end" fill="#1c1c1e" font-size="11.5">分界面</text>
+
+  <line x1="428" y1="158" x2="528" y2="292" stroke="#b06a00" stroke-width="2.6" marker-end="url(#fGold)"/>
+  <line x1="542" y1="292" x2="642" y2="158" stroke="#1f3c88" stroke-width="2.6" marker-end="url(#fBlue)"/>
+  <line x1="542" y1="308" x2="602" y2="404" stroke="#0f766e" stroke-width="2.6" marker-end="url(#fTeal)"/>
+  <text x="442" y="180" fill="#b06a00" font-size="11.5">入射</text>
+  <text x="590" y="180" fill="#1f3c88" font-size="11.5">反射</text>
+  <text x="608" y="392" fill="#0f766e" font-size="11.5">折射</text>
+
+  <text x="510" y="262" fill="#1c1c1e" font-size="11.5">θ₁</text>
+  <text x="556" y="262" fill="#1c1c1e" font-size="11.5">θ₁′</text>
+  <text x="552" y="332" fill="#1c1c1e" font-size="11.5">θ₂</text>
+
+  <!-- E 箭头：垂直于各射线、在纸面内 -->
+  <line x1="455" y1="205" x2="477" y2="188" stroke="#b06a00" stroke-width="2.4" marker-end="url(#fGold)"/>
+  <text x="480" y="184" fill="#b06a00" font-size="11">E</text>
+  <line x1="585" y1="205" x2="607" y2="222" stroke="#1f3c88" stroke-width="2.4" marker-end="url(#fBlue)"/>
+  <text x="610" y="232" fill="#1f3c88" font-size="11">E</text>
+  <line x1="575" y1="360" x2="553" y2="377" stroke="#0f766e" stroke-width="2.4" marker-end="url(#fTeal)"/>
+  <text x="534" y="382" fill="#0f766e" font-size="11">E</text>
+  <text x="535" y="420" text-anchor="middle" fill="#1c1c1e" font-size="11.5">E 在纸面内；H 则垂直纸面向外（⊙）</text>
+
+  <!-- 底部：两对方程 -->
+  <rect x="22" y="446" width="676" height="132" rx="12" fill="#f1f4fa"/>
+  <text x="40" y="472" fill="#b06a00" font-size="13" font-weight="700">s 偏振的两个方程：</text>
+  <text x="40" y="496" fill="#1c1c1e" font-size="13">切向 E：1 + r = t　　切向 H：n₁(1 − r)cosθ₁ = n₂ t cosθ₂</text>
+  <text x="40" y="526" fill="#b06a00" font-size="13" font-weight="700">p 偏振的两个方程：</text>
+  <text x="40" y="550" fill="#1c1c1e" font-size="13">切向 E：(1 − r)cosθ₁ = t cosθ₂　　切向 H：n₁(1 + r) = n₂ t</text>
+  <text x="40" y="572" fill="#5f6368" font-size="11.5">两对方程各解一次，就得到 (5-4) 的 r_s、t_s 与 (5-5) 的 r_p、t_p。</text>
+</svg>

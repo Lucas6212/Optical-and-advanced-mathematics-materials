@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 340" width="640" height="340">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="arr18a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9aa3b2"/></marker>
+    <marker id="arr18b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#a8322b"/></marker>
+  </defs>
+
+  <text x="175" y="30" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="13" fill="#1c1c1e">均匀加宽：整条曲线按比例下降</text>
+  <text x="470" y="30" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="13" fill="#1c1c1e">非均匀加宽：局部烧孔</text>
+
+  <line x1="60" y1="270" x2="302" y2="270" stroke="#9aa3b2" stroke-width="1" marker-end="url(#arr18a)"/>
+  <line x1="65" y1="270" x2="65" y2="60" stroke="#9aa3b2" stroke-width="1" marker-end="url(#arr18a)"/>
+  <text x="48" y="56" font-family="Cambria Math, Times New Roman, serif" font-size="13" font-style="italic" fill="#1c1c1e">G(ν)</text>
+  <text x="298" y="290" font-family="Cambria Math, Times New Roman, serif" font-size="13" font-style="italic" fill="#1c1c1e">ν</text>
+  <text x="175" y="290" text-anchor="middle" font-family="Cambria Math, Times New Roman, serif" font-size="12" font-style="italic" fill="#5f6368">ν0</text>
+
+  <line x1="70" y1="50" x2="95" y2="50" stroke="#1f3c88" stroke-width="2.2"/>
+  <text x="100" y="54" font-family="Cambria Math, Times New Roman, serif" font-size="11" font-style="italic" fill="#1c1c1e">I=0</text>
+  <line x1="70" y1="66" x2="95" y2="66" stroke="#a8322b" stroke-width="2.2" stroke-dasharray="6 4"/>
+  <text x="100" y="70" font-family="Cambria Math, Times New Roman, serif" font-size="11" font-style="italic" fill="#1c1c1e">I=Is</text>
+
+  <polyline fill="none" stroke="#1f3c88" stroke-width="2.2" points="70,269.2 85,266.5 100,258.2 115,237.9 130,200.1 145,148.2 160,99.9 175,80 190,99.9 205,148.2 220,200.1 235,237.9 250,258.2 265,266.5 280,269.2"/>
+  <polyline fill="none" stroke="#a8322b" stroke-width="2.2" stroke-dasharray="6 4" points="70,269.6 85,268.3 100,264.1 115,253.9 130,235.1 145,209.1 160,185 175,175 190,185 205,209.1 220,235.1 235,253.9 250,264.1 265,268.3 280,269.6"/>
+  <line x1="175" y1="84" x2="175" y2="171" stroke="#a8322b" stroke-width="1.4" marker-start="url(#arr18b)" marker-end="url(#arr18b)"/>
+
+  <line x1="340" y1="270" x2="606" y2="270" stroke="#9aa3b2" stroke-width="1" marker-end="url(#arr18a)"/>
+  <line x1="345" y1="270" x2="345" y2="60" stroke="#9aa3b2" stroke-width="1" marker-end="url(#arr18a)"/>
+  <text x="328" y="56" font-family="Cambria Math, Times New Roman, serif" font-size="13" font-style="italic" fill="#1c1c1e">G(ν)</text>
+  <text x="602" y="290" font-family="Cambria Math, Times New Roman, serif" font-size="13" font-style="italic" fill="#1c1c1e">ν</text>
+  <text x="470" y="290" text-anchor="middle" font-family="Cambria Math, Times New Roman, serif" font-size="12" font-style="italic" fill="#5f6368">ν0</text>
+  <text x="520" y="290" text-anchor="middle" font-family="Cambria Math, Times New Roman, serif" font-size="12" font-style="italic" fill="#a8322b">ν1</text>
+
+  <line x1="352" y1="50" x2="377" y2="50" stroke="#1f3c88" stroke-width="2.2"/>
+  <text x="382" y="54" font-family="Cambria Math, Times New Roman, serif" font-size="11" font-style="italic" fill="#1c1c1e">I=0</text>
+  <line x1="352" y1="66" x2="377" y2="66" stroke="#a8322b" stroke-width="2.2" stroke-dasharray="6 4"/>
+  <text x="382" y="70" font-family="Cambria Math, Times New Roman, serif" font-size="11" font-style="italic" fill="#1c1c1e">I=Is</text>
+
+  <polyline fill="none" stroke="#1f3c88" stroke-width="2.2" points="350,266.5 380,250.1 410,200.1 440,122.0 470,80 500,122.0 530,200.1 560,250.1 590,266.5"/>
+  <polyline fill="none" stroke="#a8322b" stroke-width="2.2" stroke-dasharray="6 4" points="350,266.5 380,250.1 410,200.1 440,122.0 470,80 490,100 500,122.0 508,150 514,205 520,240 526,205 532,200.1 560,250.1 590,266.5"/>
+  <line x1="520" y1="130" x2="520" y2="212" stroke="#a8322b" stroke-width="1.6" marker-end="url(#arr18b)"/>
+  <text x="548" y="122" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="12" fill="#a8322b">烧孔</text>
+
+  <text x="320" y="326" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="12.5" fill="#1c1c1e">均匀：形状不变、整体变矮；非均匀：局部凹陷，其余不动</text>
+</svg>

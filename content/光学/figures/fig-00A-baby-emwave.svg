@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 520" font-family="'Segoe UI','Microsoft YaHei','PingFang SC',sans-serif">
+  <rect width="700" height="520" rx="16" fill="#FFFFFF"/>
+  <text x="350" y="40" text-anchor="middle" font-size="22" font-weight="bold" fill="#b06a00">电磁波：电 ↔ 磁互相激发，脱离电荷，以光速 c 传播</text>
+
+  <!-- 三个步骤卡 -->
+  <rect x="34" y="64" width="196" height="120" rx="14" fill="#f1f4fa"/>
+  <text x="132" y="94" text-anchor="middle" font-size="16" fill="#1f3c88">① 变化的电场</text>
+  <text x="132" y="118" text-anchor="middle" font-size="16" fill="#1f3c88">生磁场</text>
+  <text x="132" y="148" text-anchor="middle" font-size="13" fill="#5f6368">∂D/∂t 被记成</text>
+  <text x="132" y="168" text-anchor="middle" font-size="13" fill="#5f6368">"位移电流"（0.9）</text>
+
+  <rect x="252" y="64" width="196" height="120" rx="14" fill="#f1f4fa"/>
+  <text x="350" y="94" text-anchor="middle" font-size="16" fill="#b06a00">② 变化的磁场</text>
+  <text x="350" y="118" text-anchor="middle" font-size="16" fill="#b06a00">生电场</text>
+  <text x="350" y="148" text-anchor="middle" font-size="13" fill="#5f6368">法拉第定律</text>
+  <text x="350" y="168" text-anchor="middle" font-size="13" fill="#5f6368">∮E·dl = −∂Φ_B/∂t（0.8）</text>
+
+  <rect x="470" y="64" width="196" height="120" rx="14" fill="#f1f4fa"/>
+  <text x="568" y="94" text-anchor="middle" font-size="16" fill="#1f3c88">③ 脱离电荷</text>
+  <text x="568" y="118" text-anchor="middle" font-size="16" fill="#1f3c88">自持传播</text>
+  <text x="568" y="148" text-anchor="middle" font-size="13" fill="#5f6368">无需介质、无需电荷</text>
+  <text x="568" y="168" text-anchor="middle" font-size="13" fill="#5f6368">真空里照样存在</text>
+
+  <!-- 循环箭头 -->
+  <g stroke="#b06a00" stroke-width="2.5" fill="none">
+    <path d="M228 178 C 290 210, 410 210, 474 178" marker-end="none"/>
+    <path d="M474 178 C 410 210, 290 210, 228 178"/>
+  </g>
+  <text x="350" y="212" text-anchor="middle" font-size="14" fill="#b06a00">① 与 ② 首尾相接 → 不断循环</text>
+
+  <!-- 光速结果 -->
+  <rect x="150" y="228" width="400" height="66" rx="14" fill="#f1f4fa"/>
+  <text x="350" y="258" text-anchor="middle" font-size="19" fill="#b06a00">c = 1/√(ε₀μ₀) ≈ 3.0×10⁸ m·s⁻¹ = 光速</text>
+  <text x="350" y="282" text-anchor="middle" font-size="14" fill="#5f6368">不是假设，是从两个电磁常数"算"出来的（0.10）</text>
+
+  <!-- 电磁波结构示意 -->
+  <text x="350" y="330" text-anchor="middle" font-size="16" fill="#1c1c1e">电磁波结构：E 与 B 互相垂直，随波一起前进</text>
+  <g stroke="#5f6368" stroke-width="2">
+    <line x1="60" y1="452" x2="640" y2="452"/>
+    <text x="648" y="456" font-size="13" fill="#5f6368">传播方向 z</text>
+  </g>
+
+  <!-- E 波（竖直） -->
+  <g stroke="#1f3c88" stroke-width="3" fill="none">
+    <path d="M90 452 C 110 330, 130 330, 150 452"/>
+    <path d="M150 452 C 170 574, 190 574, 210 452"/>
+    <path d="M210 452 C 230 330, 250 330, 270 452"/>
+    <path d="M270 452 C 290 574, 310 574, 330 452"/>
+    <path d="M330 452 C 350 330, 370 330, 390 452"/>
+    <path d="M390 452 C 410 574, 430 574, 450 452"/>
+    <path d="M450 452 C 470 330, 490 330, 510 452"/>
+    <path d="M510 452 C 530 574, 550 574, 570 452"/>
+    <path d="M570 452 C 590 330, 610 330, 630 452"/>
+  </g>
+  <text x="80" y="380" font-size="13" fill="#1f3c88">E（电场，竖摆）</text>
+
+  <!-- B 波（水平，前后摆动，用点线示意在 z 上） -->
+  <g stroke="#b06a00" stroke-width="2.5" fill="none" stroke-dasharray="0.1 9" stroke-linecap="round">
+    <line x1="120" y1="452" x2="120" y2="452"/>
+    <line x1="160" y1="452" x2="160" y2="452"/>
+    <line x1="200" y1="452" x2="200" y2="452"/>
+    <line x1="240" y1="452" x2="240" y2="452"/>
+    <line x1="280" y1="452" x2="280" y2="452"/>
+    <line x1="320" y1="452" x2="320" y2="452"/>
+    <line x1="360" y1="452" x2="360" y2="452"/>
+    <line x1="400" y1="452" x2="400" y2="452"/>
+    <line x1="440" y1="452" x2="440" y2="452"/>
+    <line x1="480" y1="452" x2="480" y2="452"/>
+    <line x1="520" y1="452" x2="520" y2="452"/>
+    <line x1="560" y1="452" x2="560" y2="452"/>
+    <line x1="600" y1="452" x2="600" y2="452"/>
+  </g>
+  <text x="80" y="496" font-size="13" fill="#b06a00">B（磁场，水平摆，与 E 垂直）</text>
+</svg>

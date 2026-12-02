@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" width="640" height="300">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="arr11e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9aa3b2"/></marker>
+    <marker id="arr11f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#a8322b"/></marker>
+  </defs>
+
+  <text x="320" y="22" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="14" fill="#1c1c1e">双缝衍射：干涉条纹被单缝衍射包络"装"起来（d/a = 2）</text>
+
+  <line x1="60" y1="250" x2="600" y2="250" stroke="#9aa3b2" stroke-width="1" marker-end="url(#arr11e)"/>
+  <line x1="60" y1="250" x2="60" y2="45" stroke="#9aa3b2" stroke-width="1" marker-end="url(#arr11e)"/>
+  <text x="46" y="44" font-family="Cambria Math, Times New Roman, serif" font-size="13" font-style="italic" fill="#5f6368">I</text>
+  <text x="574" y="270" font-family="Cambria Math, Times New Roman, serif" font-size="12" font-style="italic" fill="#5f6368">sinθ</text>
+
+  <polyline fill="none" stroke="#a8322b" stroke-width="1.2" stroke-dasharray="6 4" points="210,250 220,248.5 230,243.1 240,232.9 250,217.5 260,197.2 270,173 280,146.5 290,120.1 300,96 310,76.7 320,64.3 330,60 340,64.3 350,76.7 360,96 370,120.1 380,146.5 390,173 400,197.2 410,217.5 420,232.9 430,243.1 440,248.5 450,250"/>
+
+  <polyline fill="none" stroke="#1f3c88" stroke-width="1.8" points="210,250 215,249.7 220,248.8 225,248.2 230,248.3 235,249.2 240,250 245,248.4 250,241.9 255,228.9 260,210.5 265,189.8 270,173.0 275,166.0 280,172.5 285,191.6 290,217.5 295,240.5 300,250 305,239.0 310,206.7 315,159.7 320,110.7 325,73.9 330,60 335,73.9 340,110.7 345,159.7 350,206.7 355,239.0 360,250 365,240.5 370,217.5 375,191.6 380,172.5 385,166.0 390,173.0 395,189.8 400,210.5 405,228.9 410,241.9 415,248.4 420,250 425,249.2 430,248.3 435,248.2 440,248.8 445,249.7 450,250"/>
+
+  <line x1="270" y1="250" x2="270" y2="256" stroke="#9aa3b2" stroke-width="1"/>
+  <line x1="330" y1="250" x2="330" y2="256" stroke="#9aa3b2" stroke-width="1"/>
+  <line x1="390" y1="250" x2="390" y2="256" stroke="#9aa3b2" stroke-width="1"/>
+  <line x1="450" y1="250" x2="450" y2="256" stroke="#9aa3b2" stroke-width="1"/>
+  <text x="270" y="270" text-anchor="middle" font-family="Cambria Math, Times New Roman, serif" font-size="11.5" fill="#5f6368">-1</text>
+  <text x="330" y="270" text-anchor="middle" font-family="Cambria Math, Times New Roman, serif" font-size="11.5" fill="#5f6368">0</text>
+  <text x="390" y="270" text-anchor="middle" font-family="Cambria Math, Times New Roman, serif" font-size="11.5" fill="#5f6368">1</text>
+  <text x="450" y="270" text-anchor="middle" font-family="Cambria Math, Times New Roman, serif" font-size="11.5" fill="#5f6368">2</text>
+
+  <line x1="300" y1="283" x2="360" y2="283" stroke="#a8322b" stroke-width="1.2" marker-start="url(#arr11f)" marker-end="url(#arr11f)"/>
+  <text x="330" y="297" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="11.5" fill="#a8322b">干涉条纹间距 fλ/d</text>
+
+  <text x="246" y="196" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="11" fill="#a8322b">衍射包络</text>
+  <line x1="272" y1="198" x2="282" y2="180" stroke="#9aa3b2" stroke-width="1"/>
+  <text x="398" y="238" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="11" fill="#5f6368">第 2 级缺级</text>
+  <line x1="428" y1="230" x2="448" y2="246" stroke="#9aa3b2" stroke-width="1"/>
+  <text x="330" y="42" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="11.5" fill="#5f6368">中央板大（0 级）</text>
+</svg>

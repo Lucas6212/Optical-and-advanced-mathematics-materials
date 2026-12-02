@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 560" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif">
+  <!-- 背景 -->
+  <rect x="0" y="0" width="720" height="560" rx="16" fill="#FFFFFF"/>
+  <text x="28" y="40" font-size="20" font-weight="700" fill="#b06a00">“走一圈” = 走一个周期 T = 2π/ω</text>
+  <text x="28" y="66" font-size="13" fill="#5f6368">cos 每加 2π 回到原样；相位每秒涨 ω；涨满 2π 需要 T=2π/ω</text>
+
+  <!-- 主卡：cos 曲线 -->
+  <rect x="20" y="88" width="680" height="260" rx="12" fill="#f1f4fa"/>
+  <line x1="50" y1="210" x2="660" y2="210" stroke="#5f6368" stroke-width="1.2"/>
+  <line x1="50" y1="110" x2="50" y2="300" stroke="#5f6368" stroke-width="1.2"/>
+  <text x="40" y="102" font-size="12.5" fill="#5f6368">E</text>
+  <path d="M50 135 C 87 135, 94 210, 124 210 S 161 285, 198 285 S 235 210, 265 210 S 302 135, 339 135 S 376 210, 406 210 S 443 285, 480 285 S 517 210, 547 210 S 584 135, 621 135" fill="none" stroke="#1f3c88" stroke-width="2.8"/>
+  <rect x="50" y="125" width="215" height="170" fill="#1f3c88" opacity="0.15"/>
+  <line x1="265" y1="125" x2="265" y2="295" stroke="#b06a00" stroke-width="1.8" stroke-dasharray="5 4"/>
+  <text x="157" y="322" text-anchor="middle" font-size="14" fill="#b06a00" font-weight="700">一个周期 T：cos 回到原值</text>
+  <text x="455" y="322" text-anchor="middle" font-size="12.5" fill="#5f6368">重复（同一个图形再描一遍）</text>
+  <text x="40" y="222" font-size="12.5" fill="#5f6368">0</text>
+  <text x="254" y="240" font-size="12.5" fill="#1c1c1e">t=T</text>
+  <text x="618" y="240" font-size="12.5" fill="#5f6368">t=2T</text>
+
+  <!-- 底部推导链卡 -->
+  <rect x="20" y="368" width="680" height="168" rx="10" fill="#f1f4fa"/>
+  <text x="36" y="400" font-size="13.5" font-weight="700" fill="#b06a00">一步步推出 T</text>
+  <text x="36" y="432" font-size="12.5" fill="#1c1c1e">① cos(θ+2π)=cosθ：θ 每加 2π（一圈）函数回到原样（钟表指针转一圈回原位）</text>
+  <text x="36" y="458" font-size="12.5" fill="#1c1c1e">② 相位 θ=ωt+φ 每秒匀速增加 ω（角频率的定义）</text>
+  <text x="36" y="484" font-size="12.5" fill="#1c1c1e">③ 涨满 2π 需要的时间 T：ω·T=2π → T=2π/ω=1/ν</text>
+  <text x="36" y="510" font-size="12.5" fill="#1f3c88" font-weight="700">④ 走过 T 轨迹闭合；再走只是重描。形状由 δ 决定，从任意时刻开始走一个周期都一样</text>
+  <text x="36" y="536" font-size="12" fill="#5f6368">体感：红光 ν=5×10¹⁴ Hz，T=1/ν=2×10⁻¹⁵ s≈2 飞秒</text>
+</svg>

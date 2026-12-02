@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 540" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif">
+  <!-- 背景 -->
+  <rect x="0" y="0" width="720" height="540" rx="16" fill="#FFFFFF"/>
+  <text x="28" y="40" font-size="20" font-weight="700" fill="#b06a00">波数 k（标量） vs 波矢 k（向量）</text>
+  <text x="28" y="66" font-size="13" fill="#5f6368">波数是一个数；波矢是一支箭，箭长=波数 k，箭头=传播方向</text>
+
+  <!-- 左卡：标量 -->
+  <rect x="20" y="88" width="330" height="220" rx="12" fill="#f1f4fa"/>
+  <text x="36" y="120" font-size="15" font-weight="700" fill="#1f3c88">波数 k：一个数（标量）</text>
+  <rect x="46" y="140" width="278" height="80" rx="10" fill="#1c1c1e" stroke="#1f3c88" stroke-width="1.6"/>
+  <text x="185" y="190" text-anchor="middle" font-size="24" font-weight="700" fill="#F5F7FA">k = 2π/λ</text>
+  <text x="185" y="252" text-anchor="middle" font-size="13" fill="#5f6368">只有大小，没有方向</text>
+  <text x="185" y="278" text-anchor="middle" font-size="12" fill="#5f6368">管：波形有多密</text>
+
+  <!-- 右卡：向量 -->
+  <rect x="370" y="88" width="330" height="220" rx="12" fill="#f1f4fa"/>
+  <text x="386" y="120" font-size="15" font-weight="700" fill="#b06a00">波矢 k（粗体）：一支箭（向量）</text>
+  <!-- 等相位面 -->
+  <line x1="430" y1="146" x2="430" y2="250" stroke="#5f6368" stroke-width="2" opacity="0.7"/>
+  <line x1="492" y1="146" x2="492" y2="250" stroke="#5f6368" stroke-width="2" opacity="0.7"/>
+  <!-- 波矢箭头 -->
+  <line x1="420" y1="235" x2="650" y2="160" stroke="#b06a00" stroke-width="3.2"/>
+  <path d="M650 160 l-13 -1 l8 10 z" fill="#b06a00"/>
+  <text x="520" y="222" font-size="13" fill="#b06a00">箭长 = k（波数）</text>
+  <text x="600" y="150" font-size="12" fill="#5f6368">箭头：传播方向</text>
+  <text x="535" y="282" text-anchor="middle" font-size="12" fill="#5f6368">等相位面垂直于箭；|k| = k</text>
+
+  <!-- 底部卡：等长不同方向 -->
+  <rect x="20" y="330" width="680" height="184" rx="12" fill="#f1f4fa"/>
+  <text x="36" y="364" font-size="15" font-weight="700" fill="#b06a00">同样的波数 k，可以指向不同方向</text>
+  <!-- 三支箭 -->
+  <g stroke="#1f3c88" stroke-width="3" fill="#1f3c88">
+    <line x1="120" y1="470" x2="120" y2="400"/>
+    <path d="M120 400 l-6 12 h12 z"/>
+  </g>
+  <g stroke="#1f3c88" stroke-width="3" fill="#1f3c88">
+    <line x1="360" y1="470" x2="430" y2="400"/>
+    <path d="M430 400 l-13 -1 l8 10 z"/>
+  </g>
+  <g stroke="#1f3c88" stroke-width="3" fill="#1f3c88">
+    <line x1="600" y1="470" x2="670" y2="470"/>
+    <path d="M670 470 l-12 -6 v12 z"/>
+  </g>
+  <text x="120" y="498" text-anchor="middle" font-size="12" fill="#5f6368">向上传</text>
+  <text x="395" y="498" text-anchor="middle" font-size="12" fill="#5f6368">斜着传</text>
+  <text x="635" y="498" text-anchor="middle" font-size="12" fill="#5f6368">向右传</text>
+  <text x="360" y="392" text-anchor="middle" font-size="12" fill="#1c1c1e">三支箭长度一样（k 相同），只是方向不同</text>
+</svg>

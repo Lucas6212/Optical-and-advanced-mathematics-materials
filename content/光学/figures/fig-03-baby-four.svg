@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 560" width="720" height="560" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif" role="img" aria-label="麦克斯韦四句话总装：两规矩两引擎">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#5f6368"/>
+    </marker>
+    <marker id="arrowB" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#b06a00"/>
+    </marker>
+  </defs>
+  <rect width="720" height="560" rx="16" fill="#FFFFFF"/>
+
+  <text x="28" y="40" fill="#b06a00" font-size="18" font-weight="700">麦克斯韦四句话：前面立规矩，后面当引擎</text>
+  <text x="28" y="64" fill="#1c1c1e" font-size="13">引擎互相喂 → 一启动就停不下来 → 这就是电磁波</text>
+
+  <!-- 分区标题 -->
+  <text x="40" y="96" fill="#1f3c88" font-size="14" font-weight="700">规矩（管"长什么样"，静态）</text>
+  <text x="410" y="96" fill="#1f3c88" font-size="14" font-weight="700">引擎（管"怎么变"，动态）</text>
+
+  <!-- ① 电有源 -->
+  <rect x="28" y="110" width="170" height="128" rx="12" fill="#f1f4fa" stroke="rgba(255,255,255,.18)"/>
+  <text x="44" y="134" fill="#1f3c88" font-size="14" font-weight="700">① 电有源</text>
+  <text x="44" y="156" fill="#1c1c1e" font-size="13">∇·E = ρ/ε₀</text>
+  <text x="44" y="180" fill="#5f6368" font-size="12">电荷是电场的源头：</text>
+  <text x="44" y="198" fill="#5f6368" font-size="12">电场线从正电荷出发，</text>
+  <text x="44" y="216" fill="#5f6368" font-size="12">止于负电荷</text>
+
+  <!-- ② 磁无源 -->
+  <rect x="212" y="110" width="170" height="128" rx="12" fill="#f1f4fa" stroke="rgba(255,255,255,.18)"/>
+  <text x="228" y="134" fill="#1f3c88" font-size="14" font-weight="700">② 磁无源</text>
+  <text x="228" y="156" fill="#1c1c1e" font-size="13">∇·B = 0</text>
+  <text x="228" y="180" fill="#5f6368" font-size="12">磁场没有源头：</text>
+  <text x="228" y="198" fill="#5f6368" font-size="12">磁力线自己闭合，</text>
+  <text x="228" y="216" fill="#5f6368" font-size="12">没有"磁单极"</text>
+
+  <!-- ③ 磁变生电 -->
+  <rect x="398" y="110" width="170" height="128" rx="12" fill="#f1f4fa" stroke="rgba(233,196,106,.4)"/>
+  <text x="414" y="134" fill="#b06a00" font-size="14" font-weight="700">③ 磁变生电</text>
+  <text x="414" y="156" fill="#1c1c1e" font-size="13">∇×E = −∂B/∂t</text>
+  <text x="414" y="180" fill="#5f6368" font-size="12">磁场一变，就造出电场；</text>
+  <text x="414" y="198" fill="#5f6368" font-size="12">负号＝对抗变化</text>
+  <text x="414" y="216" fill="#5f6368" font-size="12">（法拉第＋楞次）</text>
+
+  <!-- ④ 电变生磁 -->
+  <rect x="582" y="110" width="112" height="128" rx="12" fill="#f1f4fa" stroke="rgba(233,196,106,.4)"/>
+  <text x="598" y="134" fill="#b06a00" font-size="14" font-weight="700">④ 电变生磁</text>
+  <text x="598" y="156" fill="#1c1c1e" font-size="13">∇×B = μ₀J</text>
+  <text x="598" y="174" fill="#1c1c1e" font-size="13">+ μ₀ε₀∂E/∂t</text>
+  <text x="598" y="198" fill="#5f6368" font-size="12">电流和变化的</text>
+  <text x="598" y="216" fill="#5f6368" font-size="12">电场都造磁场</text>
+
+  <!-- 中央闭环 -->
+  <ellipse cx="360" cy="400" rx="240" ry="118" fill="none" stroke="rgba(233,196,106,.3)" stroke-width="1.6" stroke-dasharray="7 6"/>
+
+  <circle cx="270" cy="400" r="72" fill="rgba(62,95,224,.18)" stroke="#1f3c88" stroke-width="2.5"/>
+  <text x="270" y="392" text-anchor="middle" fill="#1f3c88" font-size="26" font-weight="700">E</text>
+  <text x="270" y="416" text-anchor="middle" fill="#1c1c1e" font-size="13">电场</text>
+
+  <circle cx="450" cy="400" r="72" fill="rgba(233,196,106,.12)" stroke="#b06a00" stroke-width="2.5"/>
+  <text x="450" y="392" text-anchor="middle" fill="#b06a00" font-size="26" font-weight="700">B</text>
+  <text x="450" y="416" text-anchor="middle" fill="#1c1c1e" font-size="13">磁场</text>
+
+  <!-- ④ 电变生磁 E→B -->
+  <path d="M320 346 Q360 308 400 346" fill="none" stroke="#1f3c88" stroke-width="2.4" marker-end="url(#arrow)"/>
+  <text x="360" y="300" text-anchor="middle" fill="#1f3c88" font-size="13.5" font-weight="700">④ 电变生磁</text>
+  <text x="360" y="322" text-anchor="middle" fill="#5f6368" font-size="11.5">（位移电流 ∂E/∂t）</text>
+
+  <!-- ③ 磁变生电 B→E -->
+  <path d="M400 454 Q360 492 320 454" fill="none" stroke="#b06a00" stroke-width="2.4" marker-end="url(#arrowB)"/>
+  <text x="360" y="518" text-anchor="middle" fill="#b06a00" font-size="13.5" font-weight="700">③ 磁变生电</text>
+  <text x="360" y="538" text-anchor="middle" fill="#5f6368" font-size="11.5">（法拉第 −∂B/∂t）</text>
+
+  <!-- 闭环标签 -->
+  <text x="360" y="388" text-anchor="middle" fill="#b06a00" font-size="12" font-weight="700">闭环＝</text>
+  <text x="360" y="406" text-anchor="middle" fill="#b06a00" font-size="12" font-weight="700">电磁波</text>
+</svg>

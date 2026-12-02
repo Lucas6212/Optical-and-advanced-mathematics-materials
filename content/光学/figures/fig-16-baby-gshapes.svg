@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 486" width="700" height="486">
+  <rect x="0" y="0" width="700" height="486" rx="16" fill="#FFFFFF"/>
+  <text x="28" y="38" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="18" font-weight="bold" fill="#b06a00">g 从大于 1 一路减到小于 −1：右镜由凸变平、再变成越来越深的碗</text>
+  <text x="28" y="62" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="12" fill="#5f6368">腔长 L 固定，每格只改右镜的曲率半径，左镜一律是平面镜。镜面弯曲已缩放，真实数值见每格下面的 R/L</text>
+  <rect x="22" y="76" width="158" height="174" rx="12" fill="#f7f9fd"/>
+  <text x="32" y="100" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="bold" fill="#a8322b">g &gt; 1</text>
+  <text x="32" y="118" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="11.5" fill="#1c1c1e">凸面镜</text>
+  <line x1="42" y1="184" x2="144" y2="184" stroke="#c9cdd6" stroke-width="1" stroke-dasharray="5 4"/>
+  <line x1="48" y1="165" x2="48" y2="203" stroke="#b06a00" stroke-width="5"/>
+  <path d="M134,165 Q166,184 134,203" fill="none" stroke="#b06a00" stroke-width="5"/>
+  <text x="32" y="230" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="10" fill="#5f6368">R &lt; 0，曲率中心在镜后（腔外）</text>
+  <rect x="188" y="76" width="158" height="174" rx="12" fill="#f7f9fd"/>
+  <text x="198" y="100" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="bold" fill="#5f6368">g = 1</text>
+  <text x="198" y="118" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="11.5" fill="#1c1c1e">平面镜</text>
+  <line x1="208" y1="184" x2="310" y2="184" stroke="#c9cdd6" stroke-width="1" stroke-dasharray="5 4"/>
+  <line x1="214" y1="165" x2="214" y2="203" stroke="#b06a00" stroke-width="5"/>
+  <line x1="300" y1="165" x2="300" y2="203" stroke="#b06a00" stroke-width="5"/>
+  <text x="198" y="230" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="10" fill="#5f6368">R = ∞，凹凸的分界</text>
+  <rect x="354" y="76" width="158" height="174" rx="12" fill="#f7f9fd"/>
+  <text x="364" y="100" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="bold" fill="#1f3c88">0 &lt; g &lt; 1</text>
+  <text x="364" y="118" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="11.5" fill="#1c1c1e">浅 凹（例 g = 0.5）</text>
+  <line x1="374" y1="184" x2="476" y2="184" stroke="#c9cdd6" stroke-width="1" stroke-dasharray="5 4"/>
+  <line x1="380" y1="165" x2="380" y2="203" stroke="#b06a00" stroke-width="5"/>
+  <path d="M466,165 Q448,184 466,203" fill="none" stroke="#b06a00" stroke-width="5"/>
+  <circle cx="380" cy="184" r="3.4" fill="#0f766e"/>
+  <text x="386" y="178" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="10" fill="#0f766e">F</text>
+  <text x="364" y="230" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="10" fill="#5f6368">R/L = 2，焦点贴在对面镜上</text>
+  <rect x="520" y="76" width="158" height="174" rx="12" fill="#f7f9fd"/>
+  <text x="530" y="100" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="bold" fill="#1f3c88">g = 0</text>
+  <text x="530" y="118" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="11.5" fill="#1c1c1e">凹（共焦）</text>
+  <line x1="540" y1="184" x2="642" y2="184" stroke="#c9cdd6" stroke-width="1" stroke-dasharray="5 4"/>
+  <line x1="546" y1="165" x2="546" y2="203" stroke="#b06a00" stroke-width="5"/>
+  <path d="M632,165 Q602,184 632,203" fill="none" stroke="#b06a00" stroke-width="5"/>
+  <circle cx="546" cy="184" r="3.4" fill="#1f3c88"/>
+  <text x="552" y="199" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="10" fill="#1f3c88">C</text>
+  <circle cx="589" cy="184" r="3.4" fill="#0f766e"/>
+  <text x="589" y="176" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="10" text-anchor="middle" fill="#0f766e">F</text>
+  <text x="530" y="230" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="10" fill="#5f6368">R/L = 1，C 贴对面镜、F 在腔心</text>
+  <rect x="22" y="262" width="158" height="174" rx="12" fill="#f7f9fd"/>
+  <text x="32" y="286" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="bold" fill="#1f3c88">−1 &lt; g &lt; 0</text>
+  <text x="32" y="304" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="11.5" fill="#1c1c1e">较深的凹（例 g = −0.5）</text>
+  <line x1="42" y1="370" x2="144" y2="370" stroke="#c9cdd6" stroke-width="1" stroke-dasharray="5 4"/>
+  <line x1="48" y1="351" x2="48" y2="389" stroke="#b06a00" stroke-width="5"/>
+  <path d="M134,351 Q94,370 134,389" fill="none" stroke="#b06a00" stroke-width="5"/>
+  <circle cx="77" cy="370" r="3.4" fill="#1f3c88"/>
+  <text x="77" y="387" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="10" text-anchor="middle" fill="#1f3c88">C</text>
+  <text x="32" y="416" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="10" fill="#5f6368">R/L = 0.67，C 已进腔</text>
+  <rect x="188" y="262" width="158" height="174" rx="12" fill="#f7f9fd"/>
+  <text x="198" y="286" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="bold" fill="#1f3c88">g = −1</text>
+  <text x="198" y="304" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="11.5" fill="#1c1c1e">深 凹（共心）</text>
+  <line x1="208" y1="370" x2="310" y2="370" stroke="#c9cdd6" stroke-width="1" stroke-dasharray="5 4"/>
+  <line x1="214" y1="351" x2="214" y2="389" stroke="#b06a00" stroke-width="5"/>
+  <path d="M300,351 Q248,370 300,389" fill="none" stroke="#b06a00" stroke-width="5"/>
+  <circle cx="257" cy="370" r="3.4" fill="#1f3c88"/>
+  <text x="257" y="387" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="10" text-anchor="middle" fill="#1f3c88">C</text>
+  <text x="198" y="416" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="10" fill="#5f6368">R/L = 0.5，C 落在腔心</text>
+  <rect x="354" y="262" width="158" height="174" rx="12" fill="#f7f9fd"/>
+  <text x="364" y="286" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="bold" fill="#1f3c88">g &lt; −1</text>
+  <text x="364" y="304" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="11.5" fill="#1c1c1e">极深（例 g = −2.5）</text>
+  <line x1="374" y1="370" x2="476" y2="370" stroke="#c9cdd6" stroke-width="1" stroke-dasharray="5 4"/>
+  <line x1="380" y1="351" x2="380" y2="389" stroke="#b06a00" stroke-width="5"/>
+  <path d="M466,351 Q412,370 466,389" fill="none" stroke="#b06a00" stroke-width="5"/>
+  <circle cx="439" cy="370" r="3.4" fill="#1f3c88"/>
+  <text x="439" y="387" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="10" text-anchor="middle" fill="#1f3c88">C</text>
+  <text x="364" y="416" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="10" fill="#5f6368">R/L = 0.29，C 几乎贴住镜面</text>
+  <text x="28" y="474" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="11" fill="#5f6368">一条口诀：g 越小，碗越深；g 一过 1 就变凸。C = 曲率中心，F = 焦点</text>
+</svg>

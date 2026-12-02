@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 270" width="640" height="270">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="arr02f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f3c88"/></marker>
+    <marker id="arr02g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#a8322b"/></marker>
+  </defs>
+
+  <line x1="110" y1="200" x2="360" y2="200" stroke="#d5d9e2" stroke-width="1"/>
+  <line x1="150" y1="230" x2="150" y2="40" stroke="#d5d9e2" stroke-width="1"/>
+
+  <line x1="150" y1="200" x2="262.8" y2="159" stroke="#1f3c88" stroke-width="2.4" marker-end="url(#arr02f)"/>
+  <text x="196" y="196" font-family="Cambria Math, Times New Roman, serif" font-size="14" font-style="italic" fill="#1f3c88">A₁</text>
+  <line x1="150" y1="200" x2="192.3" y2="109.4" stroke="#1f3c88" stroke-width="2.4" marker-end="url(#arr02f)"/>
+  <text x="158" y="150" font-family="Cambria Math, Times New Roman, serif" font-size="14" font-style="italic" fill="#1f3c88">A₂</text>
+
+  <line x1="262.8" y1="159" x2="305.1" y2="68.4" stroke="#9aa3b2" stroke-width="1.2" stroke-dasharray="5 4"/>
+  <line x1="192.3" y1="109.4" x2="305.1" y2="68.4" stroke="#9aa3b2" stroke-width="1.2" stroke-dasharray="5 4"/>
+  <line x1="150" y1="200" x2="305.1" y2="68.4" stroke="#a8322b" stroke-width="2.6" marker-end="url(#arr02g)"/>
+  <text x="228" y="132" font-family="Cambria Math, Times New Roman, serif" font-size="15" font-style="italic" fill="#a8322b">A</text>
+  <text x="240" y="138" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="11" fill="#a8322b">合</text>
+
+  <path d="M188,200 A38,38 0 0 0 185.6,187.5" fill="none" stroke="#1f3c88" stroke-width="1.1"/>
+  <path d="M186,176 A30,30 0 0 0 176,157" fill="none" stroke="#a8322b" stroke-width="1.1"/>
+  <text x="194" y="188" font-family="Cambria Math, Times New Roman, serif" font-size="12" font-style="italic" fill="#1f3c88">φ₁</text>
+  <text x="186" y="168" font-family="Cambria Math, Times New Roman, serif" font-size="12" font-style="italic" fill="#a8322b">δ</text>
+
+  <text x="380" y="90" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="13" fill="#1c1c1e">两支箭头首尾相接</text>
+  <text x="380" y="118" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="13" fill="#5f6368">合成箭头长度 = 总振幅</text>
+  <text x="380" y="146" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="13" fill="#5f6368">光强 ∝ 长度的平方</text>
+  <text x="380" y="182" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="12.5" fill="#a8322b">夹角 δ 越小，合成越强</text>
+  <text x="380" y="208" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="12.5" fill="#a8322b">δ = π：两支箭头反着接＝相减</text>
+  <text x="380" y="232" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="12" fill="#a8322b">等振幅才完全抵消（全黑）</text>
+</svg>

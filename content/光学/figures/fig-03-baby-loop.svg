@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 460" width="720" height="460" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif" role="img" aria-label="圈管切：狭长回路跨分界面，管切向分量 E 和 H">
+  <defs>
+    <marker id="lpB" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#1f3c88"/></marker>
+    <marker id="lpG" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#b06a00"/></marker>
+    <marker id="lpW" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#1c1c1e"/></marker>
+  </defs>
+  <rect width="720" height="460" rx="16" fill="#FFFFFF"/>
+
+  <text x="30" y="40" fill="#b06a00" font-size="18" font-weight="700">圈管切：狭长回路跨过界面，专门管"切向分量"</text>
+  <text x="30" y="62" fill="#1c1c1e" font-size="13">回路的长边平行于分界面、短边跨界面，宽度 w 取得极小（w→0）</text>
+
+  <!-- 介质 1 -->
+  <rect x="45" y="88" width="410" height="104" rx="10" fill="rgba(62,95,224,.16)" stroke="rgba(255,255,255,.14)"/>
+  <text x="62" y="116" fill="#1c1c1e" font-size="14">介质 1（n₁）</text>
+
+  <!-- 分界面 -->
+  <rect x="45" y="192" width="410" height="16" rx="4" fill="rgba(233,196,106,.35)"/>
+  <text x="62" y="204" fill="#1c1c1e" font-size="12" font-weight="700">分界面（零厚度）</text>
+
+  <!-- 介质 2 -->
+  <rect x="45" y="208" width="410" height="104" rx="10" fill="rgba(233,196,106,.12)" stroke="rgba(255,255,255,.14)"/>
+  <text x="62" y="238" fill="#1c1c1e" font-size="14">介质 2（n₂）</text>
+
+  <!-- 回路（矩形，跨界面） -->
+  <rect x="180" y="140" width="200" height="124" rx="2" fill="none" stroke="#F5F7FA" stroke-width="2" stroke-dasharray="7 5"/>
+  <text x="392" y="150" fill="#1c1c1e" font-size="12">狭长回路：长边 L，宽 w→0</text>
+
+  <!-- 沿回路的箭头（顺时针） -->
+  <line x1="205" y1="140" x2="350" y2="140" stroke="#1f3c88" stroke-width="2.4" marker-end="url(#lpB)"/>
+  <line x1="355" y1="264" x2="210" y2="264" stroke="#1f3c88" stroke-width="2.4" marker-end="url(#lpB)"/>
+  <line x1="380" y1="165" x2="380" y2="235" stroke="#1f3c88" stroke-width="2" marker-end="url(#lpB)"/>
+  <line x1="180" y1="235" x2="180" y2="165" stroke="#1f3c88" stroke-width="2" marker-end="url(#lpB)"/>
+
+  <!-- 切向方向 -->
+  <line x1="520" y1="178" x2="650" y2="178" stroke="#b06a00" stroke-width="2.4" marker-end="url(#lpG)"/>
+  <text x="520" y="166" fill="#1c1c1e" font-size="12.5" font-weight="700">t̂ 切向</text>
+  <text x="575" y="166" fill="#5f6368" font-size="11.5">沿分界面</text>
+
+  <!-- 回路包围的"窄缝"面积 -->
+  <text x="392" y="196" fill="#5f6368" font-size="11.5">包围面积 S = L·w → 0</text>
+
+  <!-- 结论卡片 -->
+  <rect x="30" y="330" width="660" height="104" rx="12" fill="#f1f4fa"/>
+  <text x="48" y="358" fill="#b06a00" font-size="13.5" font-weight="700">∮E·dl = −dΦ_B/dt，而回路越扁 Φ_B→0 ⇒ E₁ₜ = E₂ₜ（切向连续）</text>
+  <text x="48" y="384" fill="#b06a00" font-size="13.5" font-weight="700">∮H·dl 中的自由电流为零（界面上无面电流）⇒ H₁ₜ = H₂ₜ（切向连续）</text>
+  <text x="48" y="412" fill="#1c1c1e" font-size="12">口诀："盒管法、圈管切"——扁盒扣法向（D、B），狭圈管切向（E、H）。</text>
+</svg>

@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 560" width="720" height="560" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif" role="img" aria-label="三种基本过程：自发辐射、受激辐射、受激吸收">
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#b06a00"/>
+    </marker>
+    <marker id="arB" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#1f3c88"/>
+    </marker>
+    <marker id="arW" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#F5F7FA"/>
+    </marker>
+  </defs>
+  <rect width="720" height="560" rx="16" fill="#FFFFFF"/>
+
+  <text x="30" y="42" fill="#b06a00" font-size="18" font-weight="700">三种基本过程：原子与光打交道的全部方式</text>
+  <text x="30" y="66" fill="#1c1c1e" font-size="13">共同前提：光子能量 hν 严格等于能级差 E₂ − E₁（这叫共振）</text>
+
+  <!-- 卡片 1：受激吸收 -->
+  <rect x="20" y="92" width="218" height="330" rx="14" fill="#f1f4fa"/>
+  <text x="129" y="122" text-anchor="middle" fill="#1c1c1e" font-size="15" font-weight="700">① 受激吸收</text>
+  <text x="129" y="144" text-anchor="middle" fill="#5f6368" font-size="12">光被吃掉，原子被抬上去</text>
+  <!-- 能级 -->
+  <line x1="52" y1="196" x2="206" y2="196" stroke="#1f3c88" stroke-width="3"/>
+  <text x="212" y="200" fill="#1f3c88" font-size="13">E₂</text>
+  <line x1="52" y1="356" x2="206" y2="356" stroke="#1f3c88" stroke-width="3"/>
+  <text x="212" y="360" fill="#1f3c88" font-size="13">E₁</text>
+  <!-- 光子进入 -->
+  <line x1="34" y1="300" x2="96" y2="252" stroke="#b06a00" stroke-width="2.2" marker-end="url(#ar)"/>
+  <text x="30" y="286" fill="#b06a00" font-size="12">hν</text>
+  <!-- 原子 -->
+  <circle cx="129" cy="356" r="9" fill="#F5F7FA"/>
+  <!-- 上升箭头 -->
+  <line x1="129" y1="340" x2="129" y2="214" stroke="#1f3c88" stroke-width="2.4" marker-end="url(#arB)"/>
+  <text x="140" y="280" fill="#1f3c88" font-size="12">吸收后上去</text>
+
+  <!-- 卡片 2：自发辐射 -->
+  <rect x="251" y="92" width="218" height="330" rx="14" fill="#f1f4fa"/>
+  <text x="360" y="122" text-anchor="middle" fill="#1c1c1e" font-size="15" font-weight="700">② 自发辐射</text>
+  <text x="360" y="144" text-anchor="middle" fill="#5f6368" font-size="12">没人叫它，它自己掉下来</text>
+  <line x1="283" y1="196" x2="437" y2="196" stroke="#1f3c88" stroke-width="3"/>
+  <text x="443" y="200" fill="#1f3c88" font-size="13">E₂</text>
+  <line x1="283" y1="356" x2="437" y2="356" stroke="#1f3c88" stroke-width="3"/>
+  <text x="443" y="360" fill="#1f3c88" font-size="13">E₁</text>
+  <circle cx="360" cy="196" r="9" fill="#F5F7FA"/>
+  <line x1="360" y1="212" x2="360" y2="338" stroke="#b06a00" stroke-width="2.4" marker-end="url(#ar)"/>
+  <text x="371" y="300" fill="#b06a00" font-size="12">自己掉下</text>
+  <!-- 随机方向光子 -->
+  <path d="M372 232 C 400 214, 420 226, 434 208" fill="none" stroke="#b06a00" stroke-width="2" marker-end="url(#ar)"/>
+  <text x="392" y="244" fill="#b06a00" font-size="11.5">方向随机</text>
+  <path d="M372 252 C 404 260, 424 246, 442 258" fill="none" stroke="#b06a00" stroke-width="2" marker-end="url(#ar)"/>
+  <text x="396" y="278" fill="#5f6368" font-size="11.5">相位随机</text>
+
+  <!-- 卡片 3：受激辐射 -->
+  <rect x="482" y="92" width="218" height="330" rx="14" fill="#f1f4fa"/>
+  <text x="591" y="122" text-anchor="middle" fill="#1c1c1e" font-size="15" font-weight="700">③ 受激辐射</text>
+  <text x="591" y="144" text-anchor="middle" fill="#5f6368" font-size="12">外来光子“命令”它放一个一模一样的</text>
+  <line x1="514" y1="196" x2="668" y2="196" stroke="#1f3c88" stroke-width="3"/>
+  <text x="674" y="200" fill="#1f3c88" font-size="13">E₂</text>
+  <line x1="514" y1="356" x2="668" y2="356" stroke="#1f3c88" stroke-width="3"/>
+  <text x="674" y="360" fill="#1f3c88" font-size="13">E₁</text>
+  <circle cx="591" cy="196" r="9" fill="#F5F7FA"/>
+  <!-- 入射光子 -->
+  <line x1="492" y1="196" x2="574" y2="196" stroke="#b06a00" stroke-width="2.2" marker-end="url(#ar)"/>
+  <text x="496" y="184" fill="#b06a00" font-size="12">入射 hν</text>
+  <!-- 下降 -->
+  <line x1="591" y1="212" x2="591" y2="338" stroke="#1f3c88" stroke-width="2.4" marker-end="url(#arB)"/>
+  <!-- 两个出射光子 -->
+  <line x1="600" y1="214" x2="688" y2="214" stroke="#b06a00" stroke-width="2.2" marker-end="url(#ar)"/>
+  <line x1="600" y1="248" x2="688" y2="248" stroke="#b06a00" stroke-width="2.2" marker-end="url(#ar)"/>
+  <text x="604" y="296" fill="#b06a00" font-size="12">一进二出</text>
+  <text x="604" y="314" fill="#5f6368" font-size="11.5">同频·同相·同方向</text>
+
+  <!-- 底部记账 -->
+  <rect x="20" y="440" width="680" height="96" rx="14" fill="#f1f4fa"/>
+  <text x="40" y="470" fill="#b06a00" font-size="14" font-weight="700">记账口诀：受激辐射是“加”，受激吸收是“减”，自发辐射是“漏”</text>
+  <text x="40" y="496" fill="#1c1c1e" font-size="12.5">想让光变强（“加”压过“减”），唯一的办法是让上能级粒子数比下能级还多 → 这就是“粒子数反转”。</text>
+  <text x="40" y="520" fill="#5f6368" font-size="12">自发辐射（漏）不参与放大，只把能量漏到别的方向，变成噪声和损耗。</text>
+</svg>

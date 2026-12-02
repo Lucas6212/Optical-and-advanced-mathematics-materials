@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" width="640" height="380">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="arr04c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f3c88"/></marker>
+    <marker id="arr04d" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5f6368"/></marker>
+  </defs>
+
+  <text x="320" y="22" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="14" fill="#1c1c1e">球面波与近轴近似：远处的等相位面几乎是平的</text>
+
+  <line x1="100" y1="170" x2="590" y2="170" stroke="#9aa3b2" stroke-width="1" stroke-dasharray="6 4"/>
+
+  <g fill="none" stroke="#1f3c88" stroke-width="1.7">
+    <path d="M158.9,112.1 A90,90 0 0 1 158.9,227.9"/>
+    <path d="M204.9,73.5 A150,150 0 0 1 204.9,266.5"/>
+    <path d="M250.9,35.0 A210,210 0 0 1 250.9,305.0"/>
+    <path d="M296.8,-3.6 A270,270 0 0 1 296.8,343.6"/>
+  </g>
+
+  <circle cx="90" cy="170" r="4.5" fill="#a8322b"/>
+  <text x="74" y="162" font-family="Cambria Math, Times New Roman, serif" font-size="14" font-style="italic" fill="#a8322b">S</text>
+
+  <line x1="108" y1="170" x2="565" y2="170" stroke="#a8322b" stroke-width="1.4" marker-end="url(#arr04c)"/>
+  <text x="520" y="190" font-family="Cambria Math, Times New Roman, serif" font-size="13" font-style="italic" fill="#a8322b">r</text>
+
+  <rect x="305" y="90" width="100" height="160" fill="none" stroke="#8d6e63" stroke-width="1.4" stroke-dasharray="5 3"/>
+  <text x="418" y="120" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="12.5" fill="#8d6e63">近轴区：</text>
+  <text x="418" y="140" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="12.5" fill="#8d6e63">这一段等相位面</text>
+  <text x="418" y="160" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="12.5" fill="#8d6e63">≈ 平面波</text>
+
+  <text x="320" y="362" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="12.5" fill="#5f6368">球面波源于点光源 S：等相位面是同心球面，振幅随距离按 1/r 衰减</text>
+</svg>

@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 460" width="700" height="460" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="w1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f3c88"/></marker>
+    <marker id="w2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#a8322b"/></marker>
+    <marker id="w3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5f6368"/></marker>
+  </defs>
+
+  <text x="350" y="26" text-anchor="middle" font-size="14" fill="#1c1c1e">楔形板等厚干涉：膜厚线性增加，条纹平行于交棱、等间距</text>
+
+  <!-- 空气楔（先画，位于两板之间） -->
+  <polygon points="80,300 640,240 640,300" fill="rgba(233,196,106,0.18)" stroke="none"/>
+  <!-- 下玻璃板 -->
+  <polygon points="60,300 640,300 640,330 60,330" fill="rgba(126,151,242,0.15)" stroke="#5f6368" stroke-width="1.2"/>
+  <!-- 上玻璃板：下表面 (80,300)->(640,240)，上表面在其上方 16 px -->
+  <polygon points="80,300 640,240 640,224 80,284" fill="rgba(126,151,242,0.22)" stroke="#5f6368" stroke-width="1.2"/>
+
+  <!-- 交棱 -->
+  <circle cx="80" cy="300" r="3.5" fill="#a8322b"/>
+  <text x="40" y="280" font-size="12" fill="#a8322b">交棱（接触线）</text>
+
+  <!-- 楔角 -->
+  <line x1="80" y1="300" x2="230" y2="300" stroke="#9aa3b2" stroke-width="1" stroke-dasharray="5 4"/>
+  <path d="M180,300 A100,100 0 0 0 181,289" fill="none" stroke="#a8322b" stroke-width="1.3"/>
+  <text x="188" y="298" font-size="13" font-style="italic" fill="#a8322b">α</text>
+
+  <!-- 入射与反射光：入射到上表面，1 从上表面反射，2 从下表面反射 -->
+  <line x1="240" y1="70" x2="240" y2="266" stroke="#1f3c88" stroke-width="1.6" marker-end="url(#w1)"/>
+  <line x1="240" y1="266" x2="222" y2="188" stroke="#a8322b" stroke-width="1.5" marker-end="url(#w2)"/>
+  <line x1="240" y1="266" x2="240" y2="282" stroke="#1f3c88" stroke-width="1.2" stroke-dasharray="4 3" marker-end="url(#w1)"/>
+  <line x1="240" y1="282" x2="258" y2="188" stroke="#a8322b" stroke-width="1.5" marker-end="url(#w2)"/>
+  <text x="248" y="112" font-size="12" fill="#1f3c88">入射光</text>
+  <text x="206" y="184" font-size="12" fill="#a8322b">1</text>
+  <text x="264" y="184" font-size="12" fill="#a8322b">2</text>
+
+  <!-- 膜厚标注 -->
+  <line x1="520" y1="253" x2="520" y2="300" stroke="#5f6368" stroke-width="1" marker-start="url(#w3)" marker-end="url(#w3)"/>
+  <text x="530" y="282" font-size="12" fill="#5f6368">d(x) = xα</text>
+
+  <!-- x 标注 -->
+  <line x1="80" y1="352" x2="520" y2="352" stroke="#5f6368" stroke-width="1" marker-start="url(#w3)" marker-end="url(#w3)"/>
+  <text x="300" y="347" text-anchor="middle" font-size="13" font-style="italic" fill="#5f6368">x</text>
+
+  <!-- 半波损失说明 -->
+  <line x1="60" y1="330" x2="60" y2="344" stroke="#a8322b" stroke-width="1"/>
+  <text x="66" y="342" font-size="11.5" fill="#a8322b">下表面反射有半波损失 λ₀/2；交棱处 d=0 ⇒ 暗纹</text>
+
+  <!-- 俯视图 -->
+  <rect x="400" y="362" width="280" height="62" fill="rgba(233,196,106,0.10)" stroke="#8d6e63" stroke-width="1"/>
+  <g stroke="#a8322b" stroke-width="1.2" stroke-dasharray="4 3">
+    <line x1="418" y1="362" x2="418" y2="424"/>
+    <line x1="446" y1="362" x2="446" y2="424"/>
+    <line x1="474" y1="362" x2="474" y2="424"/>
+    <line x1="502" y1="362" x2="502" y2="424"/>
+    <line x1="530" y1="362" x2="530" y2="424"/>
+    <line x1="558" y1="362" x2="558" y2="424"/>
+    <line x1="586" y1="362" x2="586" y2="424"/>
+    <line x1="614" y1="362" x2="614" y2="424"/>
+    <line x1="642" y1="362" x2="642" y2="424"/>
+  </g>
+  <text x="540" y="444" text-anchor="middle" font-size="11.5" fill="#8d6e63">俯视：条纹平行于交棱，间距 l = λ₀/(2α)</text>
+
+  <text x="180" y="420" font-size="11.5" fill="#1c1c1e">条纹等间距，交棱处因半波损失为暗纹</text>
+</svg>

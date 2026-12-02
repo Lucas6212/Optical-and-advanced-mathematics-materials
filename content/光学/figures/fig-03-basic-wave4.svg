@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 540" width="700" height="540" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif" role="img" aria-label="波动方程四步推导流程图">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#5f6368"/>
+    </marker>
+  </defs>
+  <rect width="700" height="540" rx="16" fill="#FFFFFF"/>
+
+  <text x="26" y="40" fill="#b06a00" font-size="17" font-weight="700">波动方程四步：一旋、二拆、三消、四比</text>
+  <text x="26" y="64" fill="#1c1c1e" font-size="13">目标：把 B 从方程组里赶出去，只留 E 自己的方程</text>
+
+  <!-- ① 一旋 -->
+  <g>
+    <rect x="24" y="110" width="150" height="215" rx="12" fill="#f1f4fa" stroke="rgba(255,255,255,.18)"/>
+    <text x="40" y="138" fill="#1f3c88" font-size="14" font-weight="700">① 一旋</text>
+    <line x1="40" y1="150" x2="158" y2="150" stroke="rgba(255,255,255,.12)"/>
+    <text x="40" y="176" fill="#1c1c1e" font-size="12.5">对法拉第方程两边</text>
+    <text x="40" y="194" fill="#1c1c1e" font-size="12.5">再取一次旋度：</text>
+    <text x="40" y="224" fill="#1f3c88" font-size="12.5">∇×(∇×E)</text>
+    <text x="40" y="244" fill="#1f3c88" font-size="12.5">= −∂(∇×B)/∂t</text>
+    <text x="40" y="278" fill="#5f6368" font-size="12">目的：勾出 ∇×B，</text>
+    <text x="40" y="296" fill="#5f6368" font-size="12">它等于什么我们</text>
+    <text x="40" y="314" fill="#5f6368" font-size="12">知道（下一个方程）</text>
+  </g>
+
+  <!-- ② 二拆 -->
+  <g>
+    <rect x="187" y="110" width="150" height="215" rx="12" fill="#f1f4fa" stroke="rgba(255,255,255,.18)"/>
+    <text x="203" y="138" fill="#1f3c88" font-size="14" font-weight="700">② 二拆</text>
+    <line x1="203" y1="150" x2="321" y2="150" stroke="rgba(255,255,255,.12)"/>
+    <text x="203" y="176" fill="#1c1c1e" font-size="12.5">用矢量恒等式</text>
+    <text x="203" y="194" fill="#1c1c1e" font-size="12.5">把"旋了再旋"拆开：</text>
+    <text x="203" y="224" fill="#1f3c88" font-size="12.5">∇×(∇×E)</text>
+    <text x="203" y="244" fill="#1f3c88" font-size="12.5">= ∇(∇·E) − ∇²E</text>
+    <text x="203" y="278" fill="#5f6368" font-size="12">目的：第一块待消，</text>
+    <text x="203" y="296" fill="#5f6368" font-size="12">第二块正是</text>
+    <text x="203" y="314" fill="#5f6368" font-size="12">"空间弯曲"</text>
+  </g>
+
+  <!-- ③ 三消 -->
+  <g>
+    <rect x="350" y="110" width="150" height="215" rx="12" fill="#f1f4fa" stroke="rgba(255,255,255,.18)"/>
+    <text x="366" y="138" fill="#1f3c88" font-size="14" font-weight="700">③ 三消</text>
+    <line x1="366" y1="150" x2="484" y2="150" stroke="rgba(255,255,255,.12)"/>
+    <text x="366" y="176" fill="#1c1c1e" font-size="12.5">真空无电荷：</text>
+    <text x="366" y="194" fill="#1c1c1e" font-size="12.5">∇·E = 0，第一块消失</text>
+    <text x="366" y="224" fill="#1f3c88" font-size="12.5">∇²E</text>
+    <text x="366" y="244" fill="#1f3c88" font-size="12.5">= μ₀ε₀ ∂²E/∂t²</text>
+    <text x="366" y="278" fill="#5f6368" font-size="12">目的：只剩 E 自己</text>
+    <text x="366" y="296" fill="#5f6368" font-size="12">的方程——</text>
+    <text x="366" y="314" fill="#5f6368" font-size="12">这就是波动方程</text>
+  </g>
+
+  <!-- ④ 四比 -->
+  <g>
+    <rect x="513" y="110" width="150" height="215" rx="12" fill="#f1f4fa" stroke="rgba(255,255,255,.18)"/>
+    <text x="529" y="138" fill="#1f3c88" font-size="14" font-weight="700">④ 四比</text>
+    <line x1="529" y1="150" x2="647" y2="150" stroke="rgba(255,255,255,.12)"/>
+    <text x="529" y="176" fill="#1c1c1e" font-size="12.5">和标准波动方程对比：</text>
+    <text x="529" y="194" fill="#1c1c1e" font-size="12.5">∇²u = (1/v²)∂²u/∂t²</text>
+    <text x="529" y="224" fill="#1f3c88" font-size="12.5">1/v² = μ₀ε₀</text>
+    <text x="529" y="244" fill="#1f3c88" font-size="12.5">v = 1/√(μ₀ε₀)</text>
+    <text x="529" y="278" fill="#5f6368" font-size="12">目的：系数一对</text>
+    <text x="529" y="296" fill="#5f6368" font-size="12">波速就出来了</text>
+  </g>
+
+  <!-- 卡间箭头 -->
+  <line x1="178" y1="217" x2="183" y2="217" stroke="#5f6368" stroke-width="2"/>
+  <line x1="341" y1="217" x2="346" y2="217" stroke="#5f6368" stroke-width="2"/>
+  <line x1="504" y1="217" x2="509" y2="217" stroke="#5f6368" stroke-width="2"/>
+
+  <!-- 底部结论 -->
+  <rect x="24" y="352" width="639" height="110" rx="12" fill="rgba(62,95,224,.12)" stroke="#1f3c88" stroke-width="1.8"/>
+  <text x="343" y="384" text-anchor="middle" fill="#b06a00" font-size="15" font-weight="700">读出光速：v = 1/√(μ₀ε₀) ≈ 2.998×10⁸ m·s⁻¹ = 光速 c</text>
+  <text x="343" y="412" text-anchor="middle" fill="#1c1c1e" font-size="13">光速不是背出来的，是从两个电磁常数算出来的</text>
+  <text x="343" y="438" text-anchor="middle" fill="#5f6368" font-size="12">评分点：① 取旋度　② 用恒等式　③ 无源消项　④ 对比读速度——四步写全，细节小错不扣大分</text>
+</svg>

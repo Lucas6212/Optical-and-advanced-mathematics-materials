@@ -1,0 +1,131 @@
+{
+  "src": "E:\\快速传输\\839-波动光学与激光原理\\03-光的电磁理论-概念辨析\\03-光的电磁理论-概念辨析-互动版.html",
+  "url": "file:///E:/%E5%BF%AB%E9%80%9F%E4%BC%A0%E8%BE%93/839-%E6%B3%A2%E5%8A%A8%E5%85%89%E5%AD%A6%E4%B8%8E%E6%BF%80%E5%85%89%E5%8E%9F%E7%90%86/03-%E5%85%89%E7%9A%84%E7%94%B5%E7%A3%81%E7%90%86%E8%AE%BA-%E6%A6%82%E5%BF%B5%E8%BE%A8%E6%9E%90/03-%E5%85%89%E7%9A%84%E7%94%B5%E7%A3%81%E7%90%86%E8%AE%BA-%E6%A6%82%E5%BF%B5%E8%BE%A8%E6%9E%90-%E4%BA%92%E5%8A%A8%E7%89%88.html",
+  "outdir": "E:\\快速传输\\839-波动光学与激光原理\\03-光的电磁理论-概念辨析\\_shots",
+  "include": [
+    "lint",
+    "screenshots",
+    "structure"
+  ],
+  "shots": {
+    "desktop": {
+      "screenshot": "E:\\快速传输\\839-波动光学与激光原理\\03-光的电磁理论-概念辨析\\_shots\\03-光的电磁理论-概念辨析-互动版_desktop.jpg",
+      "screenshotBytes": 37349,
+      "truncated": false,
+      "structure": {
+        "title": "第3章 光的电磁理论 · 概念辨析",
+        "firstH1": "概念辨析训练场",
+        "viewport": {
+          "w": 1416,
+          "h": 762
+        },
+        "fullpage": {
+          "w": 1416,
+          "h": 849
+        },
+        "counts": {
+          "section": 2,
+          "h1": 1,
+          "h2": 0,
+          "img": 0,
+          "canvas": 0,
+          "svg": 1,
+          "links": 0,
+          "buttons": 2
+        }
+      },
+      "consoleErrors": [],
+      "consoleWarnings": [],
+      "horizontalOverflow": [],
+      "resourceErrors": [],
+      "reportSource": "cdp"
+    },
+    "mobile": {
+      "screenshot": "E:\\快速传输\\839-波动光学与激光原理\\03-光的电磁理论-概念辨析\\_shots\\03-光的电磁理论-概念辨析-互动版_mobile.jpg",
+      "screenshotBytes": 37765,
+      "truncated": false,
+      "structure": {
+        "title": "第3章 光的电磁理论 · 概念辨析",
+        "firstH1": "概念辨析训练场",
+        "viewport": {
+          "w": 476,
+          "h": 706
+        },
+        "fullpage": {
+          "w": 476,
+          "h": 707
+        },
+        "counts": {
+          "section": 2,
+          "h1": 1,
+          "h2": 0,
+          "img": 0,
+          "canvas": 0,
+          "svg": 1,
+          "links": 0,
+          "buttons": 2
+        }
+      },
+      "consoleErrors": [],
+      "consoleWarnings": [],
+      "horizontalOverflow": [],
+      "resourceErrors": [],
+      "reportSource": "cdp"
+    }
+  },
+  "engine": "chrome_cli",
+  "chromiumExec": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+  "engineDegraded": true,
+  "engineDegradedReason": "playwright 未装",
+  "elapsedSec": 6.93,
+  "schemaVersion": 2,
+  "status": "pass",
+  "engineInfo": {
+    "name": "chrome_cli",
+    "degraded": true,
+    "degradedReasons": [
+      "playwright 未装"
+    ]
+  },
+  "input": {
+    "original": "E:\\快速传输\\839-波动光学与激光原理\\03-光的电磁理论-概念辨析\\03-光的电磁理论-概念辨析-互动版.html",
+    "resolvedPath": "E:\\快速传输\\839-波动光学与激光原理\\03-光的电磁理论-概念辨析\\03-光的电磁理论-概念辨析-互动版.html",
+    "baseUrl": "file:///E:/%E5%BF%AB%E9%80%9F%E4%BC%A0%E8%BE%93/839-%E6%B3%A2%E5%8A%A8%E5%85%89%E5%AD%A6%E4%B8%8E%E6%BF%80%E5%85%89%E5%8E%9F%E7%90%86/03-%E5%85%89%E7%9A%84%E7%94%B5%E7%A3%81%E7%90%86%E8%AE%BA-%E6%A6%82%E5%BF%B5%E8%BE%A8%E6%9E%90/03-%E5%85%89%E7%9A%84%E7%94%B5%E7%A3%81%E7%90%86%E8%AE%BA-%E6%A6%82%E5%BF%B5%E8%BE%A8%E6%9E%90-%E4%BA%92%E5%8A%A8%E7%89%88.html",
+    "protocol": "file",
+    "cwd": "E:\\快速传输\\839-波动光学与激光原理",
+    "mediaMode": {
+      "reducedMotion": true
+    }
+  },
+  "artifacts": {
+    "screenshots": [
+      {
+        "viewport": "desktop",
+        "path": "E:\\快速传输\\839-波动光学与激光原理\\03-光的电磁理论-概念辨析\\_shots\\03-光的电磁理论-概念辨析-互动版_desktop.jpg",
+        "size": 37349,
+        "visualCoverage": {
+          "complete": true,
+          "reason": null
+        }
+      },
+      {
+        "viewport": "mobile",
+        "path": "E:\\快速传输\\839-波动光学与激光原理\\03-光的电磁理论-概念辨析\\_shots\\03-光的电磁理论-概念辨析-互动版_mobile.jpg",
+        "size": 37765,
+        "visualCoverage": {
+          "complete": true,
+          "reason": null
+        }
+      }
+    ]
+  },
+  "summary": {
+    "blocker": 0,
+    "error": 0,
+    "warning": 0,
+    "info": 0
+  },
+  "findings": [],
+  "prioritizedActions": [],
+  "reportPath": "E:\\快速传输\\839-波动光学与激光原理\\03-光的电磁理论-概念辨析\\_shots\\report.json"
+}

@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 520" width="700" height="520" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif" role="img" aria-label="q 参数：一个复数装两件信息，过系统仍用同一张矩阵">
+  <defs>
+    <marker id="q15g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#b06a00"/>
+    </marker>
+    <marker id="q15b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#1f3c88"/>
+    </marker>
+  </defs>
+  <rect width="700" height="520" rx="16" fill="#FFFFFF"/>
+
+  <text x="28" y="38" fill="#b06a00" font-size="18" font-weight="700">q 参数：一个复数，一张矩阵</text>
+  <text x="28" y="62" fill="#1c1c1e" font-size="13">1/q = 1/R − i·λ/(πw²)；束腰处 q = i·z_R；过系统 q₂ = (Aq₁+B)/(Cq₁+D)</text>
+
+  <!-- 左卡 -->
+  <rect x="20" y="84" width="325" height="404" rx="14" fill="#f1f4fa"/>
+  <text x="182" y="114" text-anchor="middle" fill="#1c1c1e" font-size="15" font-weight="700">① 一个复数装两件信息</text>
+  <text x="182" y="146" text-anchor="middle" fill="#b06a00" font-size="15" font-weight="700">1/q = 1/R − i·λ/(πw²)</text>
+
+  <rect x="42" y="172" width="132" height="86" rx="10" fill="#e8edf7" stroke="#1f3c88" stroke-width="1.3"/>
+  <text x="108" y="200" text-anchor="middle" fill="#1f3c88" font-size="13" font-weight="700">实部 → 1/R</text>
+  <text x="108" y="224" text-anchor="middle" fill="#1c1c1e" font-size="12">等相位面有多弯</text>
+  <text x="108" y="246" text-anchor="middle" fill="#5f6368" font-size="11.5">R 大 = 像平面波</text>
+
+  <rect x="192" y="172" width="132" height="86" rx="10" fill="#e8edf7" stroke="#1f3c88" stroke-width="1.3"/>
+  <text x="258" y="200" text-anchor="middle" fill="#1f3c88" font-size="13" font-weight="700">虚部 → w</text>
+  <text x="258" y="224" text-anchor="middle" fill="#1c1c1e" font-size="12">光斑有多粗</text>
+  <text x="258" y="246" text-anchor="middle" fill="#5f6368" font-size="11.5">虚部负号 = 约定</text>
+
+  <text x="182" y="290" text-anchor="middle" fill="#1c1c1e" font-size="13">束腰处 z = 0：q = i·z_R（纯虚数）</text>
+  <text x="182" y="316" text-anchor="middle" fill="#1c1c1e" font-size="12.5">q 的实部 = 离束腰多远；虚部 = 瑞利长度</text>
+  <text x="182" y="342" text-anchor="middle" fill="#b06a00" font-size="12.5">反解 R、w 要取 1/q 再读实部、虚部</text>
+
+  <line x1="42" y1="366" x2="322" y2="366" stroke="#5f6368" stroke-width="1" opacity="0.6"/>
+  <text x="182" y="392" text-anchor="middle" fill="#1c1c1e" font-size="12.5">为什么打包：过元件时 R 与 w 的规则不同，</text>
+  <text x="182" y="412" text-anchor="middle" fill="#1c1c1e" font-size="12.5">合成一个复数后只算一次分式变换。</text>
+  <text x="182" y="444" text-anchor="middle" fill="#5f6368" font-size="11.5">例题 15-3：q₁ = 2.96i → q₂ = −0.0999 + 0.0034i</text>
+  <text x="182" y="466" text-anchor="middle" fill="#5f6368" font-size="11.5">再走 99.9 mm 找到新束腰，z_R′ = 3.37 mm</text>
+
+  <!-- 右卡 -->
+  <rect x="365" y="84" width="315" height="404" rx="14" fill="#f1f4fa"/>
+  <text x="522" y="114" text-anchor="middle" fill="#1c1c1e" font-size="15" font-weight="700">② 过系统：同一张矩阵</text>
+  <text x="522" y="146" text-anchor="middle" fill="#b06a00" font-size="15" font-weight="700">q₂ = (A·q₁ + B) / (C·q₁ + D)</text>
+
+  <text x="385" y="182" fill="#1c1c1e" font-size="12.5">① 写初态：q₁ = i·z_R（束腰在起点）</text>
+  <text x="385" y="206" fill="#1c1c1e" font-size="12.5">② 代矩阵：q₂ = (Aq₁+B)/(Cq₁+D)</text>
+  <text x="385" y="230" fill="#1c1c1e" font-size="12.5">③ 反解：读 1/q₂ 的实部虚部</text>
+  <text x="385" y="254" fill="#5f6368" font-size="12">找新束腰：平移 q₂ + d，令实部为零</text>
+
+  <!-- 光路示意 -->
+  <line x1="392" y1="292" x2="492" y2="292" stroke="#b06a00" stroke-width="2.2" marker-end="url(#q15g)"/>
+  <line x1="392" y1="312" x2="492" y2="312" stroke="#b06a00" stroke-width="2.2" marker-end="url(#q15g)"/>
+  <ellipse cx="502" cy="302" rx="7" ry="34" fill="#1f3c88" opacity="0.85"/>
+  <line x1="509" y1="272" x2="596" y2="300" stroke="#1f3c88" stroke-width="2"/>
+  <line x1="509" y1="332" x2="596" y2="300" stroke="#1f3c88" stroke-width="2"/>
+  <line x1="596" y1="300" x2="648" y2="272" stroke="#b06a00" stroke-width="2" marker-end="url(#q15g)"/>
+  <line x1="596" y1="300" x2="648" y2="328" stroke="#b06a00" stroke-width="2" marker-end="url(#q15g)"/>
+  <text x="436" y="276" fill="#5f6368" font-size="11.5">入射光束</text>
+  <text x="502" y="358" text-anchor="middle" fill="#1f3c88" font-size="11.5">透镜 f</text>
+  <text x="600" y="352" fill="#b06a00" font-size="11.5">新束腰</text>
+
+  <line x1="385" y1="378" x2="660" y2="378" stroke="#5f6368" stroke-width="1" opacity="0.6"/>
+  <text x="522" y="402" text-anchor="middle" fill="#1c1c1e" font-size="12.5">矩阵元 A、B、C、D 与“光线矩阵”完全相同</text>
+  <text x="522" y="426" text-anchor="middle" fill="#5f6368" font-size="12">光线：r′ = M·r　　高斯光束：q₂ = 分式线性变换</text>
+  <text x="522" y="456" text-anchor="middle" fill="#5f6368" font-size="12">这就是 ABCD 定律：同一个矩阵，两种用法</text>
+  <text x="522" y="478" text-anchor="middle" fill="#5f6368" font-size="11.5">算完若 q 的虚部为负，一定是算错了（z_R 是正实数）</text>
+</svg>

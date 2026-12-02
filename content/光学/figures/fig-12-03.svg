@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" width="640" height="320">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="arr12d" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9aa3b2"/></marker>
+  </defs>
+
+  <line x1="40" y1="240" x2="615" y2="240" stroke="#9aa3b2" stroke-width="1" marker-end="url(#arr12d)"/>
+  <line x1="300" y1="252" x2="300" y2="50" stroke="#9aa3b2" stroke-width="1" marker-end="url(#arr12d)"/>
+  <text x="584" y="258" font-family="Cambria Math, Times New Roman, serif" font-size="12" fill="#5f6368">sinθ</text>
+
+  <polyline fill="none" stroke="#a8322b" stroke-width="1.6" stroke-dasharray="6 5" points="60,240 150,200 195,215 240,240 285,250 300,240 345,250 390,240 435,215 480,200 570,240"/>
+  <polyline fill="none" stroke="#a8322b" stroke-width="1.6" stroke-dasharray="6 5" points="300,240"/>
+
+  <g stroke="#1f3c88" stroke-width="2">
+    <polyline fill="none" points="295,240 300,52 305,240"/>
+    <polyline fill="none" points="253,240 258,98 263,240"/>
+    <polyline fill="none" points="347,240 352,98 357,240"/>
+    <polyline fill="none" points="206,240 211,196 216,240"/>
+    <polyline fill="none" points="394,240 399,196 404,240"/>
+    <polyline fill="none" points="158,240 163,232 168,240"/>
+    <polyline fill="none" points="442,240 447,232 452,240"/>
+  </g>
+
+  <g stroke-dasharray="4 4" stroke-width="1.2">
+    <line x1="211" y1="240" x2="211" y2="60" stroke="#a8322b"/>
+    <line x1="399" y1="240" x2="399" y2="60" stroke="#a8322b"/>
+  </g>
+  <text x="176" y="76" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="12" fill="#a8322b">包络零点</text>
+  <text x="408" y="76" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="12" fill="#a8322b">包络零点</text>
+
+  <text x="186" y="262" font-family="Cambria Math, Times New Roman, serif" font-size="12" fill="#5f6368">−3</text>
+  <text x="248" y="262" font-family="Cambria Math, Times New Roman, serif" font-size="12" fill="#5f6368">−2</text>
+  <text x="292" y="262" font-family="Cambria Math, Times New Roman, serif" font-size="12" fill="#5f6368">0</text>
+  <text x="342" y="262" font-family="Cambria Math, Times New Roman, serif" font-size="12" fill="#5f6368">2</text>
+  <text x="388" y="262" font-family="Cambria Math, Times New Roman, serif" font-size="12" fill="#5f6368">3</text>
+
+  <text x="60" y="296" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="12.5" fill="#5f6368">缺级示意（d/a = 3）：第 ±3、±6… 级恰好落在单缝衍射包络的零点上，整级消失</text>
+</svg>

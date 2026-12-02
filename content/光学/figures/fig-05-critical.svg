@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 440" width="720" height="440" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif" role="img" aria-label="临界角的三种情形：小于、等于、大于临界角">
+  <defs>
+    <marker id="cg" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#b06a00"/></marker>
+    <marker id="cb" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#1f3c88"/></marker>
+    <marker id="ct" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#0f766e"/></marker>
+    <marker id="cr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#a8322b"/></marker>
+  </defs>
+  <rect width="720" height="440" fill="#FFFFFF"/>
+
+  <text x="360" y="30" text-anchor="middle" fill="#b06a00" font-size="18" font-weight="700">临界角：三种情形一眼分清</text>
+  <text x="360" y="52" text-anchor="middle" fill="#5f6368" font-size="12.5">玻璃（n₁=1.5，光密）射向空气（n₂=1，光疏）；θ_c = arcsin(n₂/n₁) = 41.8°</text>
+
+  <!-- ===== 面板 1：θ1 < θc ===== -->
+  <rect x="15" y="66" width="225" height="278" rx="10" fill="rgba(255,255,255,.03)" stroke="rgba(255,255,255,.10)"/>
+  <line x1="25" y1="200" x2="230" y2="200" stroke="#8d6e63" stroke-width="2"/>
+  <line x1="127.5" y1="100" x2="127.5" y2="320" stroke="#9aa3b2" stroke-width="1.1" stroke-dasharray="5 4"/>
+  <line x1="80" y1="118" x2="125" y2="196" stroke="#b06a00" stroke-width="2.4" marker-end="url(#cg)"/>
+  <line x1="131" y1="204" x2="188" y2="292" stroke="#0f766e" stroke-width="2.4" marker-end="url(#ct)"/>
+  <text x="127.5" y="90" text-anchor="middle" fill="#b06a00" font-size="12.5" font-weight="700">① θ₁ &lt; θ_c</text>
+  <text x="127.5" y="318" text-anchor="middle" fill="#0f766e" font-size="11.5">有折射光（进入空气）</text>
+
+  <!-- ===== 面板 2：θ1 = θc ===== -->
+  <rect x="247.5" y="66" width="225" height="278" rx="10" fill="rgba(255,255,255,.03)" stroke="rgba(255,255,255,.10)"/>
+  <line x1="257.5" y1="200" x2="462.5" y2="200" stroke="#8d6e63" stroke-width="2"/>
+  <line x1="360" y1="100" x2="360" y2="320" stroke="#9aa3b2" stroke-width="1.1" stroke-dasharray="5 4"/>
+  <line x1="312.5" y1="118" x2="357.5" y2="196" stroke="#a8322b" stroke-width="2.6" marker-end="url(#cr)"/>
+  <line x1="363" y1="200" x2="440" y2="200" stroke="#0f766e" stroke-width="2.2" stroke-dasharray="6 4" marker-end="url(#ct)"/>
+  <text x="360" y="90" text-anchor="middle" fill="#a8322b" font-size="12.5" font-weight="700">② θ₁ = θ_c = 41.8°</text>
+  <text x="360" y="318" text-anchor="middle" fill="#0f766e" font-size="11.5">折射光贴着界面掠射</text>
+
+  <!-- ===== 面板 3：θ1 > θc ===== -->
+  <rect x="480" y="66" width="225" height="278" rx="10" fill="rgba(255,255,255,.03)" stroke="rgba(255,255,255,.10)"/>
+  <line x1="490" y1="200" x2="695" y2="200" stroke="#8d6e63" stroke-width="2"/>
+  <line x1="592.5" y1="100" x2="592.5" y2="320" stroke="#9aa3b2" stroke-width="1.1" stroke-dasharray="5 4"/>
+  <line x1="545" y1="118" x2="590" y2="196" stroke="#b06a00" stroke-width="2.4" marker-end="url(#cg)"/>
+  <line x1="596" y1="198" x2="648" y2="118" stroke="#1f3c88" stroke-width="2.4" marker-end="url(#cb)"/>
+  <text x="592.5" y="90" text-anchor="middle" fill="#b06a00" font-size="12.5" font-weight="700">③ θ₁ &gt; θ_c</text>
+  <text x="592.5" y="318" text-anchor="middle" fill="#1f3c88" font-size="11.5">全反射：没有折射光</text>
+
+  <!-- 图例 -->
+  <line x1="60" y1="352" x2="95" y2="352" stroke="#b06a00" stroke-width="2.4"/>
+  <text x="102" y="356" fill="#1c1c1e" font-size="11.5">入射光</text>
+  <line x1="170" y1="352" x2="205" y2="352" stroke="#0f766e" stroke-width="2.4"/>
+  <text x="212" y="356" fill="#1c1c1e" font-size="11.5">折射光</text>
+  <line x1="280" y1="352" x2="315" y2="352" stroke="#1f3c88" stroke-width="2.4"/>
+  <text x="322" y="356" fill="#1c1c1e" font-size="11.5">反射光</text>
+  <line x1="390" y1="352" x2="425" y2="352" stroke="#9aa3b2" stroke-width="1.1" stroke-dasharray="5 4"/>
+  <text x="432" y="356" fill="#1c1c1e" font-size="11.5">法线</text>
+  <line x1="500" y1="352" x2="535" y2="352" stroke="#8d6e63" stroke-width="2"/>
+  <text x="542" y="356" fill="#1c1c1e" font-size="11.5">分界面</text>
+
+  <!-- 结论 -->
+  <rect x="20" y="372" width="680" height="56" rx="10" fill="#f1f4fa"/>
+  <text x="36" y="396" fill="#b06a00" font-size="12.5" font-weight="700">sinθ_c = n₂/n₁（只对光密→光疏有解；玻璃→空气：θ_c = 41.8°）</text>
+  <text x="36" y="418" fill="#1c1c1e" font-size="11.5">θ₁ &lt; θ_c：正常折射　｜　θ₁ = θ_c：折射光沿界面掠射　｜　θ₁ &gt; θ_c：全反射（仍存在倏逝波，见 5.6.2）</text>
+</svg>

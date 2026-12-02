@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 420" width="700" height="420" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="llA" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9aa3b2"/></marker>
+  </defs>
+
+  <text x="350" y="26" text-anchor="middle" font-size="14" fill="#1c1c1e">洛埃镜：直射光与反射光干涉，反射光有半波损失</text>
+
+  <!-- 屏 -->
+  <line x1="560" y1="100" x2="560" y2="400" stroke="#5f6368" stroke-width="2"/>
+  <text x="560" y="92" text-anchor="middle" font-size="12" fill="#5f6368">屏</text>
+  <g stroke="#5f6368" stroke-width="1">
+    <line x1="552" y1="130" x2="568" y2="130"/>
+    <line x1="552" y1="150" x2="568" y2="150"/>
+    <line x1="552" y1="170" x2="568" y2="170"/>
+    <line x1="552" y1="190" x2="568" y2="190"/>
+    <line x1="552" y1="210" x2="568" y2="210"/>
+    <line x1="552" y1="230" x2="568" y2="230"/>
+    <line x1="552" y1="250" x2="568" y2="250"/>
+    <line x1="552" y1="270" x2="568" y2="270"/>
+  </g>
+
+  <!-- 平面镜 -->
+  <line x1="120" y1="300" x2="520" y2="300" stroke="#8d6e63" stroke-width="3"/>
+  <g stroke="#c4b4a8" stroke-width="1">
+    <line x1="140" y1="302" x2="132" y2="312"/><line x1="170" y1="302" x2="162" y2="312"/>
+    <line x1="200" y1="302" x2="192" y2="312"/><line x1="230" y1="302" x2="222" y2="312"/>
+    <line x1="260" y1="302" x2="252" y2="312"/><line x1="290" y1="302" x2="282" y2="312"/>
+    <line x1="320" y1="302" x2="312" y2="312"/><line x1="350" y1="302" x2="342" y2="312"/>
+    <line x1="380" y1="302" x2="372" y2="312"/><line x1="410" y1="302" x2="402" y2="312"/>
+    <line x1="440" y1="302" x2="432" y2="312"/><line x1="470" y1="302" x2="462" y2="312"/>
+    <line x1="500" y1="302" x2="492" y2="312"/>
+  </g>
+  <text x="512" y="292" text-anchor="end" font-size="12" fill="#8d6e63">平面镜</text>
+
+  <!-- 光源与虚像 -->
+  <circle cx="160" cy="200" r="4.5" fill="#a8322b"/>
+  <text x="150" y="195" text-anchor="end" font-size="12" fill="#a8322b">S 实光源</text>
+  <circle cx="160" cy="400" r="4.5" fill="none" stroke="#a8322b" stroke-width="1.6"/>
+  <text x="150" y="404" text-anchor="end" font-size="12" fill="#a8322b">S′ 虚光源</text>
+  <circle cx="330" cy="300" r="3.5" fill="#a8322b"/>
+  <text x="330" y="288" text-anchor="middle" font-size="13" font-style="italic" fill="#a8322b">M</text>
+
+  <!-- 光路 -->
+  <line x1="160" y1="200" x2="560" y2="170" stroke="#1f3c88" stroke-width="1.6"/>
+  <line x1="160" y1="200" x2="330" y2="300" stroke="#1f3c88" stroke-width="1.6"/>
+  <line x1="330" y1="300" x2="560" y2="170" stroke="#1f3c88" stroke-width="1.6"/>
+  <polygon points="160,200 330,300 560,170" fill="rgba(31,60,136,0.06)" stroke="none"/>
+
+  <text x="360" y="196" font-size="11.5" fill="#1f3c88">直射光</text>
+  <text x="360" y="340" font-size="11.5" fill="#1f3c88">反射光</text>
+
+  <!-- 尺寸 -->
+  <line x1="112" y1="200" x2="112" y2="400" stroke="#9aa3b2" stroke-width="1" marker-start="url(#llA)" marker-end="url(#llA)"/>
+  <text x="104" y="304" text-anchor="end" font-size="13" font-style="italic" fill="#5f6368">d=2h</text>
+  <line x1="136" y1="200" x2="136" y2="300" stroke="#9aa3b2" stroke-width="1" marker-start="url(#llA)" marker-end="url(#llA)"/>
+  <text x="144" y="254" font-size="13" font-style="italic" fill="#5f6368">h</text>
+  <line x1="160" y1="80" x2="560" y2="80" stroke="#9aa3b2" stroke-width="1" marker-start="url(#llA)" marker-end="url(#llA)"/>
+  <text x="360" y="74" text-anchor="middle" font-size="13" font-style="italic" fill="#5f6368">D</text>
+
+  <!-- 零级暗纹标注 -->
+  <line x1="560" y1="170" x2="610" y2="170" stroke="#a8322b" stroke-width="1"/>
+  <text x="614" y="166" font-size="11.5" fill="#a8322b">零级暗纹</text>
+
+  <line x1="330" y1="300" x2="300" y2="352" stroke="#a8322b" stroke-width="1"/>
+  <text x="270" y="368" font-size="11.5" fill="#a8322b">M 处反射：半波损失 π</text>
+
+  <text x="350" y="404" text-anchor="middle" font-size="12" fill="#1c1c1e">直射光与反射光在屏上叠加；d=2h，D 为光源到屏的水平距离</text>
+</svg>

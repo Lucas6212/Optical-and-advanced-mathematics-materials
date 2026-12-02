@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 560" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif">
+  <!-- 背景 -->
+  <rect x="0" y="0" width="720" height="560" rx="16" fill="#FFFFFF"/>
+  <text x="28" y="40" font-size="20" font-weight="700" fill="#b06a00">偏振态 = E 末端在 xy 平面里划出的轨迹</text>
+  <text x="28" y="66" font-size="13" fill="#5f6368">相位差 δ 决定轨迹形状：直线 / 圆 / 椭圆</text>
+
+  <!-- 三列轨迹卡 -->
+  <rect x="20" y="88" width="215" height="280" rx="12" fill="#f1f4fa"/>
+  <text x="127" y="118" text-anchor="middle" font-size="14.5" font-weight="700" fill="#b06a00">δ=0 或 π</text>
+  <line x1="60" y1="240" x2="200" y2="240" stroke="#5f6368" stroke-width="1.2"/>
+  <line x1="130" y1="170" x2="130" y2="310" stroke="#5f6368" stroke-width="1.2"/>
+  <line x1="72" y1="286" x2="188" y2="194" stroke="#1f3c88" stroke-width="3.4"/>
+  <text x="127" y="334" text-anchor="middle" font-size="12.5" fill="#1c1c1e">直线（来回摆）</text>
+  <text x="127" y="356" text-anchor="middle" font-size="11.5" fill="#5f6368">同步或反相 → 线偏振</text>
+
+  <rect x="252" y="88" width="215" height="280" rx="12" fill="#f1f4fa"/>
+  <text x="360" y="118" text-anchor="middle" font-size="14.5" font-weight="700" fill="#b06a00">δ=π/2</text>
+  <line x1="292" y1="240" x2="430" y2="240" stroke="#5f6368" stroke-width="1.2"/>
+  <line x1="360" y1="170" x2="360" y2="310" stroke="#5f6368" stroke-width="1.2"/>
+  <circle cx="360" cy="240" r="46" fill="none" stroke="#1f3c88" stroke-width="3.4"/>
+  <line x1="360" y1="240" x2="360" y2="194" stroke="#b06a00" stroke-width="2.2"/>
+  <text x="360" y="334" text-anchor="middle" font-size="12.5" fill="#1c1c1e">圆（转圈）</text>
+  <text x="360" y="356" text-anchor="middle" font-size="11.5" fill="#5f6368">此消彼长 → 圆偏振</text>
+
+  <rect x="484" y="88" width="215" height="280" rx="12" fill="#f1f4fa"/>
+  <text x="592" y="118" text-anchor="middle" font-size="14.5" font-weight="700" fill="#b06a00">δ=π/4</text>
+  <line x1="524" y1="240" x2="660" y2="240" stroke="#5f6368" stroke-width="1.2"/>
+  <line x1="592" y1="170" x2="592" y2="310" stroke="#5f6368" stroke-width="1.2"/>
+  <ellipse cx="592" cy="240" rx="52" ry="28" fill="none" stroke="#1f3c88" stroke-width="3.4" transform="rotate(-30 592 240)"/>
+  <text x="592" y="334" text-anchor="middle" font-size="12.5" fill="#1c1c1e">椭圆</text>
+  <text x="592" y="356" text-anchor="middle" font-size="11.5" fill="#5f6368">介于之间 → 椭圆偏振</text>
+
+  <!-- 底部：相位差证明卡 -->
+  <rect x="20" y="384" width="680" height="152" rx="10" fill="#f1f4fa"/>
+  <text x="36" y="418" font-size="13.5" font-weight="700" fill="#b06a00">为什么 δ=φ_y−φ_x 既是初相位差、也是任意时刻的相位差</text>
+  <text x="36" y="450" font-size="12.5" fill="#1c1c1e">E_x=A_xcos(ωt+φ_x)，E_y=A_ycos(ωt+φ_y)——同一列波拆出，ω 相同</text>
+  <text x="36" y="476" font-size="12.5" fill="#1c1c1e">即时相位差 = (ωt+φ_y) − (ωt+φ_x) = φ_y − φ_x</text>
+  <text x="36" y="502" font-size="12.5" fill="#1f3c88" font-weight="700">时间项 ωt 抵消：两分量一起涨一起消，差恒定</text>
+  <text x="36" y="528" font-size="11.5" fill="#5f6368">若频率不同则抵消不了、相位差随时间变——那是第 8 部分“拍”的伏笔</text>
+</svg>

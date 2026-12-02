@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 520" width="720" height="520" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif" role="img" aria-label="均匀加宽与非均匀加宽的饱和曲线对比">
+  <rect width="720" height="520" rx="16" fill="#FFFFFF"/>
+
+  <text x="30" y="40" fill="#b06a00" font-size="18" font-weight="700">两条饱和曲线：同样光强下，非均匀加宽掉得更慢</text>
+  <text x="30" y="64" fill="#1c1c1e" font-size="12.5">横轴是归一化光强 I/Is，纵轴是 g/g₀；两线在 I = Is 处分别降到 0.50 与 0.707。</text>
+
+  <!-- 绘图区 -->
+  <rect x="70" y="90" width="600" height="340" rx="10" fill="#f1f4fa" opacity="0.75"/>
+
+  <!-- 坐标轴 -->
+  <line x1="120" y1="118" x2="120" y2="400" stroke="#1c1c1e" stroke-width="1.6"/>
+  <line x1="120" y1="400" x2="650" y2="400" stroke="#1c1c1e" stroke-width="1.6"/>
+  <text x="82" y="126" text-anchor="middle" fill="#1c1c1e" font-size="12">g/g₀</text>
+  <text x="120" y="424" text-anchor="middle" fill="#5f6368" font-size="10.5">0</text>
+  <text x="380" y="446" text-anchor="middle" fill="#1c1c1e" font-size="12">归一化光强 I/Is →</text>
+  <text x="620" y="424" text-anchor="middle" fill="#5f6368" font-size="10.5">大</text>
+  <text x="110" y="136" text-anchor="end" fill="#5f6368" font-size="10.5">1.0</text>
+  <text x="110" y="272" text-anchor="end" fill="#5f6368" font-size="10.5">0.5</text>
+  <text x="110" y="408" text-anchor="end" fill="#5f6368" font-size="10.5">0</text>
+
+  <!-- 0.5 参考线 -->
+  <line x1="120" y1="265" x2="650" y2="265" stroke="#5f6368" stroke-width="1" stroke-dasharray="4 6" opacity="0.6"/>
+
+  <!-- 均匀加宽 1/(1+x)：130,220,265,310,332,355,366,375 -->
+  <path d="M130 130 L155 220 L180 265 L230 310 L280 332 L380 355 L480 366 L630 375"
+        fill="none" stroke="#b06a00" stroke-width="3"/>
+  <!-- 非均匀加宽 1/sqrt(1+x)：130,180,209,244,265,290,305,319 -->
+  <path d="M130 130 L155 180 L180 209 L230 244 L280 265 L380 290 L480 305 L630 319"
+        fill="none" stroke="#1f3c88" stroke-width="3"/>
+
+  <!-- I = Is 竖线 -->
+  <line x1="180" y1="140" x2="180" y2="400" stroke="#F5F7FA" stroke-width="1" stroke-dasharray="4 5" opacity="0.6"/>
+  <text x="196" y="392" fill="#1c1c1e" font-size="11">I = Is</text>
+
+  <!-- 两个点 -->
+  <circle cx="180" cy="265" r="5.5" fill="#b06a00" stroke="#F5F7FA" stroke-width="1.6"/>
+  <text x="196" y="258" fill="#b06a00" font-size="11.5">均匀：0.50</text>
+  <circle cx="180" cy="209" r="5.5" fill="#1f3c88" stroke="#F5F7FA" stroke-width="1.6"/>
+  <text x="196" y="202" fill="#1f3c88" font-size="11.5">非均匀：0.707</text>
+
+  <!-- 图例 -->
+  <line x1="300" y1="150" x2="340" y2="150" stroke="#b06a00" stroke-width="3"/>
+  <text x="350" y="154" fill="#b06a00" font-size="11.5">均匀：g = g0 / (1+I/Is)</text>
+  <line x1="300" y1="182" x2="340" y2="182" stroke="#1f3c88" stroke-width="3"/>
+  <text x="350" y="186" fill="#1f3c88" font-size="11.5">非均匀：g = g0 / 根号(1+I/Is)</text>
+
+  <!-- 底部结论 -->
+  <rect x="70" y="462" width="600" height="42" rx="10" fill="#f1f4fa"/>
+  <text x="370" y="488" text-anchor="middle" fill="#b06a00" font-size="12.5">关键：非均匀加宽只有"对上号"的一小群原子被饱和，所以同样光强下增益更高</text>
+</svg>

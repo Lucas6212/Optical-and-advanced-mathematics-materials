@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 520" width="700" height="520" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif" role="img" aria-label="高斯光束的双曲线包络与三参数">
+  <defs>
+    <marker id="g15w" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#1c1c1e"/>
+    </marker>
+    <marker id="g15b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#1f3c88"/>
+    </marker>
+  </defs>
+  <rect width="700" height="520" rx="16" fill="#FFFFFF"/>
+
+  <text x="28" y="38" fill="#b06a00" font-size="18" font-weight="700">高斯光束：双曲线包络与三参数</text>
+  <text x="28" y="62" fill="#1c1c1e" font-size="13">w(z) = w₀·√(1+(z/z_R)²)；R(z) = z·[1+(z_R/z)²]；z_R = π·w₀²/λ</text>
+
+  <text x="40" y="100" fill="#1c1c1e" font-size="12.5">束腰处：最细，等相位面是平面（R 无穷大）</text>
+  <text x="40" y="122" fill="#5f6368" font-size="12.5">越远越粗，等相位面越接近“以束腰中心为球心”的球面</text>
+
+  <!-- 光束区域 -->
+  <path d="M40 213 L70 221 L100 229 L130 237 L160 244 L190 251 L220 258 L250 265 L280 270 L310 274 L340 275 L370 274 L400 270 L430 265 L460 258 L490 251 L520 244 L550 237 L580 229 L610 221 L640 213 L640 387 L610 379 L580 371 L550 363 L520 356 L490 349 L460 342 L430 335 L400 330 L370 326 L340 325 L310 326 L280 330 L250 335 L220 342 L190 349 L160 356 L130 363 L100 371 L70 379 L40 387 Z" fill="#1f3c88" opacity="0.18"/>
+  <polyline points="40,213 70,221 100,229 130,237 160,244 190,251 220,258 250,265 280,270 310,274 340,275 370,274 400,270 430,265 460,258 490,251 520,244 550,237 580,229 610,221 640,213" fill="none" stroke="#1f3c88" stroke-width="2.2"/>
+  <polyline points="40,387 70,379 100,371 130,363 160,356 190,349 220,342 250,335 280,330 310,326 340,325 370,326 400,330 430,335 460,342 490,349 520,356 550,363 580,371 610,379 640,387" fill="none" stroke="#1f3c88" stroke-width="2.2"/>
+
+  <!-- 光轴 -->
+  <line x1="36" y1="300" x2="668" y2="300" stroke="#5f6368" stroke-width="1.4" stroke-dasharray="7 6" marker-end="url(#g15w)"/>
+  <text x="644" y="318" fill="#5f6368" font-size="11.5">z</text>
+
+  <!-- 束腰 -->
+  <line x1="340" y1="275" x2="340" y2="325" stroke="#b06a00" stroke-width="2.6"/>
+  <text x="330" y="250" text-anchor="end" fill="#b06a00" font-size="13" font-weight="700">束腰 2w₀</text>
+
+  <!-- zR 标记 -->
+  <line x1="430" y1="265" x2="430" y2="335" stroke="#b06a00" stroke-width="1.3" stroke-dasharray="5 4"/>
+  <text x="436" y="256" fill="#b06a00" font-size="13" font-weight="700">z_R</text>
+  <text x="436" y="352" fill="#5f6368" font-size="11.5">w = √2 w₀</text>
+
+  <!-- 2zR 标记 -->
+  <line x1="520" y1="244" x2="520" y2="356" stroke="#5f6368" stroke-width="1.1" stroke-dasharray="4 5" opacity="0.8"/>
+  <text x="512" y="234" fill="#5f6368" font-size="11.5">2z_R</text>
+
+  <!-- 发散角示意 -->
+  <line x1="600" y1="300" x2="660" y2="232" stroke="#b06a00" stroke-width="1.3" stroke-dasharray="4 4"/>
+  <text x="606" y="268" fill="#b06a00" font-size="11.5">θ ≈ λ/(π w₀)</text>
+
+  <!-- 三段说明 -->
+  <text x="40" y="418" fill="#1c1c1e" font-size="12">近场（|z| 远小于 z_R）：几乎不变粗，等相位面近似平面，看起来像平面波</text>
+  <text x="40" y="440" fill="#1c1c1e" font-size="12">过渡区（z 约等于 z_R）：w 长到 √2 w₀，等相位面最弯，R 取最小值 2z_R</text>
+  <text x="40" y="462" fill="#1c1c1e" font-size="12">远场（z 远大于 z_R）：w ≈ θ·z，R ≈ z，看起来像从束腰中心发出的球面波</text>
+  <text x="40" y="490" fill="#5f6368" font-size="12">包络方程：w²/w₀² − z²/z_R² = 1（双曲线，不是直线、也不是抛物线）</text>
+</svg>

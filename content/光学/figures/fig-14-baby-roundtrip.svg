@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 520" width="720" height="520" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif" role="img" aria-label="往返一趟的收支账本：去程放大、反射损失、回程放大、再反射损失，总因子 K 必须大于 1">
+  <rect width="720" height="520" rx="16" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arA" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#b06a00"/></marker>
+    <marker id="arB" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#1f3c88"/></marker>
+    <marker id="arG" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#5f6368"/></marker>
+    <marker id="arT" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#0f766e"/></marker>
+  </defs>
+  <text x="30" y="42" fill="#b06a00" font-size="18" font-weight="700">阈值从哪来：光在一个来回里的收支</text>
+  <text x="30" y="66" fill="#1c1c1e" font-size="12.5">每一趟乘一个增益因子，每次反射掉一块；总增益 K 必须 ≥ 1 才能起振</text>
+  <rect x="20" y="88" width="680" height="218" rx="14" fill="#f1f4fa"/>
+  <rect x="100" y="140" width="11" height="130" rx="4" fill="#1f3c88" opacity="0.85"/>
+  <rect x="609" y="140" width="11" height="130" rx="4" fill="#1f3c88" opacity="0.85"/>
+  <path d="M124,190 L595,190" stroke="#1f3c88" stroke-width="1.8" fill="none" marker-end="url(#arB)"/>
+  <path d="M596,226 L125,226" stroke="#b06a00" stroke-width="1.8" fill="none" marker-end="url(#arA)"/>
+  <text x="130" y="182" fill="#1f3c88" font-size="11">出发 I₀</text>
+  <text x="470" y="182" fill="#1f3c88" font-size="11">去程放大 ×e<tspan dy="-5" font-size="8">gL</tspan></text>
+  <text x="470" y="246" fill="#b06a00" font-size="11">回程再放大 ×e<tspan dy="-5" font-size="8">gL</tspan></text>
+  <text x="130" y="246" fill="#b06a00" font-size="11">回到 M₁：再乘 R₁R₂</text>
+  <line x1="355" y1="140" x2="355" y2="270" stroke="#c9d2e6" stroke-width="1" stroke-dasharray="6 5" opacity="0.9"/>
+  <text x="355" y="128" fill="#0f766e" font-size="11" text-anchor="middle">增益介质：净增益 (g − α)，长度 L</text>
+  <text x="105" y="292" fill="#5f6368" font-size="11" text-anchor="middle">M₁　R₁</text>
+  <text x="614" y="292" fill="#5f6368" font-size="11" text-anchor="middle">M₂　R₂</text>
+  <text x="355" y="292" fill="#5f6368" font-size="11" text-anchor="middle">光程 2L</text>
+  <rect x="30" y="316" width="155" height="62" rx="10" fill="#e8edf7"/>
+  <text x="42" y="339" fill="#1f3c88" font-size="11.5" font-weight="700">① 去程 L</text>
+  <text x="42" y="360" fill="#5f6368" font-size="10.5">×e<tspan dy="-5" font-size="8">gL</tspan>（净增益）</text>
+  <rect x="200" y="316" width="155" height="62" rx="10" fill="#e8edf7"/>
+  <text x="212" y="339" fill="#1f3c88" font-size="11.5" font-weight="700">② 打 M₂</text>
+  <text x="212" y="360" fill="#5f6368" font-size="10.5">×R₂（R₂ &lt; 1）</text>
+  <rect x="370" y="316" width="155" height="62" rx="10" fill="#e8edf7"/>
+  <text x="382" y="339" fill="#b06a00" font-size="11.5" font-weight="700">③ 回程 L</text>
+  <text x="382" y="360" fill="#5f6368" font-size="10.5">×e<tspan dy="-5" font-size="8">gL</tspan>，再 </text>
+  <text x="430" y="360" fill="#5f6368" font-size="10.5">×e<tspan dy="-5" font-size="8">−2αL</tspan></text>
+  <rect x="540" y="316" width="155" height="62" rx="10" fill="#e8edf7"/>
+  <text x="552" y="339" fill="#b06a00" font-size="11.5" font-weight="700">④ 打 M₁</text>
+  <text x="552" y="360" fill="#5f6368" font-size="10.5">×R₁（R₁ &lt; 1）</text>
+  <rect x="20" y="396" width="680" height="104" rx="14" fill="#f1f4fa"/>
+  <text x="40" y="424" fill="#b06a00" font-size="13" font-weight="700">K = R₁R₂·e<tspan dy="-5" font-size="9">2(g−α)L</tspan> ≥ 1　⟺　g ≥ α + (1/2L)·ln[1/(R₁R₂)]</text>
+  <text x="40" y="448" fill="#1c1c1e" font-size="11.5">这条不等式的临界值就是阈值增益系数 g_th：往返一趟刚好不赔不赚。</text>
+  <text x="40" y="472" fill="#5f6368" font-size="11.5">K = 1 只是临界点：能维持已有的光、不能增长，初始无光则始终无光；K &lt; 1 逐趟衰减，几次往返就熄灭。</text>
+</svg>

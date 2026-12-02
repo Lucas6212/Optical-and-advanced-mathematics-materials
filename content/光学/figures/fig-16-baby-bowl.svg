@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 600" width="700" height="600">
+  <rect x="0" y="0" width="700" height="600" rx="16" fill="#FFFFFF"/>
+  <text x="30" y="40" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="20" font-weight="bold" fill="#b06a00">球面腔：用「碗」把光拢回来，但碗不能太深</text>
+  <text x="30" y="64" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="13" fill="#5f6368">太平：斜一点就跑；合适：光被拢在镜面以内；太凹：腔内交叉后反而发散、溢出镜缘</text>
+
+  <text x="60" y="104" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="14" fill="#a8322b">① 平行平面镜（太「平」）：每撞一次往同侧多走一点</text>
+  <rect x="110" y="120" width="8" height="95" rx="2" fill="#b06a00"/>
+  <rect x="585" y="120" width="8" height="95" rx="2" fill="#b06a00"/>
+  <polyline points="114,205 586,190 114,170 586,150 114,130 586,108" fill="none" stroke="#a8322b" stroke-width="1.8"/>
+  <path d="M586,108 l-9,-3 l2,7 z" fill="#a8322b"/>
+  <line x1="586" y1="108" x2="655" y2="96" stroke="#a8322b" stroke-width="1.6" stroke-dasharray="6 5"/>
+  <text x="612" y="88" text-anchor="end" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="12" fill="#a8322b">错过镜面</text>
+  <text x="114" y="232" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="12" fill="#5f6368">镜 1</text>
+  <text x="589" y="232" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="12" fill="#5f6368">镜 2</text>
+
+  <text x="60" y="262" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="14" fill="#0f766e">② 凹度合适：两碗相对，光来回都被拢在镜面以内</text>
+  <path d="M115,275 Q100,325 115,375" fill="none" stroke="#b06a00" stroke-width="7"/>
+  <path d="M585,275 Q600,325 585,375" fill="none" stroke="#b06a00" stroke-width="7"/>
+  <path d="M118,292 Q350,320 582,292" fill="none" stroke="#1f3c88" stroke-width="1.8"/>
+  <path d="M118,358 Q350,330 582,358" fill="none" stroke="#1f3c88" stroke-width="1.8"/>
+  <circle cx="350" cy="325" r="3" fill="#1f3c88"/>
+  <text x="350" y="392" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="12" fill="#1f3c88">束腰在腔内，光不掉出镜缘</text>
+  <text x="115" y="390" text-anchor="end" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="12" fill="#5f6368">镜 1</text>
+  <text x="585" y="390" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="12" fill="#5f6368">镜 2</text>
+
+  <text x="60" y="424" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="14" fill="#a8322b">③ 凹得太狠：腔内交叉成焦点，过了焦点反过来发散</text>
+  <path d="M118,435 Q94,480 118,525" fill="none" stroke="#b06a00" stroke-width="6"/>
+  <path d="M582,435 Q606,480 582,525" fill="none" stroke="#b06a00" stroke-width="6"/>
+  <line x1="122" y1="448" x2="346" y2="483" stroke="#a8322b" stroke-width="1.8"/>
+  <line x1="122" y1="512" x2="346" y2="487" stroke="#a8322b" stroke-width="1.8"/>
+  <line x1="354" y1="483" x2="640" y2="424" stroke="#a8322b" stroke-width="1.8"/>
+  <line x1="354" y1="487" x2="640" y2="546" stroke="#a8322b" stroke-width="1.8"/>
+  <path d="M640,424 l-9,-1 l-2,7 z" fill="#a8322b"/>
+  <path d="M640,546 l-9,1 l-2,-7 z" fill="#a8322b"/>
+  <circle cx="350" cy="485" r="3" fill="#a8322b"/>
+  <text x="350" y="470" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="12" fill="#a8322b">交叉点</text>
+  <text x="612" y="418" text-anchor="end" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="12" fill="#a8322b">越过镜缘，漏出去</text>
+  <text x="612" y="564" text-anchor="end" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="12" fill="#a8322b">越过镜缘，漏出去</text>
+
+  <text x="60" y="584" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="12.5" fill="#5f6368">所以问题不是「要不要用碗」，而是「碗要挖多深」——下一节用一个乘积 g₁g₂ 把它算出来</text>
+</svg>

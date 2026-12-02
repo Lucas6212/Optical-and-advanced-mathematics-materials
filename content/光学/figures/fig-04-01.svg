@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" width="640" height="300">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="arr04a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f3c88"/></marker>
+    <marker id="arr04b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5f6368"/></marker>
+  </defs>
+
+  <text x="320" y="24" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="14" fill="#1c1c1e">平面波：等相位面是一组互相平行的平面，k 垂直于等相位面</text>
+  <text x="250" y="64" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="12.5" fill="#1f3c88">↓ 等相位面</text>
+
+  <g stroke="#1f3c88" stroke-width="1.6" opacity="0.75">
+    <line x1="120" y1="78" x2="120" y2="208"/>
+    <line x1="200" y1="78" x2="200" y2="208"/>
+    <line x1="280" y1="78" x2="280" y2="208"/>
+    <line x1="360" y1="78" x2="360" y2="208"/>
+    <line x1="440" y1="78" x2="440" y2="208"/>
+    <line x1="520" y1="78" x2="520" y2="208"/>
+  </g>
+
+  <line x1="80" y1="150" x2="570" y2="150" stroke="#1f3c88" stroke-width="2" marker-end="url(#arr04a)"/>
+  <text x="576" y="154" font-family="Cambria Math, Times New Roman, serif" font-size="15" font-style="italic" fill="#1f3c88">k</text>
+
+  <line x1="120" y1="228" x2="200" y2="228" stroke="#5f6368" stroke-width="1" marker-start="url(#arr04b)" marker-end="url(#arr04b)"/>
+  <text x="154" y="248" font-family="Cambria Math, Times New Roman, serif" font-size="13" font-style="italic" fill="#5f6368">λ</text>
+
+  <text x="320" y="285" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="12.5" fill="#5f6368">同一等相位面上各点相位相同；相邻等相位面的间距就是一个波长 λ</text>
+</svg>

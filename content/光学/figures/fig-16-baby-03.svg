@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 520" width="700" height="520">
+  <rect x="0" y="0" width="700" height="520" rx="16" fill="#FFFFFF"/>
+  <text x="30" y="38" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="20" font-weight="bold" fill="#b06a00">横模花样：m、n 就是节线数</text>
+  <text x="30" y="64" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="14" fill="#5f6368">m 数竖直节线、n 数水平节线；节线是场为零的暗线，阶数越高光斑越大</text>
+
+  <rect x="30" y="84" width="300" height="168" rx="14" fill="#f1f4fa"/>
+  <ellipse cx="180" cy="160" rx="58" ry="44" fill="#b06a00" fill-opacity="0.22"/>
+  <ellipse cx="180" cy="160" rx="42" ry="32" fill="#b06a00" fill-opacity="0.45"/>
+  <ellipse cx="180" cy="160" rx="24" ry="18" fill="#b06a00" fill-opacity="0.85"/>
+  <text x="60" y="236" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="13" fill="#1c1c1e">TEM₀₀　无节线（基模）</text>
+
+  <rect x="370" y="84" width="300" height="168" rx="14" fill="#f1f4fa"/>
+  <ellipse cx="482" cy="160" rx="30" ry="42" fill="#b06a00" fill-opacity="0.65"/>
+  <ellipse cx="558" cy="160" rx="30" ry="42" fill="#b06a00" fill-opacity="0.65"/>
+  <line x1="520" y1="112" x2="520" y2="208" stroke="#1f3c88" stroke-width="1.6" stroke-dasharray="6 6"/>
+  <text x="400" y="236" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="13" fill="#1c1c1e">TEM₁₀　1 条竖直节线</text>
+
+  <rect x="30" y="274" width="300" height="168" rx="14" fill="#f1f4fa"/>
+  <ellipse cx="180" cy="316" rx="44" ry="24" fill="#b06a00" fill-opacity="0.65"/>
+  <ellipse cx="180" cy="386" rx="44" ry="24" fill="#b06a00" fill-opacity="0.65"/>
+  <line x1="122" y1="351" x2="238" y2="351" stroke="#1f3c88" stroke-width="1.6" stroke-dasharray="6 6"/>
+  <text x="60" y="426" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="13" fill="#1c1c1e">TEM₀₁　1 条水平节线</text>
+
+  <rect x="370" y="274" width="300" height="168" rx="14" fill="#f1f4fa"/>
+  <ellipse cx="486" cy="318" rx="26" ry="20" fill="#b06a00" fill-opacity="0.65"/>
+  <ellipse cx="554" cy="318" rx="26" ry="20" fill="#b06a00" fill-opacity="0.65"/>
+  <ellipse cx="486" cy="384" rx="26" ry="20" fill="#b06a00" fill-opacity="0.65"/>
+  <ellipse cx="554" cy="384" rx="26" ry="20" fill="#b06a00" fill-opacity="0.65"/>
+  <line x1="520" y1="294" x2="520" y2="408" stroke="#1f3c88" stroke-width="1.6" stroke-dasharray="6 6"/>
+  <line x1="448" y1="351" x2="592" y2="351" stroke="#1f3c88" stroke-width="1.6" stroke-dasharray="6 6"/>
+  <text x="400" y="426" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="13" fill="#1c1c1e">TEM₁₁　2 条节线（四瓣）</text>
+
+  <text x="30" y="480" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="13" fill="#1f3c88">蓝色虚线 = 节线（场为零）；亮瓣数大约 = (m+1)×(n+1)</text>
+  <text x="30" y="506" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="12" fill="#5f6368">高阶模光斑更大（一维束宽 w_m = w₀√(2m+1)），所以需要更大的镜面或更小的光阑来"挑"基模</text>
+</svg>

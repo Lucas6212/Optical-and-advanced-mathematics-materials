@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 600" width="700" height="600" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif" role="img" aria-label="斯涅尔定律的来历：相位匹配，波矢在界面上的投影相等">
+  <defs>
+    <marker id="sGold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#b06a00"/></marker>
+    <marker id="sBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#1f3c88"/></marker>
+    <marker id="sTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#0f766e"/></marker>
+  </defs>
+  <rect width="700" height="600" fill="#FFFFFF"/>
+
+  <text x="350" y="38" text-anchor="middle" fill="#b06a00" font-size="20" font-weight="700">斯涅尔定律的来历：三束光在界面上踩同一个鼓点</text>
+  <text x="350" y="62" text-anchor="middle" fill="#5f6368" font-size="13.5">相位匹配 ⇒ 波矢在界面上的投影相等 ⇒ n₁sinθ₁ = n₂sinθ₂</text>
+
+  <!-- 介质标签 -->
+  <text x="62" y="112" fill="#1c1c1e" font-size="14">介质 1：n₁（入射侧）</text>
+  <text x="62" y="352" fill="#1c1c1e" font-size="14">介质 2：n₂（折射侧）</text>
+
+  <!-- 界面 -->
+  <line x1="55" y1="300" x2="645" y2="300" stroke="#1f3c88" stroke-width="2.5"/>
+  <text x="638" y="292" text-anchor="end" fill="#1c1c1e" font-size="13">分界面</text>
+
+  <!-- 法线 -->
+  <line x1="350" y1="96" x2="350" y2="470" stroke="#5f6368" stroke-width="1.4" stroke-dasharray="6 4"/>
+  <text x="360" y="112" fill="#5f6368" font-size="12.5">法线</text>
+
+  <!-- 三束光 -->
+  <line x1="150" y1="140" x2="342" y2="294" stroke="#b06a00" stroke-width="3" marker-end="url(#sGold)"/>
+  <text x="120" y="215" fill="#b06a00" font-size="13.5">入射 k₁</text>
+  <line x1="358" y1="294" x2="550" y2="140" stroke="#1f3c88" stroke-width="3" marker-end="url(#sBlue)"/>
+  <text x="500" y="200" fill="#1f3c88" font-size="13.5">反射 k₁′</text>
+  <line x1="358" y1="306" x2="470" y2="426" stroke="#0f766e" stroke-width="3" marker-end="url(#sTeal)"/>
+  <text x="470" y="400" fill="#0f766e" font-size="13.5">折射 k₂</text>
+
+  <!-- 角度弧与角度标注 -->
+  <path d="M350,245 A55,55 0 0 0 307,266" fill="none" stroke="#b06a00" stroke-width="1.6"/>
+  <path d="M350,245 A55,55 0 0 1 393,266" fill="none" stroke="#1f3c88" stroke-width="1.6"/>
+  <path d="M350,355 A55,55 0 0 0 387,340" fill="none" stroke="#0f766e" stroke-width="1.6"/>
+  <text x="305" y="238" text-anchor="middle" fill="#b06a00" font-size="13.5" font-weight="700">θ₁</text>
+  <text x="395" y="238" text-anchor="middle" fill="#1f3c88" font-size="13.5" font-weight="700">θ₁′</text>
+  <text x="366" y="364" text-anchor="middle" fill="#0f766e" font-size="13.5" font-weight="700">θ₂</text>
+
+  <!-- 结论卡片 -->
+  <rect x="40" y="466" width="620" height="118" rx="12" fill="#f1f4fa" stroke="#1f3c88"/>
+  <text x="60" y="494" fill="#1c1c1e" font-size="13.5">界面上每一点三束光相位相等 ⇒ 波矢在界面上的投影相等：</text>
+  <text x="78" y="532" fill="#b06a00" font-size="18" font-weight="700">k₁sinθ₁</text>
+  <text x="192" y="532" fill="#1c1c1e" font-size="18">＝</text>
+  <text x="228" y="532" fill="#1f3c88" font-size="18" font-weight="700">k₁′sinθ₁′</text>
+  <text x="364" y="532" fill="#1c1c1e" font-size="18">＝</text>
+  <text x="400" y="532" fill="#0f766e" font-size="18" font-weight="700">k₂sinθ₂</text>
+  <text x="60" y="566" fill="#1c1c1e" font-size="13.5">再代入 k = nk₀（k₀ = 2π/λ₀）⇒</text>
+  <text x="300" y="566" fill="#b06a00" font-size="16" font-weight="700">n₁sinθ₁ = n₂sinθ₂（斯涅尔定律）</text>
+</svg>

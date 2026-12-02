@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 470" width="700" height="470">
+  <rect x="0" y="0" width="700" height="470" rx="16" fill="#FFFFFF"/>
+  <text x="28" y="38" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="18" font-weight="bold" fill="#b06a00">把 g 反解回 R：R/L = 1/(1 − g)</text>
+  <text x="28" y="60" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="11.5" fill="#5f6368">横轴 g，纵轴 R/L（曲率半径与腔长之比）。曲线把每个 g 唯一地换成一个 R</text>
+  <text x="28" y="78" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="11.5" fill="#5f6368">上半支 R &gt; 0 全是凹面镜，下半支 R &lt; 0 全是凸面镜；g = 1 处 R = ∞（平面镜）</text>
+  <rect x="96" y="108" width="556" height="284" fill="#fbfcfe"/>
+  <rect x="96" y="108" width="386" height="162" fill="#eaf0fa"/>
+  <line x1="86" y1="270" x2="658" y2="270" stroke="#1c1c1e" stroke-width="1.3"/>
+  <line x1="405" y1="100" x2="405" y2="398" stroke="#1c1c1e" stroke-width="1.3"/>
+  <text x="660" y="262" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="12" font-weight="bold" fill="#1c1c1e">g</text>
+  <text x="412" y="102" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="12" font-weight="bold" fill="#1c1c1e">R/L</text>
+  <line x1="173" y1="270" x2="173" y2="276" stroke="#1c1c1e" stroke-width="1"/>
+  <text x="173" y="290" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="11" text-anchor="middle" fill="#1c1c1e">-3</text>
+  <line x1="250" y1="270" x2="250" y2="276" stroke="#1c1c1e" stroke-width="1"/>
+  <text x="250" y="290" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="11" text-anchor="middle" fill="#1c1c1e">-2</text>
+  <line x1="328" y1="270" x2="328" y2="276" stroke="#1c1c1e" stroke-width="1"/>
+  <text x="328" y="290" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="11" text-anchor="middle" fill="#1c1c1e">-1</text>
+  <line x1="482" y1="270" x2="482" y2="276" stroke="#1c1c1e" stroke-width="1"/>
+  <text x="482" y="290" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="11" text-anchor="middle" fill="#1c1c1e">1</text>
+  <line x1="559" y1="270" x2="559" y2="276" stroke="#1c1c1e" stroke-width="1"/>
+  <text x="559" y="290" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="11" text-anchor="middle" fill="#1c1c1e">2</text>
+  <line x1="637" y1="270" x2="637" y2="276" stroke="#1c1c1e" stroke-width="1"/>
+  <text x="637" y="290" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="11" text-anchor="middle" fill="#1c1c1e">3</text>
+  <line x1="405" y1="351" x2="399" y2="351" stroke="#1c1c1e" stroke-width="1"/>
+  <text x="395" y="355" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="11" text-anchor="end" fill="#1c1c1e">-2</text>
+  <line x1="405" y1="311" x2="399" y2="311" stroke="#1c1c1e" stroke-width="1"/>
+  <text x="395" y="315" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="11" text-anchor="end" fill="#1c1c1e">-1</text>
+  <line x1="405" y1="230" x2="399" y2="230" stroke="#1c1c1e" stroke-width="1"/>
+  <text x="395" y="234" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="11" text-anchor="end" fill="#1c1c1e">1</text>
+  <line x1="405" y1="189" x2="399" y2="189" stroke="#1c1c1e" stroke-width="1"/>
+  <text x="395" y="193" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="11" text-anchor="end" fill="#1c1c1e">2</text>
+  <line x1="405" y1="149" x2="399" y2="149" stroke="#1c1c1e" stroke-width="1"/>
+  <text x="395" y="153" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="11" text-anchor="end" fill="#1c1c1e">3</text>
+  <line x1="405" y1="108" x2="399" y2="108" stroke="#1c1c1e" stroke-width="1"/>
+  <text x="395" y="112" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="11" text-anchor="end" fill="#1c1c1e">4</text>
+  <line x1="482" y1="102" x2="482" y2="396" stroke="#c8892a" stroke-width="1.6" stroke-dasharray="7 5"/>
+  <text x="491" y="112" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="11.5" fill="#c8892a">g = 1：R = ∞（平面镜）</text>
+  <path d="M96.0,262.2 L98.6,262.1 L101.2,262.1 L103.9,262.0 L106.5,261.9 L109.1,261.9 L111.7,261.8 L114.3,261.8 L117.0,261.7 L119.6,261.6 L122.2,261.6 L124.8,261.5 L127.4,261.5 L130.1,261.4 L132.7,261.3 L135.3,261.3 L137.9,261.2 L140.5,261.1 L143.2,261.0 L145.8,261.0 L148.4,260.9 L151.0,260.8 L153.6,260.7 L156.3,260.7 L158.9,260.6 L161.5,260.5 L164.1,260.4 L166.7,260.4 L169.4,260.3 L172.0,260.2 L174.6,260.1 L177.2,260.0 L179.8,259.9 L182.5,259.8 L185.1,259.7 L187.7,259.6 L190.3,259.5 L192.9,259.5 L195.6,259.4 L198.2,259.3 L200.8,259.1 L203.4,259.0 L206.0,258.9 L208.7,258.8 L211.3,258.7 L213.9,258.6 L216.5,258.5 L219.1,258.4 L221.8,258.3 L224.4,258.1 L227.0,258.0 L229.6,257.9 L232.2,257.7 L234.9,257.6 L237.5,257.5 L240.1,257.3 L242.7,257.2 L245.3,257.1 L248.0,256.9 L250.6,256.8 L253.2,256.6 L255.8,256.4 L258.4,256.3 L261.1,256.1 L263.7,255.9 L266.3,255.8 L268.9,255.6 L271.5,255.4 L274.2,255.2 L276.8,255.0 L279.4,254.8 L282.0,254.6 L284.6,254.4 L287.3,254.2 L289.9,254.0 L292.5,253.8 L295.1,253.5 L297.7,253.3 L300.4,253.0 L303.0,252.8 L305.6,252.5 L308.2,252.3 L310.8,252.0 L313.5,251.7 L316.1,251.4 L318.7,251.1 L321.3,250.8 L323.9,250.5 L326.6,250.1 L329.2,249.8 L331.8,249.4 L334.4,249.1 L337.0,248.7 L339.7,248.3 L342.3,247.9 L344.9,247.5 L347.5,247.0 L350.1,246.5 L352.8,246.1 L355.4,245.6 L358.0,245.0 L360.6,244.5 L363.2,243.9 L365.9,243.3 L368.5,242.7 L371.1,242.1 L373.7,241.4 L376.3,240.7 L379.0,239.9 L381.6,239.1 L384.2,238.3 L386.8,237.4 L389.4,236.5 L392.1,235.5 L394.7,234.4 L397.3,233.3 L399.9,232.2 L402.5,230.9 L405.2,229.6 L407.8,228.1 L410.4,226.6 L413.0,224.9 L415.6,223.1 L418.3,221.2 L420.9,219.1 L423.5,216.8 L426.1,214.3 L428.7,211.6 L431.4,208.5 L434.0,205.2 L436.6,201.4 L439.2,197.2 L441.8,192.5 L444.5,187.1 L447.1,180.8 L449.7,173.6 L452.3,165.1 L454.9,155.0 L457.6,142.6 L460.2,127.4 L462.8,108.0" fill="none" stroke="#1f3c88" stroke-width="2.4"/>
+  <path d="M508.4,389.6 L509.4,385.1 L510.4,381.0 L511.4,377.1 L512.5,373.5 L513.5,370.1 L514.5,367.0 L515.5,364.0 L516.6,361.2 L517.6,358.6 L518.6,356.1 L519.7,353.7 L520.7,351.5 L521.7,349.4 L522.7,347.4 L523.8,345.5 L524.8,343.7 L525.8,342.0 L526.8,340.3 L527.9,338.8 L528.9,337.3 L529.9,335.8 L530.9,334.5 L532.0,333.1 L533.0,331.9 L534.0,330.6 L535.0,329.5 L536.1,328.4 L537.1,327.3 L538.1,326.2 L539.1,325.2 L540.2,324.2 L541.2,323.3 L542.2,322.4 L543.2,321.5 L544.3,320.7 L545.3,319.9 L546.3,319.1 L547.4,318.3 L548.4,317.6 L549.4,316.8 L550.4,316.1 L551.5,315.5 L552.5,314.8 L553.5,314.2 L554.5,313.5 L555.6,312.9 L556.6,312.4 L557.6,311.8 L558.6,311.2 L559.7,310.7 L560.7,310.2 L561.7,309.6 L562.7,309.1 L563.8,308.7 L564.8,308.2 L565.8,307.7 L566.8,307.3 L567.9,306.8 L568.9,306.4 L569.9,306.0 L570.9,305.6 L572.0,305.1 L573.0,304.8 L574.0,304.4 L575.1,304.0 L576.1,303.6 L577.1,303.3 L578.1,302.9 L579.2,302.6 L580.2,302.2 L581.2,301.9 L582.2,301.6 L583.3,301.3 L584.3,300.9 L585.3,300.6 L586.3,300.3 L587.4,300.1 L588.4,299.8 L589.4,299.5 L590.4,299.2 L591.5,298.9 L592.5,298.7 L593.5,298.4 L594.5,298.2 L595.6,297.9 L596.6,297.7 L597.6,297.4 L598.7,297.2 L599.7,296.9 L600.7,296.7 L601.7,296.5 L602.8,296.3 L603.8,296.0 L604.8,295.8 L605.8,295.6 L606.9,295.4 L607.9,295.2 L608.9,295.0 L609.9,294.8 L611.0,294.6 L612.0,294.4 L613.0,294.2 L614.0,294.0 L615.1,293.9 L616.1,293.7 L617.1,293.5 L618.1,293.3 L619.2,293.1 L620.2,293.0 L621.2,292.8 L622.2,292.6 L623.3,292.5 L624.3,292.3 L625.3,292.2 L626.4,292.0 L627.4,291.9 L628.4,291.7 L629.4,291.6 L630.5,291.4 L631.5,291.3 L632.5,291.1 L633.5,291.0 L634.6,290.8 L635.6,290.7 L636.6,290.6 L637.6,290.4 L638.7,290.3 L639.7,290.2 L640.7,290.0 L641.7,289.9 L642.8,289.8 L643.8,289.7 L644.8,289.5 L645.8,289.4 L646.9,289.3 L647.9,289.2 L648.9,289.1 L649.9,289.0 L651.0,288.8 L652.0,288.7" fill="none" stroke="#a8322b" stroke-width="2.4"/>
+  <circle cx="328" cy="250" r="4" fill="#1c1c1e"/>
+  <text x="318" y="240" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="10.5" text-anchor="end" fill="#1c1c1e">g = −1 → R/L = 0.5</text>
+  <circle cx="405" cy="230" r="4" fill="#1c1c1e"/>
+  <text x="396" y="221" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="10.5" text-anchor="end" fill="#1c1c1e">g = 0 → R/L = 1</text>
+  <circle cx="444" cy="189" r="4" fill="#1c1c1e"/>
+  <text x="434" y="180" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="10.5" text-anchor="end" fill="#1c1c1e">g = 0.5 → R/L = 2</text>
+  <circle cx="521" cy="351" r="4" fill="#1c1c1e"/>
+  <text x="530" y="368" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="10.5" text-anchor="start" fill="#1c1c1e">g = 1.5 → R/L = −2</text>
+  <text x="118" y="140" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="bold" fill="#1f3c88">凹面镜区（R &gt; 0）</text>
+  <text x="646" y="386" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="12.5" font-weight="bold" text-anchor="end" fill="#a8322b">凸面镜区（R &lt; 0）</text>
+  <text x="28" y="450" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="11" fill="#5f6368">读法：从 g 轴往上／下走，撞到曲线就得到 R/L；曲线钻进 g = 1 的虚线，说明 R → ∞；越过 g = 1，R 翻负号，镜子由凹变凸</text>
+</svg>

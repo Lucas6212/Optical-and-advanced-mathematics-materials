@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 310" width="640" height="310">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="arr12c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9aa3b2"/></marker>
+  </defs>
+
+  <line x1="60" y1="240" x2="610" y2="240" stroke="#9aa3b2" stroke-width="1" marker-end="url(#arr12c)"/>
+  <line x1="300" y1="252" x2="300" y2="50" stroke="#9aa3b2" stroke-width="1" marker-end="url(#arr12c)"/>
+  <text x="566" y="258" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="12" fill="#5f6368">sinθ</text>
+  <text x="282" y="46" font-family="Cambria Math, Times New Roman, serif" font-size="13" font-style="italic" fill="#5f6368">I</text>
+
+  <polyline fill="none" stroke="#a8322b" stroke-width="1.6" stroke-dasharray="6 5" points="240,60 252,70 264,81 276,102 288,152 300,240 312,152 324,102 336,81 348,70 360,60"/>
+  <polyline fill="none" stroke="#a8322b" stroke-width="1.6" stroke-dasharray="6 5" points="60,240 108,240 132,225 156,210 180,180 204,160 228,130 264,81 300,240"/>
+
+  <g stroke="#1f3c88" stroke-width="2">
+    <polyline fill="none" points="295,240 300,52 305,240"/>
+    <polyline fill="none" points="343,240 348,74 353,240"/>
+    <polyline fill="none" points="247,240 252,74 257,240"/>
+    <polyline fill="none" points="391,240 396,166 401,240"/>
+    <polyline fill="none" points="199,240 204,166 209,240"/>
+    <polyline fill="none" points="439,240 444,218 449,240"/>
+    <polyline fill="none" points="151,240 156,218 161,240"/>
+    <polyline fill="none" points="487,240 492,244 497,240"/>
+    <polyline fill="none" points="103,240 108,244 113,240"/>
+  </g>
+
+  <text x="120" y="270" font-family="Cambria Math, Times New Roman, serif" font-size="12" fill="#5f6368">−4</text>
+  <text x="216" y="270" font-family="Cambria Math, Times New Roman, serif" font-size="12" fill="#5f6368">−2</text>
+  <text x="294" y="270" font-family="Cambria Math, Times New Roman, serif" font-size="12" fill="#5f6368">0</text>
+  <text x="372" y="270" font-family="Cambria Math, Times New Roman, serif" font-size="12" fill="#5f6368">2</text>
+  <text x="462" y="270" font-family="Cambria Math, Times New Roman, serif" font-size="12" fill="#5f6368">4</text>
+
+  <text x="196" y="62" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="12" fill="#a8322b">单缝衍射包络</text>
+  <text x="404" y="120" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="12" fill="#1f3c88">多缝干涉细亮纹</text>
+
+  <text x="60" y="298" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="12.5" fill="#5f6368">强度 = 单缝衍射包络 × 多缝干涉因子：包络决定"哪几级亮"，干涉因子决定"每级有多细"</text>
+</svg>

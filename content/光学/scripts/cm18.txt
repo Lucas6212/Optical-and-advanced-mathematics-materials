@@ -1,0 +1,34 @@
+total 2017
+34 | > 1. 你知道 $10^{-3}\ \mathrm{cm^{-1}}$（即 $0.1\ \mathrm{m^{-1}}$）和 $1\ \mathrm{m^{-1}}$ 哪个大吗？
+418 | | $1\ \mathrm m$ | $100\ \mathrm{cm}$ | 长度 |
+419 | | $1\ \mathrm{cm}$ | $10^{-2}\ \mathrm m$ | 长度 |
+420 | | $1\ \mathrm{mm^2}$ | $10^{-2}\ \mathrm{cm^2}$ | 面积：长度缩 10 倍，面积缩 100 倍 |
+422 | | $1\ \mathrm{cm^2}$ | $10^{-4}\ \mathrm{m^2}$ | 面积 |
+423 | | $1\ \mathrm{m^{-1}}$ | $10^{-2}\ \mathrm{cm^{-1}}$ | 每米 → 每厘米，除以 100 |
+424 | | $1\ \mathrm{cm^{-1}}$ | $100\ \mathrm{m^{-1}}$ | 每厘米 → 每米，乘 100 |
+425 | | $1\ \mathrm{m^{-3}}$ | $10^{-6}\ \mathrm{cm^{-3}}$ | 体积倒数 |
+426 | | $1\ \mathrm{cm^{-3}}$ | $10^{6}\ \mathrm{m^{-3}}$ | 每立方厘米 → 每立方米，乘 $10^{6}$ |
+432 | 1. 增益还按旧资料用 $\mathrm{cm^{-1}}$、长度却已用 $\mathrm m$ → 差 100 倍。口诀：**"增益米制，长度米制"**（两者必须同族）。
+433 | 2. 截面还用 $\mathrm{cm^2}$、反转却用 $\mathrm{m^{-3}}$ → 差 $10^{6}$ 倍。口诀：**"截面平方米，粒子每立方米"**（同样必须同族）。
+435 | **数字例子**：旧资料给 $g=2.0\times10^{-3}\ \mathrm{cm^{-1}}$，换成米制：
+437 | $$2.0\times10^{-3}\ \mathrm{cm^{-1}}=2.0\times10^{-3}\times100\ \mathrm{m^{-1}}=0.20\ \mathrm{m^{-1}}$$
+439 | 换算前后是同一个增益，只换了单位。若把 $0.20\ \mathrm{m^{-1}}$ 直接当成 $0.20\ \mathrm{cm^{-1}}$ 去代，答案会差 100 倍——这是第 5 部分例题里反复强调的同一个坑。
+444 | > $0.30\ \mathrm{m^{-1}}$ 等于多少 $\mathrm{cm^{-1}}$？$2.0\ \mathrm{mm^2}$ 等于多少 $\mathrm{m^2}$？
+454 | | 饱和光强 $I_s$ | $\sim35\ \mathrm{W\cdot cm^{-2}}$ | $\sim2.9\ \mathrm{kW\cdot cm^{-2}}$ | 差约 100 倍 |
+705 | $$2.9\times10^{7}\ \mathrm{W\cdot m^{-2}}=2.9\times10^{7}\times10^{-4}\ \mathrm{W\cdot cm^{-2}}=2.9\times10^{3}\ \mathrm{W\cdot cm^{-2}}=2.9\ \mathrm{kW\cdot cm^{-2}}$$
+707 | **读法**：腔内光强 $2.9\ \mathrm{kW\cdot cm^{-2}}$ 时，增益开始明显下降；若腔内只有 $1\ \mathrm{W\cdot cm^{-2}}$，$I/I_s\approx3\times10^{-4}$，增益只被压低万分之三——确实可以当常数。
+709 | **注意单位**：分子用 $\mathrm J$、分母的 $\sigma$ 用 $\mathrm{m^2}$，算出来的 $I_s$ 是 $\mathrm{W\cdot m^{-2}}$。若 $\sigma$ 用 $\mathrm{cm^2}$ 而 $\tau_2$ 用 s，结果会差 $10^{4}$ 倍——这就是 18.0.8 节强调"单位先统一"的原因。
+808 | 取 Nd:YAG 的数：$g_0=0.56\ \mathrm{m^{-1}}$、$I_s=2.9\ \mathrm{kW\cdot cm^{-2}}$。
+810 | | $I/I_s$ | 腔内光强 $I$（$\mathrm{kW\cdot cm^{-2}}$） | $g=g_0/(1+I/I_s)$（$\mathrm{m^{-1}}$） | 相对 $g_0$ |
+820 | **反向用一遍**：已知 $g/g_0=0.1$，求光强。由 $0.1=1/(1+I/I_s)$ 得 $1+I/I_s=10$，所以 $I/I_s=9$，即 $I=9I_s\approx26\ \mathrm{kW\cdot cm^{-2}}$。
+827 | **换一种介质看 $I_s$**：He-Ne 的 $\sigma=3.0\times10^{-13}\ \mathrm{cm^2}=3.0\times10^{-17}\ \mathrm{m^2}$、$\tau_2=30\ \mathrm{ns}=3.0\times10^{-8}\ \mathrm s$、$h\nu\approx3.14\times10^{-19}\ \mathrm J$：
+829 | $$I_s=\frac{3.14\times10^{-19}}{3.0\times10^{-17}\times3.0\times10^{-8}}\approx3.5\times10^{5}\ \mathrm{W\cdot m^{-2}}=35\ \mathrm{W\cdot cm^{-2}}$$
+958 | **数字例子（对比两种饱和）**：取 $g_0=2.0\ \mathrm{m^{-1}}$、$I_s=2.0\ \mathrm{kW\cdot cm^{-2}}$、$I=6.0\ \mathrm{kW\cdot cm^{-2}}$（即 $I/I_s=3$）：
+1013 | **先摆一台具体的腔**：增益介质长 $l=0.10\ \mathrm m$（即 $10\ \mathrm{cm}$），两端是反射镜，其中一面是输出镜。光在两面镜子之间来回跑。
+1156 | > $a_i$ 是**单程损耗率**（无量纲），不是以 $\mathrm{m^{-1}}$ 计的损耗系数。若题目给的是按长度计的损耗系数（$\mathrm{m^{-1}}$ 或 $\mathrm{cm^{-1}}$），要先乘 $l$ 换成单程损耗率，再代 (18-7)。
+1159 | > 本章一律米制：$g$ 用 $\mathrm{m^{-1}}$、$l$ 用 $\mathrm m$、$\sigma$ 用 $\mathrm{m^{2}}$。本节 $g_{\text{th}}=0.20\ \mathrm{m^{-1}}$ 若误记成 $0.20\ \mathrm{cm^{-1}}$ 去代，会差 100 倍。
+1677 | **为什么可以直接乘**：单位对得上，$\mathrm{m^{2}}\times\mathrm{m^{-3}}=\mathrm{m^{-1}}$。若把 $\Delta N_0$ 误按 $\mathrm{cm^{-3}}$ 的数值代入，会差 $10^{6}$ 倍，所以代之前先看单位。
+1703 | $$2.9\times10^{7}\ \mathrm{W\cdot m^{-2}}=2.9\times10^{7}\times10^{-4}\ \mathrm{W\cdot cm^{-2}}=2.9\times10^{3}\ \mathrm{W\cdot cm^{-2}}=2.9\ \mathrm{kW\cdot cm^{-2}}$$
+1705 | **为什么 $I_s$ 与腔无关**：它只由 $h\nu$、$\sigma$、$\tau_2$ 三个介质/波长参数决定——这是"介质属性"，所以同一块 Nd:YAG 换什么腔，$I_s$ 都还是 $2.9\ \mathrm{kW\cdot cm^{-2}}$。
+1889 | > 1. **$a_i$ 是单程损耗率**，不是以 $\mathrm{m^{-1}}$ 计的损耗系数；题目若给按长度计的损耗系数（$\mathrm{m^{-1}}$ 或 $\mathrm{cm^{-1}}$），要先乘 $l$。
+1972 | 2. 某均匀加宽激光器 $g_0=2.0\ \mathrm{m^{-1}}$，$I_s=2.0\ \mathrm{kW\cdot cm^{-2}}$。求腔内光强 $I=6.0\ \mathrm{kW\cdot cm^{-2}}$ 时的增益系数。

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 560" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif">
+  <!-- 背景 -->
+  <rect x="0" y="0" width="720" height="560" rx="16" fill="#FFFFFF"/>
+  <text x="28" y="40" font-size="20" font-weight="700" fill="#b06a00">点乘为常数 = 投影为常数 = 垂直于 k 的平面</text>
+  <text x="28" y="66" font-size="13" fill="#5f6368">k·r=C：沿 k 投影相同的点，构成法向量为 k 的平面</text>
+
+  <!-- 主卡：几何图 -->
+  <rect x="20" y="88" width="680" height="350" rx="12" fill="#f1f4fa"/>
+  <!-- 平面 -->
+  <path d="M200 210 L 450 210 L 520 290 L 270 290 Z" fill="#1f3c88" opacity="0.22" stroke="#1f3c88" stroke-width="2"/>
+  <text x="466" y="206" font-size="13" fill="#1f3c88">平面 z = z₀</text>
+  <!-- 坐标轴 -->
+  <line x1="350" y1="380" x2="350" y2="120" stroke="#5f6368" stroke-width="1.8"/>
+  <text x="360" y="128" font-size="13" fill="#5f6368">z（k 沿这）</text>
+  <line x1="350" y1="380" x2="510" y2="408" stroke="#5f6368" stroke-width="1.8"/>
+  <text x="518" y="414" font-size="13" fill="#5f6368">x</text>
+  <line x1="350" y1="380" x2="200" y2="408" stroke="#5f6368" stroke-width="1.8"/>
+  <text x="182" y="414" font-size="13" fill="#5f6368">y</text>
+  <text x="332" y="396" font-size="13" fill="#5f6368">O</text>
+  <!-- k 箭头 -->
+  <line x1="350" y1="380" x2="350" y2="130" stroke="#b06a00" stroke-width="3"/>
+  <path d="M350 130 l-7 13 h14 z" fill="#b06a00"/>
+  <text x="362" y="146" font-size="13" fill="#b06a00">k</text>
+  <!-- 投影段 -->
+  <line x1="350" y1="380" x2="350" y2="250" stroke="#1f3c88" stroke-width="6" opacity="0.6"/>
+  <circle cx="350" cy="250" r="6" fill="#1c1c1e"/>
+  <text x="366" y="330" font-size="12" fill="#1f3c88">投影 z₀=C/k</text>
+  <!-- 三个点 -->
+  <g stroke="#1c1c1e" stroke-width="1.4" stroke-dasharray="4 3">
+    <line x1="350" y1="380" x2="255" y2="236"/>
+    <line x1="350" y1="380" x2="440" y2="242"/>
+    <line x1="350" y1="380" x2="390" y2="282"/>
+  </g>
+  <circle cx="255" cy="236" r="6" fill="#b06a00"/>
+  <circle cx="440" cy="242" r="6" fill="#b06a00"/>
+  <circle cx="390" cy="282" r="6" fill="#b06a00"/>
+  <text x="237" y="230" font-size="12" fill="#b06a00">r1</text>
+  <text x="450" y="236" font-size="12" fill="#b06a00">r2</text>
+  <text x="400" y="278" font-size="12" fill="#b06a00">r3</text>
+  <text x="350" y="180" text-anchor="middle" font-size="13" fill="#1c1c1e">k·r1 = k·r2 = k·r3 = C</text>
+
+  <!-- 底部推导链卡 -->
+  <rect x="20" y="452" width="680" height="84" rx="10" fill="#f1f4fa"/>
+  <text x="36" y="484" font-size="13" fill="#1c1c1e">推导链：k·r=C →（k 固定）投影=C/k →（k 沿 z）kz=C → z=z₀</text>
+  <text x="36" y="512" font-size="12.5" fill="#5f6368">所有 (x,y,z₀) 构成垂直于 k 的平面；一般式 k_x x+k_y y+k_z z=C 的法向量就是 k。</text>
+</svg>

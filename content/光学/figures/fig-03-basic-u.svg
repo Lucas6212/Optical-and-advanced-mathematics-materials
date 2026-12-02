@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 540" width="700" height="540" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif" role="img" aria-label="波动方程中u的占位符示意">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#5f6368"/>
+    </marker>
+  </defs>
+  <rect width="700" height="540" rx="16" fill="#FFFFFF"/>
+
+  <text x="26" y="40" fill="#b06a00" font-size="17" font-weight="700">u 是占位符：代表"正在波动的那一个物理量"</text>
+  <text x="26" y="64" fill="#1c1c1e" font-size="13">波动方程只规定运动规则（弯曲 ∝ 抖动），不规定 u 是谁</text>
+
+  <!-- 中心 u 框 -->
+  <rect x="262" y="215" width="176" height="110" rx="14" fill="rgba(62,95,224,.16)" stroke="#1f3c88" stroke-width="2.2"/>
+  <text x="350" y="256" text-anchor="middle" fill="#1f3c88" font-size="30" font-weight="700">u(z,t)</text>
+  <text x="350" y="288" text-anchor="middle" fill="#1c1c1e" font-size="13">占位符：位置 z、时刻 t 的取值</text>
+  <text x="350" y="308" text-anchor="middle" fill="#5f6368" font-size="12">谁都能代进去</text>
+
+  <!-- 左上：绳波 -->
+  <g>
+    <rect x="20" y="90" width="180" height="122" rx="12" fill="#f1f4fa" stroke="rgba(255,255,255,.18)"/>
+    <text x="36" y="116" fill="#b06a00" font-size="14" font-weight="700">绳波</text>
+    <text x="36" y="142" fill="#1c1c1e" font-size="12.5">u = 绳子上下位移</text>
+    <text x="36" y="166" fill="#5f6368" font-size="12">速度由绳子的</text>
+    <text x="36" y="184" fill="#5f6368" font-size="12">张力与密度定</text>
+  </g>
+
+  <!-- 右上：声波 -->
+  <g>
+    <rect x="500" y="90" width="180" height="122" rx="12" fill="#f1f4fa" stroke="rgba(255,255,255,.18)"/>
+    <text x="516" y="116" fill="#b06a00" font-size="14" font-weight="700">声波</text>
+    <text x="516" y="142" fill="#1c1c1e" font-size="12.5">u = 空气压强</text>
+    <text x="516" y="166" fill="#5f6368" font-size="12">速度 = 声音速度</text>
+    <text x="516" y="184" fill="#5f6368" font-size="12">（约 340 m·s⁻¹）</text>
+  </g>
+
+  <!-- 左下：水波 -->
+  <g>
+    <rect x="20" y="330" width="180" height="122" rx="12" fill="#f1f4fa" stroke="rgba(255,255,255,.18)"/>
+    <text x="36" y="356" fill="#b06a00" font-size="14" font-weight="700">水波</text>
+    <text x="36" y="382" fill="#1c1c1e" font-size="12.5">u = 水面高度</text>
+    <text x="36" y="406" fill="#5f6368" font-size="12">速度 = 水波速度</text>
+  </g>
+
+  <!-- 右下：电磁波 -->
+  <g>
+    <rect x="500" y="330" width="180" height="122" rx="12" fill="#f1f4fa" stroke="rgba(62,95,224,.6)" stroke-width="1.6"/>
+    <text x="516" y="356" fill="#b06a00" font-size="14" font-weight="700">电磁波</text>
+    <text x="516" y="382" fill="#1c1c1e" font-size="12.5">u = 电场 E</text>
+    <text x="516" y="406" fill="#5f6368" font-size="12">速度 = 1/√(μ₀ε₀) = c</text>
+  </g>
+
+  <!-- 四角指向中心的箭头 -->
+  <line x1="204" y1="166" x2="258" y2="232" stroke="#5f6368" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="496" y1="166" x2="442" y2="232" stroke="#5f6368" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="204" y1="382" x2="258" y2="316" stroke="#5f6368" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="496" y1="382" x2="442" y2="316" stroke="#5f6368" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <text x="350" y="498" text-anchor="middle" fill="#b06a00" font-size="14" font-weight="700">第三章里 u 就是 E：电场自己是波，速度算出来正好是光速 c</text>
+</svg>

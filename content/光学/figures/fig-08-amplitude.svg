@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 420" width="700" height="420" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="a8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f3c88"/></marker>
+    <marker id="a8g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5f6368"/></marker>
+  </defs>
+
+  <text x="350" y="26" text-anchor="middle" font-size="14" fill="#1c1c1e">分振幅：一束光在薄膜上下表面分成两束相干光</text>
+
+  <!-- 左：薄膜分振幅 -->
+  <rect x="30" y="170" width="320" height="80" fill="rgba(141,110,99,0.10)"/>
+  <line x1="30" y1="170" x2="350" y2="170" stroke="#8d6e63" stroke-width="2"/>
+  <line x1="30" y1="250" x2="350" y2="250" stroke="#8d6e63" stroke-width="2"/>
+  <text x="60" y="150" font-size="13" font-style="italic" fill="#5f6368">n₁</text>
+  <text x="60" y="215" font-size="13" font-style="italic" fill="#8d6e63">n₂</text>
+  <text x="60" y="280" font-size="13" font-style="italic" fill="#5f6368">n₃</text>
+
+  <line x1="200" y1="120" x2="200" y2="220" stroke="#9aa3b2" stroke-width="1" stroke-dasharray="5 4"/>
+
+  <line x1="110" y1="70" x2="200" y2="170" stroke="#1f3c88" stroke-width="1.8" marker-end="url(#a8)"/>
+  <text x="70" y="60" font-size="12" fill="#5f6368">入射光（同一束）</text>
+
+  <line x1="200" y1="170" x2="290" y2="70" stroke="#1f3c88" stroke-width="1.8" marker-end="url(#a8)"/>
+  <text x="300" y="64" font-size="14" font-style="italic" fill="#1f3c88">1</text>
+
+  <line x1="200" y1="170" x2="250" y2="250" stroke="#1f3c88" stroke-width="1.8" marker-end="url(#a8)"/>
+  <line x1="250" y1="250" x2="300" y2="170" stroke="#1f3c88" stroke-width="1.8" marker-end="url(#a8)"/>
+  <line x1="300" y1="170" x2="390" y2="70" stroke="#1f3c88" stroke-width="1.8" marker-end="url(#a8)"/>
+  <text x="404" y="64" font-size="14" font-style="italic" fill="#1f3c88">2</text>
+
+  <circle cx="200" cy="170" r="3" fill="#a8322b"/>
+  <text x="190" y="162" text-anchor="end" font-size="12" font-style="italic" fill="#a8322b">A</text>
+  <circle cx="250" cy="250" r="3" fill="#a8322b"/>
+  <text x="250" y="268" text-anchor="middle" font-size="12" font-style="italic" fill="#a8322b">B</text>
+  <circle cx="300" cy="170" r="3" fill="#a8322b"/>
+  <text x="308" y="162" font-size="12" font-style="italic" fill="#a8322b">C</text>
+
+  <!-- 右：两束平行光 → 透镜 → 屏 -->
+  <text x="540" y="66" text-anchor="middle" font-size="11.5" fill="#5f6368">两束平行光 → 透镜会聚 → 条纹</text>
+  <ellipse cx="520" cy="160" rx="12" ry="58" fill="rgba(126,151,242,0.25)" stroke="#3E5FE0" stroke-width="1.4"/>
+  <text x="520" y="94" text-anchor="middle" font-size="11" fill="#3E5FE0">透镜</text>
+
+  <polyline points="410,120 520,120 660,190" fill="none" stroke="#1f3c88" stroke-width="1.5" marker-end="url(#a8)"/>
+  <polyline points="410,200 520,200 660,190" fill="none" stroke="#1f3c88" stroke-width="1.5" marker-end="url(#a8)"/>
+  <text x="416" y="112" font-size="12" font-style="italic" fill="#1f3c88">1</text>
+  <text x="416" y="220" font-size="12" font-style="italic" fill="#1f3c88">2</text>
+
+  <line x1="660" y1="110" x2="660" y2="270" stroke="#5f6368" stroke-width="2"/>
+  <text x="660" y="102" text-anchor="middle" font-size="12" fill="#5f6368">屏</text>
+  <g stroke="#a8322b" stroke-width="1.2">
+    <line x1="648" y1="178" x2="672" y2="178"/>
+    <line x1="648" y1="190" x2="672" y2="190"/>
+    <line x1="648" y1="202" x2="672" y2="202"/>
+  </g>
+
+  <text x="350" y="352" text-anchor="middle" font-size="12" fill="#1c1c1e">同一束入射光在上表面“分振幅”：反射光 1 与“折射—反射—再折射”光 2 平行出射，会聚后干涉</text>
+  <text x="350" y="376" text-anchor="middle" font-size="11.5" fill="#8E9AC0">两束光来自同一入射光，频率相同、初相位有固定联系 ⇒ 天然相干；图中折射方向为示意</text>
+  <text x="350" y="400" text-anchor="middle" font-size="11.5" fill="#8E9AC0">能量分成两份：一部分反射，一部分透射，所以叫“分振幅”</text>
+</svg>

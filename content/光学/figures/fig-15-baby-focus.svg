@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 520" width="720" height="520" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif" role="img" aria-label="高斯光束聚焦后的双曲线包络、束腰、瑞利长度与焦深范围">
+  <rect width="720" height="520" rx="16" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arA" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#b06a00"/></marker>
+    <marker id="arB" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#1f3c88"/></marker>
+    <marker id="arG" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#5f6368"/></marker>
+    <marker id="arT" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#0f766e"/></marker>
+  </defs>
+  <text x="30" y="42" fill="#b06a00" font-size="18" font-weight="700">聚焦之后：焦斑能"细"多长一段</text>
+  <text x="30" y="66" fill="#1c1c1e" font-size="12.5">束腰 w₀′ 只在两倍瑞利长度之内基本不变；这段长度就是焦深</text>
+  <rect x="20" y="88" width="680" height="300" rx="14" fill="#f1f4fa"/>
+<rect x="298" y="178" width="124" height="204" fill="#e8edf7" opacity="0.9"/>
+  <text x="360" y="168" fill="#1f3c88" font-size="11.5" font-weight="700" text-anchor="middle">焦深 = 2×瑞利长度</text>
+  <line x1="298" y1="184" x2="298" y2="396" stroke="#1f3c88" stroke-width="1" stroke-dasharray="5 4" opacity="0.8"/>
+  <line x1="422" y1="184" x2="422" y2="396" stroke="#1f3c88" stroke-width="1" stroke-dasharray="5 4" opacity="0.8"/>
+  <path d="M112.0,209.3 L124.4,213.6 L136.8,217.8 L149.2,222.0 L161.6,226.2 L174.0,230.4 L186.4,234.6 L198.8,238.7 L211.2,242.8 L223.6,246.8 L236.0,250.8 L248.4,254.7 L260.8,258.5 L273.2,262.1 L285.6,265.6 L298.0,268.9 L310.4,271.8 L322.8,274.3 L335.2,276.3 L347.6,277.6 L360.0,278.0 L372.4,277.6 L384.8,276.3 L397.2,274.3 L409.6,271.8 L422.0,268.9 L434.4,265.6 L446.8,262.1 L459.2,258.5 L471.6,254.7 L484.0,250.8 L496.4,246.8 L508.8,242.8 L521.2,238.7 L533.6,234.6 L546.0,230.4 L558.4,226.2 L570.8,222.0 L583.2,217.8 L595.6,213.6 L608.0,209.3" stroke="#1f3c88" stroke-width="2.2" fill="none"/>
+  <path d="M112.0,390.7 L124.4,386.4 L136.8,382.2 L149.2,378.0 L161.6,373.8 L174.0,369.6 L186.4,365.4 L198.8,361.3 L211.2,357.2 L223.6,353.2 L236.0,349.2 L248.4,345.3 L260.8,341.5 L273.2,337.9 L285.6,334.4 L298.0,331.1 L310.4,328.2 L322.8,325.7 L335.2,323.7 L347.6,322.4 L360.0,322.0 L372.4,322.4 L384.8,323.7 L397.2,325.7 L409.6,328.2 L422.0,331.1 L434.4,334.4 L446.8,337.9 L459.2,341.5 L471.6,345.3 L484.0,349.2 L496.4,353.2 L508.8,357.2 L521.2,361.3 L533.6,365.4 L546.0,369.6 L558.4,373.8 L570.8,378.0 L583.2,382.2 L595.6,386.4 L608.0,390.7" stroke="#1f3c88" stroke-width="2.2" fill="none"/>
+  <line x1="80" y1="300" x2="656" y2="300" stroke="#c9d2e6" stroke-width="1.4"/>
+  <text x="660" y="316" fill="#1c1c1e" font-size="11.5">z →</text>
+  <text x="348" y="266" fill="#b06a00" font-size="12" font-weight="700" text-anchor="end">w₀′</text>
+  <path d="M360,354 L422,354" stroke="#b06a00" stroke-width="1.2" fill="none" marker-end="url(#arA)"/>
+  <path d="M360,354 L298,354" stroke="#b06a00" stroke-width="1.2" fill="none" marker-end="url(#arA)"/>
+  <text x="391" y="378" fill="#b06a00" font-size="10.5" text-anchor="middle">瑞利长度</text>
+  <text x="329" y="378" fill="#b06a00" font-size="10.5" text-anchor="middle">瑞利长度</text>
+  <text x="700" y="148" fill="#0f766e" font-size="10.5" text-anchor="end">远处：θ ≈ λ/(πw₀′)</text>
+  <rect x="20" y="404" width="680" height="96" rx="14" fill="#f1f4fa"/>
+  <text x="40" y="430" fill="#b06a00" font-size="12.5" font-weight="700">由 15.7.2：走一个瑞利长度光斑面积翻倍。向两边各走一段，"面积不到两倍"的区间就是焦深。</text>
+  <text x="40" y="453" fill="#1c1c1e" font-size="11.5">DOF = 2πw₀′²/λ，也可写成 2λf²/(πwₗ²)，即 (15-23)(15-24)。</text>
+  <text x="40" y="476" fill="#5f6368" font-size="11.5">焦斑与焦深是跷跷板：焦距减半，光斑减半而焦深只剩四分之一 —— 精密加工必须配自动对焦。</text>
+</svg>

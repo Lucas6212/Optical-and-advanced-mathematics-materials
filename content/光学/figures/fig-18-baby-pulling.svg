@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 520" width="720" height="520" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif" role="img" aria-label="频率牵引：腔纵模与原子增益曲线共同决定实际振荡频率，ν 被拉向谱线中心">
+  <rect width="720" height="520" rx="16" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arA" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#b06a00"/></marker>
+    <marker id="arB" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#1f3c88"/></marker>
+    <marker id="arG" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#5f6368"/></marker>
+    <marker id="arT" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#0f766e"/></marker>
+  </defs>
+  <text x="30" y="42" fill="#b06a00" font-size="18" font-weight="700">频率牵引：腔说"在这里"，原子说"再往中间点"</text>
+  <text x="30" y="66" fill="#1c1c1e" font-size="12.5">实际振荡频率 ν 两边都不站，偏向增益更大的谱线中心 ν₀</text>
+  <rect x="20" y="88" width="680" height="292" rx="14" fill="#f1f4fa"/>
+  <line x1="132" y1="340" x2="132" y2="250" stroke="#1f3c88" stroke-width="1.6" opacity="0.45"/>
+  <line x1="194" y1="340" x2="194" y2="250" stroke="#1f3c88" stroke-width="1.6" opacity="0.45"/>
+  <line x1="256" y1="340" x2="256" y2="250" stroke="#1f3c88" stroke-width="1.6" opacity="0.45"/>
+  <line x1="318" y1="340" x2="318" y2="250" stroke="#1f3c88" stroke-width="1.6" opacity="0.45"/>
+  <line x1="380" y1="340" x2="380" y2="250" stroke="#1f3c88" stroke-width="1.6" opacity="0.45"/>
+  <line x1="442" y1="340" x2="442" y2="250" stroke="#1f3c88" stroke-width="1.6" opacity="0.45"/>
+  <line x1="504" y1="340" x2="504" y2="250" stroke="#1f3c88" stroke-width="1.6" opacity="0.45"/>
+  <line x1="566" y1="340" x2="566" y2="250" stroke="#1f3c88" stroke-width="1.6" opacity="0.45"/>
+  <line x1="628" y1="340" x2="628" y2="250" stroke="#1f3c88" stroke-width="1.6" opacity="0.45"/>
+  <path d="M70.0,334.2 L74.9,334.0 L79.8,333.8 L84.8,333.6 L89.7,333.4 L94.6,333.2 L99.5,333.0 L104.4,332.7 L109.3,332.5 L114.2,332.2 L119.2,331.9 L124.1,331.6 L129.0,331.3 L133.9,331.0 L138.8,330.6 L143.8,330.2 L148.7,329.8 L153.6,329.4 L158.5,329.0 L163.4,328.5 L168.3,328.0 L173.2,327.4 L178.2,326.9 L183.1,326.3 L188.0,325.6 L192.9,324.9 L197.8,324.1 L202.8,323.3 L207.7,322.4 L212.6,321.5 L217.5,320.5 L222.4,319.4 L227.3,318.2 L232.2,316.9 L237.2,315.5 L242.1,313.9 L247.0,312.3 L251.9,310.4 L256.8,308.4 L261.8,306.2 L266.7,303.8 L271.6,301.1 L276.5,298.2 L281.4,294.9 L286.3,291.3 L291.2,287.3 L296.2,282.8 L301.1,277.9 L306.0,272.4 L310.9,266.3 L315.8,259.5 L320.8,252.1 L325.7,243.8 L330.6,234.9 L335.5,225.2 L340.4,214.8 L345.3,204.0 L350.2,193.0 L355.2,182.2 L360.1,172.0 L365.0,163.2 L369.9,156.2 L374.8,151.7 L379.8,150.0 L384.7,151.4 L389.6,155.6 L394.5,162.3 L399.4,171.1 L404.3,181.1 L409.2,191.9 L414.2,202.9 L419.1,213.8 L424.0,224.1 L428.9,233.9 L433.8,243.0 L438.8,251.3 L443.7,258.8 L448.6,265.6 L453.5,271.8 L458.4,277.4 L463.3,282.3 L468.2,286.8 L473.2,290.9 L478.1,294.5 L483.0,297.8 L487.9,300.8 L492.8,303.5 L497.8,306.0 L502.7,308.2 L507.6,310.2 L512.5,312.1 L517.4,313.8 L522.3,315.3 L527.2,316.7 L532.2,318.0 L537.1,319.3 L542.0,320.4 L546.9,321.4 L551.8,322.3 L556.8,323.2 L561.7,324.0 L566.6,324.8 L571.5,325.5 L576.4,326.2 L581.3,326.8 L586.2,327.4 L591.2,327.9 L596.1,328.4 L601.0,328.9 L605.9,329.4 L610.8,329.8 L615.8,330.2 L620.7,330.6 L625.6,330.9 L630.5,331.3 L635.4,331.6 L640.3,331.9 L645.2,332.2 L650.2,332.4 L655.1,332.7 L660.0,332.9" stroke="#b06a00" stroke-width="2.0" fill="none"/>
+  <line x1="70" y1="340" x2="660" y2="340" stroke="#c9d2e6" stroke-width="1.4"/>
+  <text x="656" y="362" fill="#1c1c1e" font-size="11" text-anchor="end">频率 ν →</text>
+  <line x1="380" y1="340" x2="380" y2="146" stroke="#b06a00" stroke-width="1" stroke-dasharray="5 4" opacity="0.75"/>
+  <text x="380" y="138" fill="#b06a00" font-size="11" text-anchor="middle">原子：ν₀（增益最大）</text>
+  <text x="448" y="234" fill="#1f3c88" font-size="11.5" font-weight="700">νq</text>
+  <line x1="424" y1="340" x2="424" y2="200" stroke="#0f766e" stroke-width="1.8"/>
+  <path d="M442,306 L425,306" stroke="#0f766e" stroke-width="1.4" fill="none" marker-end="url(#arT)"/>
+  <text x="450" y="302" fill="#0f766e" font-size="10.5" font-weight="700">δ</text>
+  <text x="464" y="302" fill="#5f6368" font-size="9.5">（示意放大）</text>
+  <line x1="80" y1="118" x2="108" y2="118" stroke="#0f766e" stroke-width="1.8"/>
+  <text x="114" y="122" fill="#0f766e" font-size="10.5">ν：实际振荡频率，被从 νq 拉向 ν₀</text>
+  <line x1="80" y1="144" x2="108" y2="144" stroke="#1f3c88" stroke-width="1.6" opacity="0.5"/>
+  <text x="114" y="148" fill="#1f3c88" font-size="10.5">νq 等：无源腔纵模，等间隔 c/2L（梳子）</text>
+  <rect x="20" y="396" width="680" height="104" rx="14" fill="#f1f4fa"/>
+  <text x="40" y="424" fill="#b06a00" font-size="12.5" font-weight="700">ν = νq + (ν₀ − νq)·Δν腔/(Δν腔 + Δν原子)：谁的频率宽度小，谁说话算数。</text>
+  <text x="40" y="448" fill="#1c1c1e" font-size="11.5">无源腔宽度 Δν腔 是 MHz 级、原子线宽 Δν原子 是 GHz 级 ⇒ 大多数激光器由腔定频率，只被原子拉一点点。</text>
+  <text x="40" y="472" fill="#5f6368" font-size="11">两个极限：Δν腔 ≪ Δν原子 ⇒ ν ≈ νq；Δν原子 ≪ Δν腔 ⇒ ν ≈ ν₀。</text>
+</svg>

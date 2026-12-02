@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 545" width="700" height="545">
+<rect width="700" height="545" fill="#FFFFFF"/>
+<text x="350" y="40" fill="#b06a00" font-size="22" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, PingFang SC, sans-serif" font-weight="bold">半波损失：疏→密反相，密→疏同相</text>
+<text x="350" y="64" fill="#5f6368" font-size="15" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, PingFang SC, sans-serif" font-weight="normal">看 r_s 的正负：r_s&lt;0 反相（差 π），r_s&gt;0 同相</text>
+<rect x="50" y="90" width="295" height="320" rx="14" fill="#f1f4fa" stroke="#1f3c88"/>
+<text x="197" y="118" fill="#1c1c1e" font-size="16" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, PingFang SC, sans-serif" font-weight="bold">情形A：光疏→光密（n₁&lt;n₂）</text>
+<line x1="185" y1="148" x2="185" y2="372" stroke="#1f3c88" stroke-width="2"/>
+<text x="196" y="165" fill="#5f6368" font-size="13" text-anchor="start" font-family="Segoe UI, Microsoft YaHei, PingFang SC, sans-serif" font-weight="normal">界面</text>
+<polyline points="70.0,252.0 74.0,259.5 78.0,266.1 82.0,271.1 86.0,273.7 90.0,273.7 94.0,271.1 98.0,266.1 102.0,259.5 106.0,252.0 110.0,244.5 114.0,237.9 118.0,232.9 122.0,230.3 126.0,230.3 130.0,232.9 134.0,237.9 138.0,244.5 142.0,252.0 146.0,259.5 150.0,266.1 154.0,271.1 158.0,273.7 162.0,273.7 166.0,271.1 170.0,266.1 174.0,259.5 178.0,252.0" fill="none" stroke="#b06a00" stroke-width="2.5"/>
+<line x1="70" y1="252" x2="139.0" y2="252.0" stroke="#b06a00" stroke-width="2.5" stroke-linecap="round"/><polygon points="140.0,256.5 150.0,252.0 140.0,247.5" fill="#b06a00"/>
+<text x="110" y="215" fill="#b06a00" font-size="14" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, PingFang SC, sans-serif" font-weight="normal">入射</text>
+<polyline points="196.0,252.0 200.1,244.3 204.1,237.6 208.2,232.7 212.3,230.2 216.4,230.5 220.4,233.4 224.5,238.6 228.6,245.5 232.6,253.2 236.7,260.8 240.8,267.3 244.9,271.8 248.9,273.9 253.0,273.3 257.1,269.9 261.1,264.4 265.2,257.3 269.3,249.5 273.4,242.1 277.4,235.9 281.5,231.7 285.6,230.0 289.6,231.1 293.7,234.8 297.8,240.6 301.9,247.9 305.9,255.7 310.0,263.0" fill="none" stroke="#1f3c88" stroke-width="2.5"/>
+<line x1="310" y1="252" x2="241.0" y2="252.0" stroke="#1f3c88" stroke-width="2.5" stroke-linecap="round"/><polygon points="240.0,247.5 230.0,252.0 240.0,256.5" fill="#1f3c88"/>
+<text x="248" y="215" fill="#1f3c88" font-size="14" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, PingFang SC, sans-serif" font-weight="normal">反射（反相）</text>
+<text x="197" y="350" fill="#b06a00" font-size="15" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, PingFang SC, sans-serif" font-weight="bold">r_s &lt; 0 ⇒ 反相（差 π）</text>
+<text x="197" y="380" fill="#0f766e" font-size="15" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, PingFang SC, sans-serif" font-weight="bold">有半波损失</text>
+<rect x="355" y="90" width="295" height="320" rx="14" fill="#f1f4fa" stroke="#1f3c88"/>
+<text x="502" y="118" fill="#1c1c1e" font-size="16" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, PingFang SC, sans-serif" font-weight="bold">情形B：光密→光疏（n₁&gt;n₂）</text>
+<line x1="490" y1="148" x2="490" y2="372" stroke="#1f3c88" stroke-width="2"/>
+<text x="500" y="165" fill="#5f6368" font-size="13" text-anchor="start" font-family="Segoe UI, Microsoft YaHei, PingFang SC, sans-serif" font-weight="normal">界面</text>
+<polyline points="375.0,252.0 379.0,259.5 383.0,266.1 387.0,271.1 391.0,273.7 395.0,273.7 399.0,271.1 403.0,266.1 407.0,259.5 411.0,252.0 415.0,244.5 419.0,237.9 423.0,232.9 427.0,230.3 431.0,230.3 435.0,232.9 439.0,237.9 443.0,244.5 447.0,252.0 451.0,259.5 455.0,266.1 459.0,271.1 463.0,273.7 467.0,273.7 471.0,271.1 475.0,266.1 479.0,259.5 483.0,252.0" fill="none" stroke="#b06a00" stroke-width="2.5"/>
+<line x1="375" y1="252" x2="444.0" y2="252.0" stroke="#b06a00" stroke-width="2.5" stroke-linecap="round"/><polygon points="445.0,256.5 455.0,252.0 445.0,247.5" fill="#b06a00"/>
+<text x="415" y="215" fill="#b06a00" font-size="14" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, PingFang SC, sans-serif" font-weight="normal">入射</text>
+<polyline points="501.0,252.0 505.1,259.7 509.1,266.4 513.2,271.3 517.3,273.8 521.4,273.5 525.4,270.6 529.5,265.4 533.6,258.5 537.6,250.8 541.7,243.2 545.8,236.7 549.9,232.2 553.9,230.1 558.0,230.7 562.1,234.1 566.1,239.6 570.2,246.7 574.3,254.5 578.4,261.9 582.4,268.1 586.5,272.3 590.6,274.0 594.6,272.9 598.7,269.2 602.8,263.4 606.9,256.1 610.9,248.3 615.0,241.0" fill="none" stroke="#1f3c88" stroke-width="2.5"/>
+<line x1="615" y1="252" x2="546.0" y2="252.0" stroke="#1f3c88" stroke-width="2.5" stroke-linecap="round"/><polygon points="545.0,247.5 535.0,252.0 545.0,256.5" fill="#1f3c88"/>
+<text x="555" y="215" fill="#1f3c88" font-size="14" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, PingFang SC, sans-serif" font-weight="normal">反射（同相）</text>
+<text x="502" y="350" fill="#b06a00" font-size="15" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, PingFang SC, sans-serif" font-weight="bold">r_s > 0 ⇒ 同相</text>
+<text x="502" y="380" fill="#0f766e" font-size="15" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, PingFang SC, sans-serif" font-weight="bold">无半波损失</text>
+<rect x="50" y="428" width="600" height="100" rx="14" fill="#f1f4fa" stroke="#1f3c88"/>
+<text x="350" y="458" fill="#1c1c1e" font-size="15" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, PingFang SC, sans-serif" font-weight="normal">类比：绳子波——固定端反射反相（情形A），自由端反射同相（情形B）</text>
+<text x="350" y="486" fill="#b06a00" font-size="16" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, PingFang SC, sans-serif" font-weight="bold">记住：只发生在反射光上，透射光没有半波损失</text>
+<text x="350" y="512" fill="#b06a00" font-size="15" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, PingFang SC, sans-serif" font-weight="normal">薄膜题先判两次反射的疏密方向：一致就抵消，不一致就多一个 π</text>
+</svg>

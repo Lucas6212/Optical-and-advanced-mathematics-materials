@@ -1,0 +1,648 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>第3章 光的电磁理论 · 概念辨析</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2315233B'/%3E%3Cpath d='M3 20 Q 8 10 12 20 T 21 20 T 30 20' fill='none' stroke='%233E5FE0' stroke-width='2.4'/%3E%3Cpath d='M3 24 Q 8 14 12 24 T 21 24 T 30 24' fill='none' stroke='%23C99B2E' stroke-width='2.4'/%3E%3C/svg%3E">
+<style>
+:root{
+  --ink:#15233B;
+  --ink-2:#22334F;
+  --paper:#F6F4EF;
+  --card:#FFFFFF;
+  --accent:#3E5FE0;
+  --accent-deep:#2F47B4;
+  --gold:#B8860B;
+  --gold-bg:#FBF3DF;
+  --ok:#2F7D57;
+  --ok-bg:#EAF5EF;
+  --err:#C14B3A;
+  --err-bg:#FBEDEA;
+  --muted:#6B7280;
+  --line:#E2DED4;
+  --radius:14px;
+}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth}
+body{
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans CJK SC",sans-serif;
+  background:var(--paper);color:var(--ink);line-height:1.65;min-height:100vh;
+}
+button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit}
+
+/* ============ HERO ============ */
+.hero{
+  background:var(--ink);color:#F4F1E8;padding:34px 20px 30px;position:relative;overflow:hidden;
+}
+.hero-inner{max-width:760px;margin:0 auto;position:relative;z-index:2}
+.hero-badge{
+  display:inline-block;font-size:13px;letter-spacing:.14em;color:#A9B8E8;
+  border:1px solid rgba(169,184,232,.35);border-radius:999px;padding:4px 12px;margin-bottom:16px;
+}
+.hero h1{font-size:30px;line-height:1.3;font-weight:800;letter-spacing:.01em;margin-bottom:10px}
+.hero h1 em{font-style:normal;color:#E9C46A}
+.hero p.sub{font-size:15px;color:#C7CFE2;max-width:34em}
+.hero-visual{margin:26px 0 8px}
+.hero-visual svg{width:100%;height:auto;display:block}
+.hero-start{margin-top:22px;text-align:center}
+.btn-primary{
+  background:var(--accent);color:#fff;font-size:17px;font-weight:700;
+  padding:14px 38px;border-radius:999px;min-height:52px;min-width:220px;
+  box-shadow:0 6px 18px rgba(62,95,224,.35);transition:transform .15s ease,background .15s ease;
+}
+.btn-primary:hover{background:var(--accent-deep)}
+.btn-primary:active{transform:translateY(1px)}
+.btn-primary:focus-visible{outline:3px solid rgba(233,196,106,.8);outline-offset:2px}
+.hero-note{text-align:center;font-size:12.5px;color:#8E9AC0;margin-top:12px}
+
+/* ============ 答题主区 ============ */
+main{max-width:760px;margin:0 auto;padding:26px 16px 60px}
+.quiz-head{display:flex;align-items:baseline;justify-content:space-between;margin-bottom:12px;flex-wrap:wrap;gap:6px}
+.quiz-head .q-pos{font-size:14px;color:var(--muted)}
+.quiz-head .q-group{
+  font-size:12.5px;font-weight:700;color:var(--accent-deep);background:#E6EBFA;
+  padding:4px 12px;border-radius:999px;letter-spacing:.05em;
+}
+.progress{height:6px;background:var(--line);border-radius:99px;overflow:hidden;margin-bottom:26px}
+.progress>div{height:100%;background:var(--accent);border-radius:99px;transition:width .3s ease}
+
+.q-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px 18px 10px;box-shadow:0 1px 3px rgba(21,35,59,.05)}
+.q-no{font-size:13px;font-weight:700;color:var(--gold);letter-spacing:.08em;margin-bottom:8px}
+.q-text{font-size:17.5px;font-weight:650;line-height:1.55;margin-bottom:18px}
+.q-text .fm{white-space:nowrap}
+.options{display:flex;flex-direction:column;gap:10px;margin-bottom:8px}
+.opt{
+  display:block;width:100%;text-align:left;padding:14px 16px;min-height:52px;
+  border:1.5px solid var(--line);border-radius:12px;background:#FDFCF9;
+  font-size:15.5px;line-height:1.5;transition:border-color .12s ease,background .12s ease,transform .1s ease;
+}
+.opt:hover{border-color:var(--accent);background:#F4F7FF}
+.opt:focus-visible{outline:3px solid rgba(62,95,224,.35);outline-offset:1px}
+.opt .tag{display:inline-block;width:26px;height:26px;line-height:24px;text-align:center;border:1.5px solid var(--line);border-radius:50%;font-size:13.5px;font-weight:700;color:var(--muted);margin-right:12px;vertical-align:1px}
+.opt[data-state="idle"]:hover .tag{border-color:var(--accent);color:var(--accent)}
+.opt[data-state="correct"]{border-color:var(--ok);background:var(--ok-bg)}
+.opt[data-state="correct"] .tag{border-color:var(--ok);color:var(--ok);background:#fff}
+.opt[data-state="wrong"]{border-color:var(--err);background:var(--err-bg)}
+.opt[data-state="wrong"] .tag{border-color:var(--err);color:var(--err);background:#fff}
+.opt[data-state="dim"]{opacity:.55;border-color:var(--line)}
+.opt[data-locked="1"]{cursor:default}
+
+.feedback{
+  display:none;margin-top:14px;border-radius:12px;padding:16px;font-size:14.5px;
+}
+.feedback.show{display:block;animation:pop .22s ease}
+@keyframes pop{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
+.feedback .fb-title{font-size:16px;font-weight:800;margin-bottom:8px;display:flex;align-items:center;gap:8px}
+.feedback .fb-title .dot{width:10px;height:10px;border-radius:50%;flex:none}
+.fb-ok{background:var(--ok-bg);border:1px solid rgba(47,125,87,.35)}
+.fb-ok .fb-title{color:var(--ok)}
+.fb-ok .dot{background:var(--ok)}
+.fb-err{background:var(--err-bg);border:1px solid rgba(193,75,58,.35)}
+.fb-err .fb-title{color:var(--err)}
+.fb-err .dot{background:var(--err)}
+.feedback p{margin-bottom:8px}
+.feedback .ans-line{color:#374151}
+.feedback .ans-line b{color:var(--ink)}
+.fb-tip{
+  margin-top:10px;background:var(--gold-bg);border-left:3px solid var(--gold);
+  padding:10px 12px;border-radius:8px;font-size:14px;
+}
+.fb-tip .tip-label{font-weight:800;color:var(--gold);margin-right:4px}
+
+.next-row{margin-top:18px;text-align:right}
+.btn-next{
+  background:var(--ink);color:#fff;font-size:15.5px;font-weight:700;
+  padding:13px 30px;border-radius:999px;min-height:50px;transition:background .15s ease;
+}
+.btn-next:hover{background:var(--ink-2)}
+.btn-next:focus-visible{outline:3px solid rgba(62,95,224,.4);outline-offset:2px}
+
+/* ============ 结果页 ============ */
+.result-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:30px 20px;box-shadow:0 1px 3px rgba(21,35,59,.05);text-align:center}
+.score-ring{position:relative;width:150px;height:150px;margin:6px auto 18px}
+.score-ring svg{transform:rotate(-90deg)}
+.score-ring .score-num{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.score-num .n{font-size:42px;font-weight:800;line-height:1}
+.score-num .lbl{font-size:13px;color:var(--muted);margin-top:4px}
+.result-title{font-size:22px;font-weight:800;margin-bottom:8px}
+.result-msg{font-size:15px;color:#374151;max-width:34em;margin:0 auto 22px}
+.stat-line{font-size:14px;color:var(--muted);margin-bottom:22px}
+.btn-again{
+  background:var(--accent);color:#fff;font-size:16px;font-weight:700;
+  padding:13px 34px;border-radius:999px;min-height:50px;min-width:200px;
+}
+.btn-again:hover{background:var(--accent-deep)}
+.btn-again:focus-visible{outline:3px solid rgba(62,95,224,.4);outline-offset:2px}
+
+.review{margin-top:26px;text-align:left}
+.review h2{font-size:17px;font-weight:800;margin-bottom:14px;color:var(--ink)}
+.review .empty{font-size:14.5px;color:var(--muted);background:var(--ok-bg);border:1px solid rgba(47,125,87,.3);padding:14px 16px;border-radius:12px}
+.review-item{border:1px solid var(--line);border-radius:12px;background:var(--card);margin-bottom:12px;overflow:hidden}
+.review-item .ri-head{display:flex;gap:10px;padding:12px 16px;cursor:pointer;align-items:flex-start;background:#FDFCF9}
+.review-item .ri-head:hover{background:#F4F7FF}
+.review-item .ri-no{flex:none;width:26px;height:26px;border-radius:50%;font-size:13px;font-weight:800;display:flex;align-items:center;justify-content:center;margin-top:2px}
+.review-item .ri-no.bad{background:var(--err-bg);color:var(--err);border:1px solid rgba(193,75,58,.4)}
+.review-item .ri-q{font-size:14.5px;font-weight:650;line-height:1.5;flex:1}
+.review-item .ri-arrow{color:var(--muted);font-size:13px;margin-top:3px}
+.review-item .ri-body{display:none;padding:0 16px 14px 52px;font-size:14px;color:#374151}
+.review-item.open .ri-body{display:block}
+.review-item .ri-body p{margin-bottom:7px}
+.review-item .ri-ans b{color:var(--ok)}
+.review-item .ri-yours b{color:var(--err)}
+.review-item .ri-tip{background:var(--gold-bg);border-left:3px solid var(--gold);padding:8px 10px;border-radius:8px;font-size:13.5px}
+
+/* ============ footer ============ */
+footer{max-width:760px;margin:0 auto;padding:0 16px 40px;font-size:12.5px;color:var(--muted);border-top:1px solid var(--line);padding-top:18px}
+footer p{margin-bottom:4px}
+.kbd{display:inline-block;border:1px solid var(--line);border-bottom-width:2px;border-radius:5px;padding:0 6px;font-size:12px;background:#fff}
+
+@media (min-width:768px){
+  .hero{padding:46px 28px 40px}
+  .hero h1{font-size:40px}
+  main{padding:34px 24px 70px}
+  .q-card{padding:26px 26px 12px}
+  .q-text{font-size:18.5px}
+}
+
+.wave{will-change:transform}
+.wave-e{animation:waveE 2.6s linear infinite}
+.wave-b{animation:waveB 2.6s linear infinite}
+@keyframes waveE{from{transform:translateX(0)}to{transform:translateX(-120px)}}
+@keyframes waveB{from{transform:translateX(0)}to{transform:translateX(-120px)}}
+
+@media (prefers-reduced-motion:reduce){
+  .wave{animation:none !important}
+  .feedback.show{animation:none}
+  html{scroll-behavior:auto}
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="hero-inner">
+    <span class="hero-badge">第三章 · 光的电磁理论</span>
+    <h1>概念辨析<em>训练场</em></h1>
+    <p class="sub">12 道题，专挑容易混的"双胞胎"概念——先选，再看为什么。每道题都附一句口诀，错一遍就记牢。</p>
+    <div class="hero-visual" aria-hidden="true">
+      <svg viewBox="0 0 680 230" role="img" aria-label="电磁波传播示意：电场波与磁场波同相向前传播">
+        <defs>
+          <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
+            <path d="M20 0H0V20" fill="none" stroke="rgba(255,255,255,.06)" stroke-width="1"/>
+          </pattern>
+        </defs>
+        <rect width="680" height="230" rx="14" fill="rgba(255,255,255,.04)"/>
+        <rect width="680" height="230" rx="14" fill="url(#grid)"/>
+        <g id="waves"></g>
+        <path d="M80 196 H600" stroke="rgba(255,255,255,.4)" stroke-width="1.6" stroke-dasharray="4 4"/>
+        <path d="M598 190 L610 196 L598 202 Z" fill="rgba(255,255,255,.6)"/>
+        <text x="622" y="200" fill="rgba(255,255,255,.65)" font-size="15" font-family="inherit">k →</text>
+        <text x="86" y="52" fill="#7E97F2" font-size="14" font-family="inherit">E（电场，竖直偏振）</text>
+        <text x="86" y="142" fill="#E9C46A" font-size="14" font-family="inherit">B（磁场，水平偏振 · 示意）</text>
+      </svg>
+    </div>
+    <div class="hero-start">
+      <button class="btn-primary" id="btn-start" type="button">开始辨析</button>
+    </div>
+    <p class="hero-note">共 12 题 · 全程约 10 分钟 · 可随时重刷</p>
+  </div>
+</header>
+
+<main>
+  <section id="quiz-view" hidden>
+    <div class="quiz-head">
+      <span class="q-pos" id="q-pos">第 1 / 12 题</span>
+      <span class="q-group" id="q-group"></span>
+    </div>
+    <div class="progress"><div id="progress-bar"></div></div>
+    <div class="q-card" id="q-card"></div>
+    <div class="next-row" id="next-row" hidden>
+      <button class="btn-next" id="btn-next" type="button"></button>
+    </div>
+  </section>
+
+  <section id="result-view" hidden>
+    <div class="result-card" id="result-card"></div>
+    <div class="review" id="review"></div>
+  </section>
+</main>
+
+<footer>
+  <p>题目依据《03-光的电磁理论》与《03-光的电磁理论-易记版》编写，公式编号与教材一致（(3-1)～(3-26)）。</p>
+  <p>快捷键：<span class="kbd">1</span>–<span class="kbd">4</span> 选择答案，<span class="kbd">Enter</span> / <span class="kbd">→</span> 下一题。</p>
+</footer>
+
+<script>
+(function(){
+"use strict";
+
+/* ============ 题目数据 ============ */
+var QUESTIONS = [
+  {
+    group:"场与源", q:"关于电场强度 <b>E</b> 与电位移 <b>D</b>，下列说法正确的是？",
+    options:[
+      "D 与 E 一样，都由全部电荷决定",
+      "E 由全部电荷决定，D 的散度只由自由电荷决定",
+      "D 的方向总与 E 相反",
+      "D 与 E 是同一个量的两种叫法"
+    ],
+    answer:1,
+    why:"高斯定律 <b>∇·E = ρ/ε₀</b> 里的 ρ 是全部电荷；而 <b>∇·D = ρ<sub>free</sub></b> 只数自由电荷。电介质里的束缚电荷也会产生 E，所以算 E 必须\"全算\"；D 的定义（D = ε₀E + P）把束缚电荷的效应吸收进去了。",
+    tip:"E、B 认全部，D、H 认自由。"
+  },
+  {
+    group:"场与源", q:"关于位移电流，下列说法正确的是？",
+    options:[
+      "位移电流就是电荷的定向流动，只是换了名字",
+      "位移电流在导体中会产生焦耳热",
+      "变化的电场和传导电流一样，都是磁场的源",
+      "位移电流只存在于电容器极板之间的介质中"
+    ],
+    answer:2,
+    why:"位移电流密度 <b>J<sub>d</sub> = ∂D/∂t</b>：它不搬运电荷、不产生焦耳热、接不进电流表，但安培环路定律里它与传导电流并列，同为磁场的源。真空中变化的电场同样产生位移电流——这正是电磁波能在真空传播的原因。",
+    tip:"电变生磁：磁场只问\"谁在变\"，不问变的是电荷还是电场。"
+  },
+  {
+    group:"场与源", q:"口诀\"电有源、磁无源\"，对应的是哪一对方程？",
+    options:[
+      "∮E·dS = q/ε₀ 与 ∮B·dS = 0",
+      "∮E·dl = −dΦ<sub>B</sub>/dt 与 ∮H·dl = I + dΨ<sub>D</sub>/dt",
+      "∇×E = −∂B/∂t 与 ∇·D = ρ<sub>free</sub>",
+      "这是经验结论，无法用方程表示"
+    ],
+    answer:0,
+    why:"\"电有源\"= 电场有源，电荷是电场的源，电力线从正电荷发出、终止于负电荷；\"磁无源\"= 自然界没有磁单极，磁力线永远闭合，通量恒为零。",
+    tip:"一个开口一个闭合：电的源是电荷，磁的\"源\"是零。"
+  },
+  {
+    group:"场与源", q:"电位移的散度方程 <b>∇·D = ρ<sub>free</sub></b>，正确理解是？",
+    options:[
+      "式中的 ρ<sub>free</sub> 就是全部电荷密度 ρ",
+      "真空中 ρ<sub>free</sub> 恒为零，这个方程没有意义",
+      "只有自由电荷贡献 D 的源；束缚电荷的效应已并入 D 的定义",
+      "它只适用于导体表面附近的区域"
+    ],
+    answer:2,
+    why:"束缚电荷（极化电荷）的效应被吸收进 <b>D = ε₀E + P</b>，所以 ∇·D 只数自由电荷。这正是引入 D 的意义——算场时绕开一堆数不清的束缚电荷。",
+    tip:"D、H 是\"只认自由\"的辅助场，用来数自由电荷、自由电流。"
+  },
+  {
+    group:"波的性质", q:"光从真空进入水中（n ≈ 1.33），一定保持不变的是？",
+    options:[
+      "波长",
+      "传播速度",
+      "频率",
+      "光压"
+    ],
+    answer:2,
+    why:"频率由光源决定，穿过界面不改变；速度按 <b>v = c/n</b> 变慢，波长按 <b>λ = v/f</b> 变短。我们看到的\"颜色\"由频率决定，所以光进水里颜色不变。",
+    tip:"频率不变、速度变、波长变。"
+  },
+  {
+    group:"波的性质", q:"两束同频率的平面波，电场振幅 E₀ 加倍，光强 I 变为原来的？",
+    options:[
+      "2 倍",
+      "4 倍",
+      "√2 倍",
+      "保持不变"
+    ],
+    answer:1,
+    why:"<b>I = ½ε₀cE₀²</b>（真空），正比于振幅的平方：振幅 ×2 → 光强 ×4。干涉、衍射的所有计算，比的都是振幅平方而不是振幅本身。",
+    tip:"光强 ∝ 振幅²：振幅翻倍，光强 ×4。"
+  },
+  {
+    group:"波的性质", q:"坡印廷矢量 <b>S = E × H</b> 指向？",
+    options:[
+      "电场 E 的方向",
+      "磁场 H 的方向",
+      "电磁波的传播方向（能量流动方向）",
+      "E 与 H 夹角的角平分线方向"
+    ],
+    answer:2,
+    why:"S = E × H 由右手定则确定方向，与波矢 k 一致，表示单位时间垂直流过单位面积的能量（功率密度）。光强 I 就是 S 的时间平均值。",
+    tip:"E × B 指向 k：电场、磁场、传播方向构成右手系。"
+  },
+  {
+    group:"波的性质", q:"平面电磁波中，电场振幅与磁场振幅满足？",
+    options:[
+      "B₀ = cE₀",
+      "E₀ = cB₀",
+      "E₀ = B₀",
+      "E₀ = B₀ / c"
+    ],
+    answer:1,
+    why:"由 <b>∇×E = −∂B/∂t</b> 对平面波求解得 <b>E₀ = cB₀</b>。量纲核对：V/m = (m/s)·T ✓。数值感：太阳光 E₀ ≈ 8.7×10² V/m 时，B₀ ≈ 2.9 μT——磁场振幅是电场的 3×10⁸ 分之一。",
+    tip:"E₀ = cB₀，电场远大于磁场（数值上）。"
+  },
+  {
+    group:"界面与陷阱", q:"两种介质的分界面（无自由面电荷、无面电流）上，一定连续的是？",
+    options:[
+      "D 的法向分量 D<sub>n</sub> 与 B 的法向分量 B<sub>n</sub>",
+      "E 的切向分量与 D 的切向分量",
+      "H 的法向分量与 B 的切向分量",
+      "四个分量全部连续"
+    ],
+    answer:0,
+    why:"法向分量用\"高斯盒\"想：盒里没有自由面电荷 → D<sub>n</sub> 连续；磁通量恒为零 → B<sub>n</sub> 连续。切向分量用\"环路\"想：切向 E、H 连续。四条各管各的，别混。",
+    tip:"盒管法、圈管切：切向 E、H 连续，法向 D、B 连续（无自由面电荷/电流时）。"
+  },
+  {
+    group:"界面与陷阱", q:"平面电磁波中，电场能量密度与磁场能量密度的关系是？",
+    options:[
+      "电能恒大于磁能",
+      "磁能恒大于电能",
+      "各占一半，二者相等",
+      "随频率此消彼长"
+    ],
+    answer:2,
+    why:"<b>½ε₀E₀² = ½μ₀H₀²</b>，由 E₀ = cB₀ 与 c = 1/√(μ₀ε₀) 直接推出。总能量密度 w = ε₀E₀²，电能磁能各一半。",
+    tip:"电能 = 磁能，各占一半。"
+  },
+  {
+    group:"界面与陷阱", q:"真空波阻抗 <b>Z₀ = √(μ₀/ε₀)</b> 的数值约等于？",
+    options:[
+      "377 Ω",
+      "120 Ω",
+      "3×10⁸ Ω",
+      "1 Ω"
+    ],
+    answer:0,
+    why:"Z₀ ≈ 377 Ω（精确值 120π Ω）。光强公式 <b>I = E₀²/(2Z₀)</b> 直接用它，已知 E₀ 求光强、已知光强求 E₀ 都靠它，记住 377 能省一次开方。",
+    tip:"记住 377 Ω，光强与振幅互转的钥匙。"
+  },
+  {
+    group:"界面与陷阱", q:"由麦克斯韦方程组推导波动方程 <b>∇²E = μ₀ε₀ ∂²E/∂t²</b>，第一步做什么？",
+    options:[
+      "对法拉第定律两边取散度",
+      "对法拉第定律两边取旋度",
+      "直接令 ρ = 0、J = 0 代入原方程",
+      "把安培定律代入高斯定律"
+    ],
+    answer:1,
+    why:"四步：① 取旋度（对 ∇×E = −∂B/∂t 两边再取 ∇×）→ ② 恒等式 ∇×(∇×E) = ∇(∇·E) − ∇²E → ③ 无源消项（∇·E = 0）→ ④ 对比读速度，得 v = 1/√(μ₀ε₀) = c。先取旋度，才能把方程里\"掺进来\"的 B 消掉。",
+    tip:"取旋度 → 恒等式 → 无源消项 → 对比读速度。"
+  }
+];
+
+/* ============ 状态 ============ */
+var state = { idx:0, score:0, history:[], locked:false };
+
+var $quizView=document.getElementById("quiz-view");
+var $resultView=document.getElementById("result-view");
+var $qCard=document.getElementById("q-card");
+var $qPos=document.getElementById("q-pos");
+var $qGroup=document.getElementById("q-group");
+var $progress=document.getElementById("progress-bar");
+var $nextRow=document.getElementById("next-row");
+var $btnNext=document.getElementById("btn-next");
+var $btnStart=document.getElementById("btn-start");
+var $resultCard=document.getElementById("result-card");
+var $review=document.getElementById("review");
+
+function renderQuestion(){
+  var q=QUESTIONS[state.idx];
+  $qPos.textContent="第 "+(state.idx+1)+" / "+QUESTIONS.length+" 题";
+  $qGroup.textContent=q.group;
+  $progress.style.width=((state.idx)/(QUESTIONS.length)*100)+"%";
+  var html="<div class=\"q-no\">概念辨析 · "+(state.idx+1)+"</div>";
+  html+="<div class=\"q-text\">"+q.q+"</div>";
+  html+="<div class=\"options\">";
+  for(var i=0;i<q.options.length;i++){
+    html+="<button type=\"button\" class=\"opt\" data-opt=\""+i+"\" data-state=\"idle\" data-locked=\"0\">"+
+      "<span class=\"tag\">"+(i+1)+"</span>"+q.options[i]+"</button>";
+  }
+  html+="</div>";
+  html+="<div class=\"feedback\" id=\"feedback\"></div>";
+  $qCard.innerHTML=html;
+  $nextRow.hidden=true;
+  state.locked=false;
+  bindOptions();
+}
+
+function bindOptions(){
+  var opts=$qCard.querySelectorAll(".opt");
+  for(var i=0;i<opts.length;i++){
+    opts[i].addEventListener("click",function(ev){ onPick(ev.currentTarget); });
+  }
+}
+
+function onPick(btn){
+  if(state.locked) return;
+  state.locked=true;
+  var q=QUESTIONS[state.idx];
+  var picked=parseInt(btn.getAttribute("data-opt"),10);
+  var correct=(picked===q.answer);
+  if(correct){ state.score++; }
+
+  var opts=$qCard.querySelectorAll(".opt");
+  for(var i=0;i<opts.length;i++){
+    opts[i].setAttribute("data-locked","1");
+    if(i===q.answer){ opts[i].setAttribute("data-state","correct"); }
+    else if(i===picked){ opts[i].setAttribute("data-state","wrong"); }
+    else { opts[i].setAttribute("data-state","dim"); }
+  }
+
+  state.history.push({ no:state.idx+1, q:q.q, group:q.group, picked:picked, answer:q.answer, pickedText:q.options[picked], ansText:q.options[q.answer], why:q.why, tip:q.tip, correct:correct });
+
+  var fb=document.getElementById("feedback");
+  var cls=correct?"fb-ok":"fb-err";
+  var title=correct?"答对了":"答错了";
+  var ansLine=correct
+    ? "<p class=\"ans-line\">你的选择：<b>"+q.options[picked]+"</b></p>"
+    : "<p class=\"ans-line\">你的选择：<b>"+q.options[picked]+"</b>　正确答案：<b>"+q.options[q.answer]+"</b></p>";
+  fb.className="feedback show "+cls;
+  fb.innerHTML="<div class=\"fb-title\"><span class=\"dot\"></span>"+title+"</div>"+
+    ansLine+
+    "<p>"+q.why+"</p>"+
+    "<div class=\"fb-tip\"><span class=\"tip-label\">口诀</span>"+q.tip+"</div>";
+
+  var isLast=(state.idx===QUESTIONS.length-1);
+  $btnNext.textContent=isLast?"看成绩":"下一题";
+  $nextRow.hidden=false;
+}
+
+function goNext(){
+  if(state.idx<QUESTIONS.length-1){
+    state.idx++;
+    renderQuestion();
+    window.scrollTo({top:0,behavior:"smooth"});
+  }else{
+    showResult();
+  }
+}
+
+function showResult(){
+  var total=QUESTIONS.length;
+  var pct=Math.round(state.score/total*100);
+  var ring=2*Math.PI*52;
+  var msg;
+  if(pct===100){ msg="全对。第三章的坑你已经认全了——接下来就是保持手感。"; }
+  else if(pct>=75){ msg="不错，大部分\"双胞胎\"概念已经分清了。把错题重看一遍，尤其注意口诀里的反例。"; }
+  else if(pct>=50){ msg="有一半容易混的地方还需要理一理。建议按错题回到《易记版》对应小节，把口诀和例题再看一遍。"; }
+  else { msg="别灰心——概念辨析本来就是错出来的。把 12 道题的解析全部过一遍再刷，效果会明显不一样。"; }
+
+  $quizView.hidden=true;
+  $resultView.hidden=false;
+  $resultCard.innerHTML=
+    "<div class=\"score-ring\">"+
+      "<svg width=\"150\" height=\"150\" viewBox=\"0 0 150 150\">"+
+        "<circle cx=\"75\" cy=\"75\" r=\"52\" fill=\"none\" stroke=\"#E2DED4\" stroke-width=\"12\"/>"+
+        "<circle id=\"ring\" cx=\"75\" cy=\"75\" r=\"52\" fill=\"none\" stroke=\"#3E5FE0\" stroke-width=\"12\" stroke-linecap=\"round\" stroke-dasharray=\""+(pct/100*ring)+" "+ring+"\"/>"+
+      "</svg>"+
+      "<div class=\"score-num\"><span class=\"n\">"+state.score+"</span><span class=\"lbl\">/ "+total+" 题</span></div>"+
+    "</div>"+
+    "<div class=\"result-title\">"+pct+"% · "+(pct>=75?"概念分清了":"再接再厉")+"</div>"+
+    "<p class=\"result-msg\">"+msg+"</p>"+
+    "<p class=\"stat-line\">用时作答 "+(state.history.length)+" 题，答对 "+state.score+" 题</p>"+
+    "<button class=\"btn-again\" id=\"btn-again\" type=\"button\">再刷一遍</button>";
+
+  renderReview();
+  document.getElementById("btn-again").addEventListener("click",resetQuiz);
+  window.scrollTo({top:0,behavior:"smooth"});
+}
+
+function renderReview(){
+  var wrong=state.history.filter(function(h){return !h.correct;});
+  if(wrong.length===0){
+    $review.innerHTML="<h2>错题回顾</h2><div class=\"empty\">没有错题，全对过关。</div>";
+    return;
+  }
+  var html="<h2>错题回顾（"+wrong.length+" 题）</h2>";
+  for(var i=0;i<wrong.length;i++){
+    var h=wrong[i];
+    html+="<div class=\"review-item\">"+
+      "<div class=\"ri-head\" tabindex=\"0\" role=\"button\" aria-expanded=\"false\">"+
+        "<span class=\"ri-no bad\">"+(i+1)+"</span>"+
+        "<span class=\"ri-q\">"+h.q+"</span>"+
+        "<span class=\"ri-arrow\">▾</span>"+
+      "</div>"+
+      "<div class=\"ri-body\">"+
+        "<p class=\"ri-yours\">你的答案：<b>"+h.pickedText+"</b></p>"+
+        "<p class=\"ri-ans\">正确答案：<b>"+h.ansText+"</b></p>"+
+        "<p>"+h.why+"</p>"+
+        "<div class=\"ri-tip\">口诀："+h.tip+"</div>"+
+      "</div></div>";
+  }
+  $review.innerHTML=html;
+  var items=$review.querySelectorAll(".review-item .ri-head");
+  for(var j=0;j<items.length;j++){
+    items[j].addEventListener("click",function(){
+      var it=this.parentNode;
+      var open=it.classList.toggle("open");
+      this.setAttribute("aria-expanded",open?"true":"false");
+    });
+    items[j].addEventListener("keydown",function(e){
+      if(e.key==="Enter"||e.key===" "){ e.preventDefault(); this.click(); }
+    });
+  }
+}
+
+function resetQuiz(){
+  state={ idx:0, score:0, history:[], locked:false };
+  $resultView.hidden=true;
+  $quizView.hidden=false;
+  renderQuestion();
+  window.scrollTo({top:0,behavior:"smooth"});
+}
+
+function startQuiz(){
+  document.getElementById("quiz-view").hidden=false;
+  document.querySelector(".hero").style.display="none";
+  renderQuestion();
+  window.scrollTo({top:0,behavior:"smooth"});
+}
+
+/* ============ hero 波形 ============ */
+function wavePath(amp,yBase,phase,periods,period){
+  var W=periods*period;
+  var d="M0 "+yBase;
+  for(var x=0;x<=W;x+=3){
+    var y=yBase+amp*Math.sin(2*Math.PI*(x+phase)/period);
+    d+=" L"+x+" "+y;
+  }
+  return d;
+}
+(function buildWaves(){
+  var g=document.getElementById("waves");
+  var period=120, periods=7, W=period*periods;
+  var svgNS="http://www.w3.org/2000/svg";
+  var e=document.createElementNS(svgNS,"path");
+  e.setAttribute("d",wavePath(46,92,0,periods,period));
+  e.setAttribute("fill","none");e.setAttribute("stroke","#3E5FE0");e.setAttribute("stroke-width","3.2");
+  e.setAttribute("class","wave wave-e");
+  var b=document.createElementNS(svgNS,"path");
+  b.setAttribute("d",wavePath(30,178,0,periods,period));
+  b.setAttribute("fill","none");b.setAttribute("stroke","#E9C46A");b.setAttribute("stroke-width","2.4");
+  b.setAttribute("class","wave wave-b");
+  g.appendChild(e);g.appendChild(b);
+})();
+
+/* ============ 事件绑定 ============ */
+$btnStart.addEventListener("click",startQuiz);
+$btnNext.addEventListener("click",goNext);
+document.addEventListener("keydown",function(e){
+  if($resultView.hidden===false) return;
+  if(document.getElementById("quiz-view").hidden) return;
+  if(state.locked){
+    if(e.key==="Enter"||e.key==="ArrowRight"){ e.preventDefault(); goNext(); }
+    return;
+  }
+  var n=parseInt(e.key,10);
+  if(n>=1&&n<=4){
+    e.preventDefault();
+    var opts=$qCard.querySelectorAll(".opt");
+    if(opts[n-1]) onPick(opts[n-1]);
+  }
+});
+})();
+</script>
+
+<script>
+(async function(){
+  var sleep=function(ms){return new Promise(function(r){setTimeout(r,ms);});};
+  var out={};
+  try{
+    var wave=document.querySelector('.wave');
+    var cs=getComputedStyle(wave);
+    out.animName=cs.animationName;
+    out.animDur=cs.animationDuration;
+    var t1=cs.transform;
+    await sleep(450);
+    var t2=getComputedStyle(wave).transform;
+    out.transformChanged=(t1!==t2);
+  }catch(e){out.animName='err:'+e.message;}
+  document.getElementById('btn-start').click();
+  await sleep(200);
+  out.quizVisible=!document.getElementById('quiz-view').hidden;
+  out.firstQ=document.getElementById('q-pos').textContent;
+  out.group1=document.getElementById('q-group').textContent;
+  out.fbShown=0; out.lastBtnLabel='';
+  for(var i=0;i<12;i++){
+    var opts=document.querySelectorAll('#q-card .opt');
+    if(!opts.length){out.errAt=i;break;}
+    opts[0].click();
+    await sleep(40);
+    if(document.querySelector('#feedback.show'))out.fbShown++;
+    var btn=document.getElementById('btn-next');
+    out.lastBtnLabel=btn.textContent;
+    btn.click();
+    await sleep(40);
+  }
+  out.resultVisible=!document.getElementById('result-view').hidden;
+  var stat=document.querySelector('.stat-line');
+  out.stat=stat?stat.textContent.trim():null;
+  var title=document.querySelector('.result-title');
+  out.title=title?title.textContent.trim():null;
+  out.reviewItems=document.querySelectorAll('.review-item').length;
+  out.scoreNum=document.querySelector('.score-num .n')?document.querySelector('.score-num .n').textContent:null;
+  document.getElementById('btn-again').click();
+  await sleep(200);
+  out.afterResetQuiz=!document.getElementById('quiz-view').hidden;
+  out.afterResetPos=document.getElementById('q-pos').textContent;
+  var el=document.createElement('div');el.id='selftest-result';el.textContent=JSON.stringify(out);
+  document.body.appendChild(el);
+})();
+</script>
+</body>
+</html>

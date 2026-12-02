@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="a08" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f3c88"/></marker>
+    <marker id="g08" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5f6368"/></marker>
+  </defs>
+
+  <!-- ============ 左：楔形板 ============ -->
+  <text x="175" y="28" text-anchor="middle" font-size="13" fill="#1c1c1e">楔形板：厚度相同处光程差相同</text>
+
+  <!-- 交棱 -->
+  <circle cx="50" cy="250" r="3.2" fill="#a8322b"/>
+  <text x="8" y="230" font-size="11.5" fill="#a8322b">交棱</text>
+  <line x1="33" y1="233" x2="47" y2="247" stroke="#a8322b" stroke-width="1"/>
+
+  <!-- 下玻璃板 -->
+  <rect x="50" y="250" width="260" height="26" fill="#e9eef9" stroke="#5f6368" stroke-width="1.2"/>
+  <!-- 空气楔 -->
+  <polygon points="50,250 310,218 310,250" fill="#f6e7bd"/>
+  <!-- 上玻璃板 -->
+  <polygon points="50,224 310,192 310,218 50,250" fill="#e9eef9" stroke="#5f6368" stroke-width="1.2"/>
+
+  <!-- 楔角 -->
+  <line x1="50" y1="250" x2="140" y2="250" stroke="#9aa3b2" stroke-width="1.2" stroke-dasharray="5 4"/>
+  <path d="M125,250 A75,75 0 0 0 124.44,240.86" fill="none" stroke="#a8322b" stroke-width="1.2"/>
+  <text x="132" y="244" font-size="12" font-style="italic" fill="#a8322b">α</text>
+
+  <!-- 入射光与两束反射光 -->
+  <path d="M150,60 L150,120 L150,237.7" fill="none" stroke="#1f3c88" stroke-width="1.6" marker-mid="url(#a08)"/>
+  <path d="M150,237.7 L144,231.7 L144,58" fill="none" stroke="#1f3c88" stroke-width="1.6" marker-end="url(#a08)"/>
+  <line x1="150" y1="237.7" x2="150" y2="250" stroke="#1f3c88" stroke-width="1.4"/>
+  <path d="M150,250 L156,244 L156,58" fill="none" stroke="#1f3c88" stroke-width="1.6" marker-end="url(#a08)"/>
+  <text x="136" y="84" text-anchor="end" font-size="12" font-style="italic" fill="#1f3c88">1</text>
+  <text x="164" y="84" font-size="12" font-style="italic" fill="#1f3c88">2</text>
+  <text x="142" y="106" text-anchor="end" font-size="11" fill="#1f3c88">入射光</text>
+
+  <text x="196" y="244" font-size="11.5" fill="#8d6e63">空气楔</text>
+
+  <!-- 膜厚 d(x) -->
+  <line x1="270" y1="222.9" x2="270" y2="250" stroke="#5f6368" stroke-width="1" marker-start="url(#g08)" marker-end="url(#g08)"/>
+  <text x="277" y="241" font-size="12" font-style="italic" fill="#5f6368">d(x)</text>
+
+  <!-- 俯视条纹 -->
+  <rect x="50" y="292" width="260" height="26" fill="#ffffff" stroke="#d0d5dd" stroke-width="1"/>
+  <g stroke="#1f3c88" stroke-width="3">
+    <line x1="65" y1="294" x2="65" y2="316"/>
+    <line x1="99" y1="294" x2="99" y2="316"/>
+    <line x1="133" y1="294" x2="133" y2="316"/>
+    <line x1="167" y1="294" x2="167" y2="316"/>
+    <line x1="201" y1="294" x2="201" y2="316"/>
+    <line x1="235" y1="294" x2="235" y2="316"/>
+    <line x1="269" y1="294" x2="269" y2="316"/>
+    <line x1="303" y1="294" x2="303" y2="316"/>
+  </g>
+  <text x="180" y="342" text-anchor="middle" font-size="11.5" fill="#5f6368">俯视：条纹等间距、平行于交棱，l = λ₀/(2α)</text>
+
+  <!-- ============ 右：牛顿环 ============ -->
+  <text x="480" y="28" text-anchor="middle" font-size="13" fill="#1c1c1e">牛顿环：空气膜厚度只由半径决定</text>
+
+  <!-- 平板玻璃 -->
+  <rect x="360" y="250" width="250" height="24" fill="#e9eef9" stroke="#5f6368" stroke-width="1.2"/>
+  <!-- 空气膜 -->
+  <path d="M390,250 L390,220 Q480,280 570,220 L570,250 Z" fill="#f6e7bd"/>
+  <!-- 平凸透镜 -->
+  <path d="M390,150 L570,150 L570,220 Q480,280 390,220 Z" fill="#e9eef9" stroke="#5f6368" stroke-width="1.2"/>
+
+  <!-- 入射光 -->
+  <line x1="430" y1="100" x2="430" y2="150" stroke="#1f3c88" stroke-width="1.6" marker-end="url(#a08)"/>
+  <line x1="530" y1="100" x2="530" y2="150" stroke="#1f3c88" stroke-width="1.6" marker-end="url(#a08)"/>
+
+  <!-- 曲率半径 R -->
+  <line x1="480" y1="60" x2="480" y2="250" stroke="#9aa3b2" stroke-width="1" stroke-dasharray="6 4"/>
+  <circle cx="480" cy="60" r="2.5" fill="#5f6368"/>
+  <text x="486" y="122" font-size="13" font-style="italic" fill="#5f6368">R</text>
+
+  <text x="398" y="185" font-size="12" fill="#5f6368">平凸透镜</text>
+  <text x="366" y="270" font-size="11.5" fill="#5f6368">平板玻璃</text>
+  <text x="574" y="228" font-size="11.5" fill="#8d6e63">空气膜</text>
+  <line x1="571" y1="231" x2="554" y2="242" stroke="#8d6e63" stroke-width="1"/>
+
+  <!-- 牛顿环图样 -->
+  <g fill="none" stroke="#1f3c88" stroke-width="1.2">
+    <circle cx="480" cy="322" r="12"/>
+    <circle cx="480" cy="322" r="17"/>
+    <circle cx="480" cy="322" r="21.5"/>
+    <circle cx="480" cy="322" r="25.5"/>
+    <circle cx="480" cy="322" r="29"/>
+    <circle cx="480" cy="322" r="32"/>
+    <circle cx="480" cy="322" r="34.5"/>
+    <circle cx="480" cy="322" r="36.5"/>
+  </g>
+  <circle cx="480" cy="322" r="2.8" fill="#1c1c1e"/>
+  <text x="480" y="386" text-anchor="middle" font-size="11.5" fill="#5f6368">暗环 r_k = √(kRλ₀)，中心为暗斑</text>
+</svg>

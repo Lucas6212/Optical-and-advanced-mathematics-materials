@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 270" width="640" height="270">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="arr02b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9aa3b2"/></marker>
+    <marker id="arr02c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#a8322b"/></marker>
+  </defs>
+
+  <line x1="45" y1="130" x2="330" y2="130" stroke="#9aa3b2" stroke-width="1" marker-end="url(#arr02b)"/>
+  <polyline fill="none" stroke="#1f3c88" stroke-width="2.2" points="60,130 70,107.5 80,91 90,85 100,91 110,107.5 120,130 130,152.5 140,169 150,175 160,169 170,152.5 180,130 190,107.5 200,91 210,85 220,91 230,107.5 240,130 250,152.5 260,169 270,175 280,169 290,152.5 300,130"/>
+  <line x1="90" y1="62" x2="210" y2="62" stroke="#a8322b" stroke-width="1.4" marker-start="url(#arr02c)" marker-end="url(#arr02c)"/>
+  <text x="144" y="52" font-family="Cambria Math, Times New Roman, serif" font-size="14" font-style="italic" fill="#a8322b">λ</text>
+  <text x="300" y="148" font-family="Cambria Math, Times New Roman, serif" font-size="13" font-style="italic" fill="#5f6368">x</text>
+  <text x="52" y="74" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="12.5" fill="#5f6368">固定 t = t₀ 拍一张"照片"</text>
+  <text x="55" y="232" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="13" fill="#1c1c1e">空间快照：量出波长 λ</text>
+  <text x="55" y="254" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="12" fill="#5f6368">（横轴是位置 x）</text>
+
+  <line x1="370" y1="130" x2="625" y2="130" stroke="#9aa3b2" stroke-width="1" marker-end="url(#arr02b)"/>
+  <polyline fill="none" stroke="#1f3c88" stroke-width="2.2" points="380,130 390,107.5 400,91 410,85 420,91 430,107.5 440,130 450,152.5 460,169 470,175 480,169 490,152.5 500,130 510,107.5 520,91 530,85 540,91 550,107.5 560,130 570,152.5 580,169 590,175 600,169 610,152.5 620,130"/>
+  <line x1="410" y1="62" x2="530" y2="62" stroke="#a8322b" stroke-width="1.4" marker-start="url(#arr02c)" marker-end="url(#arr02c)"/>
+  <text x="464" y="52" font-family="Cambria Math, Times New Roman, serif" font-size="14" font-style="italic" fill="#a8322b">T</text>
+  <text x="600" y="148" font-family="Cambria Math, Times New Roman, serif" font-size="13" font-style="italic" fill="#5f6368">t</text>
+  <text x="380" y="74" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="12.5" fill="#5f6368">盯住某一点 x = x₀ 录一段"视频"</text>
+  <text x="370" y="232" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="13" fill="#1c1c1e">时间曲线：量出周期 T</text>
+  <text x="370" y="254" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="12" fill="#5f6368">（横轴是时间 t）</text>
+</svg>

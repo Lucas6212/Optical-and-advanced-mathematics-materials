@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 520" font-family="'Segoe UI','Microsoft YaHei','PingFang SC',sans-serif">
+  <rect width="700" height="520" rx="16" fill="#FFFFFF"/>
+  <text x="350" y="40" text-anchor="middle" font-size="22" font-weight="bold" fill="#b06a00">六个量的换算地图：两族 + 一座桥</text>
+  <text x="350" y="66" text-anchor="middle" font-size="14" fill="#5f6368">同族直接换；跨族必须先有波速 v（即必须知道介质）</text>
+
+  <!-- 时间族 -->
+  <rect x="70" y="100" width="240" height="300" rx="14" fill="#f1f4fa"/>
+  <rect x="70" y="100" width="240" height="40" rx="14" fill="#1f3c88" opacity="0.45"/>
+  <text x="190" y="126" text-anchor="middle" font-size="16" font-weight="bold" fill="#F5F7FA">时间族（族内随便换）</text>
+  <rect x="95" y="160" width="190" height="56" rx="12" fill="#f1f4fa" stroke="#1f3c88"/>
+  <text x="190" y="186" text-anchor="middle" font-size="15" font-weight="bold" fill="#1c1c1e">T 周期</text>
+  <text x="190" y="206" text-anchor="middle" font-size="13" fill="#5f6368">一个来回多久（s）</text>
+  <rect x="95" y="236" width="190" height="56" rx="12" fill="#f1f4fa" stroke="#1f3c88"/>
+  <text x="190" y="262" text-anchor="middle" font-size="15" font-weight="bold" fill="#1c1c1e">ν 频率</text>
+  <text x="190" y="282" text-anchor="middle" font-size="13" fill="#5f6368">每秒几个来回（Hz）</text>
+  <rect x="95" y="312" width="190" height="56" rx="12" fill="#f1f4fa" stroke="#1f3c88"/>
+  <text x="190" y="338" text-anchor="middle" font-size="15" font-weight="bold" fill="#1c1c1e">ω 角频率</text>
+  <text x="190" y="358" text-anchor="middle" font-size="13" fill="#5f6368">每秒多少弧度（rad·s⁻¹）</text>
+  <text x="190" y="392" text-anchor="middle" font-size="12" fill="#5f6368">ν=1/T，ω=2πν</text>
+
+  <!-- 桥 -->
+  <rect x="330" y="210" width="120" height="80" rx="14" fill="#f1f4fa"/>
+  <rect x="330" y="210" width="120" height="80" rx="14" fill="#b06a00" opacity="0.2"/>
+  <text x="390" y="244" text-anchor="middle" font-size="16" font-weight="bold" fill="#1c1c1e">桥：v</text>
+  <text x="390" y="268" text-anchor="middle" font-size="13" fill="#1c1c1e">波速</text>
+  <text x="390" y="284" text-anchor="middle" font-size="12" fill="#1c1c1e">v=λν=ω/k</text>
+
+  <!-- 空间族 -->
+  <rect x="470" y="100" width="240" height="300" rx="14" fill="#f1f4fa"/>
+  <rect x="470" y="100" width="240" height="40" rx="14" fill="#1f3c88" opacity="0.35"/>
+  <text x="590" y="126" text-anchor="middle" font-size="16" font-weight="bold" fill="#F5F7FA">空间族（族内随便换）</text>
+  <rect x="495" y="160" width="190" height="56" rx="12" fill="#f1f4fa" stroke="#1f3c88"/>
+  <text x="590" y="186" text-anchor="middle" font-size="15" font-weight="bold" fill="#1c1c1e">λ 波长</text>
+  <text x="590" y="206" text-anchor="middle" font-size="13" fill="#5f6368">一个波形多长（m）</text>
+  <rect x="495" y="236" width="190" height="56" rx="12" fill="#f1f4fa" stroke="#1f3c88"/>
+  <text x="590" y="262" text-anchor="middle" font-size="15" font-weight="bold" fill="#1c1c1e">k 波数</text>
+  <text x="590" y="282" text-anchor="middle" font-size="13" fill="#5f6368">每米多少弧度（rad·m⁻¹）</text>
+  <text x="590" y="392" text-anchor="middle" font-size="12" fill="#5f6368">k=2π/λ</text>
+
+  <!-- 箭头：族到桥 -->
+  <line x1="310" y1="250" x2="330" y2="250" stroke="#b06a00" stroke-width="3" marker-end="url(#arr)"/>
+  <line x1="450" y1="250" x2="470" y2="250" stroke="#b06a00" stroke-width="3" marker-end="url(#arr)"/>
+  <defs>
+    <marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#b06a00"/>
+    </marker>
+  </defs>
+
+  <!-- 提醒 -->
+  <rect x="70" y="430" width="560" height="66" rx="14" fill="#f1f4fa"/>
+  <text x="90" y="458" font-size="15" font-weight="bold" fill="#b06a00">一句话检验法</text>
+  <text x="90" y="482" font-size="14" fill="#1c1c1e">已知量和所求量同族 → 直接换；跨族 → 必须先有 v</text>
+  <text x="90" y="500" font-size="13" fill="#5f6368">题目只给波长让求频率？一定还缺折射率或波速——给了 n 就是在提示你跨族换算</text>
+</svg>

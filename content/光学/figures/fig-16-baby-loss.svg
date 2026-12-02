@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 520" width="720" height="520" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif" role="img" aria-label="谐振腔四类损耗：几何偏折、衍射、透射输出与吸收散射，其中透射是有用输出">
+  <rect width="720" height="520" rx="16" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arA" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#b06a00"/></marker>
+    <marker id="arB" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#1f3c88"/></marker>
+    <marker id="arG" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#5f6368"/></marker>
+    <marker id="arT" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#0f766e"/></marker>
+  </defs>
+  <text x="30" y="42" fill="#b06a00" font-size="18" font-weight="700">腔里的损耗：哪些是"白扔的"，哪些是"故意漏的"</text>
+  <text x="30" y="66" fill="#1c1c1e" font-size="12.5">四类来源：几何偏折、衍射、透射、吸收散射；只有透射那一项是有用的输出</text>
+  <rect x="20" y="88" width="328" height="146" rx="14" fill="#f1f4fa"/>
+  <text x="38" y="118" fill="#b06a00" font-size="13" font-weight="700">几何偏折损耗</text>
+<rect x="284" y="103" width="46" height="20" rx="9" fill="#5f6368" opacity="0.14"/>
+  <text x="307" y="117" fill="#5f6368" font-size="10.5" font-weight="700" text-anchor="middle">白扔</text>
+  <text x="38" y="148" fill="#1c1c1e" font-size="11">光线往返时横向一点点跑偏，</text>
+  <text x="38" y="170" fill="#1c1c1e" font-size="11">最后走出镜面；稳定腔里很小，</text>
+  <text x="38" y="192" fill="#1c1c1e" font-size="11">非稳腔里它是主要损耗。</text>
+  <rect x="246" y="140" width="7" height="78" rx="4" fill="#1f3c88" opacity="0.85"/>
+  <rect x="320" y="146" width="7" height="78" rx="4" fill="#1f3c88" opacity="0.85"/>
+  <path d="M254,158 L328,170 L254,184 L324,202" stroke="#b06a00" stroke-width="1.4" fill="none" marker-end="url(#arA)"/>
+  <rect x="372" y="88" width="328" height="146" rx="14" fill="#f1f4fa"/>
+  <text x="390" y="118" fill="#b06a00" font-size="13" font-weight="700">衍射损耗</text>
+<rect x="636" y="103" width="46" height="20" rx="9" fill="#5f6368" opacity="0.14"/>
+  <text x="659" y="117" fill="#5f6368" font-size="10.5" font-weight="700" text-anchor="middle">白扔</text>
+  <text x="390" y="148" fill="#1c1c1e" font-size="11">镜面尺寸有限，边缘的光被</text>
+  <text x="390" y="170" fill="#1c1c1e" font-size="11">切掉一块；菲涅耳数 N 越小，</text>
+  <text x="390" y="192" fill="#1c1c1e" font-size="11">边缘占比越大，漏得越多。</text>
+  <rect x="600" y="140" width="7" height="86" rx="4" fill="#1f3c88" opacity="0.85"/>
+  <path d="M607,154 L686,154" stroke="#b06a00" stroke-width="1.2" fill="none" stroke-dasharray="5 4" marker-end="url(#0.85)"/>
+  <path d="M607,154 L686,172" stroke="#b06a00" stroke-width="1.2" fill="none" stroke-dasharray="5 4" marker-end="url(#0.85)"/>
+  <path d="M607,154 L686,190" stroke="#b06a00" stroke-width="1.2" fill="none" stroke-dasharray="5 4" marker-end="url(#0.85)"/>
+  <rect x="20" y="246" width="328" height="146" rx="14" fill="#f1f4fa"/>
+  <text x="38" y="276" fill="#0f766e" font-size="13" font-weight="700">透射损耗</text>
+<rect x="284" y="261" width="46" height="20" rx="9" fill="#0f766e" opacity="0.14"/>
+  <text x="307" y="275" fill="#0f766e" font-size="10.5" font-weight="700" text-anchor="middle">有用</text>
+  <text x="38" y="306" fill="#1c1c1e" font-size="11">输出镜故意留的透过率 T：</text>
+  <text x="38" y="328" fill="#1c1c1e" font-size="11">光从这里射出去，就是输出；</text>
+  <text x="38" y="350" fill="#1c1c1e" font-size="11">调 T 是在输出与阈值间做交易。</text>
+  <rect x="278" y="298" width="7" height="86" rx="4" fill="#1f3c88" opacity="0.85"/>
+  <path d="M244,342 L274,342" stroke="#1f3c88" stroke-width="1.6" fill="none" marker-end="url(#arB)"/>
+  <path d="M288,342 L336,342" stroke="#0f766e" stroke-width="1.8" fill="none" marker-end="url(#arT)"/>
+  <rect x="372" y="246" width="328" height="146" rx="14" fill="#f1f4fa"/>
+  <text x="390" y="276" fill="#b06a00" font-size="13" font-weight="700">吸收与散射</text>
+<rect x="636" y="261" width="46" height="20" rx="9" fill="#5f6368" opacity="0.14"/>
+  <text x="659" y="275" fill="#5f6368" font-size="10.5" font-weight="700" text-anchor="middle">白扔</text>
+  <text x="390" y="306" fill="#1c1c1e" font-size="11">镜面镀膜不理想、介质不纯，</text>
+  <text x="390" y="328" fill="#1c1c1e" font-size="11">颗粒把光散射到腔外；</text>
+  <text x="390" y="350" fill="#1c1c1e" font-size="11">只能靠工艺压下去。</text>
+  <rect x="600" y="298" width="7" height="86" rx="4" fill="#1f3c88" opacity="0.85"/>
+<circle cx="636" cy="324" r="3" fill="#5f6368" opacity="0.55"/>
+<circle cx="656" cy="342" r="3" fill="#5f6368" opacity="0.55"/>
+<circle cx="648" cy="364" r="3" fill="#5f6368" opacity="0.55"/>
+<circle cx="674" cy="322" r="3" fill="#5f6368" opacity="0.55"/>
+  <path d="M620,350 L680,316" stroke="#5f6368" stroke-width="1.1" fill="none" stroke-dasharray="4 3" marker-end="url(#0.7)"/>
+  <path d="M620,358 L670,384" stroke="#5f6368" stroke-width="1.1" fill="none" stroke-dasharray="4 3" marker-end="url(#0.7)"/>
+  <rect x="20" y="406" width="680" height="94" rx="14" fill="#f1f4fa"/>
+  <text x="40" y="434" fill="#b06a00" font-size="12.5" font-weight="700">四类损耗合起来就是单程损耗率 δ（或损耗系数 α）；阈值里出现的是 (α + T/2L) 两项。</text>
+  <text x="40" y="458" fill="#1c1c1e" font-size="11.5">α 都是白扔的，越小人越舒服；T 是故意漏的，漏多了阈值抬高、漏少了输出取不出来（最佳值见 18.7）。</text>
+  <text x="40" y="480" fill="#5f6368" font-size="11.5">衍射损耗与 N 的关系见 16.6.3：N ≫ 1 时边缘影响可忽略，N ≪ 1 时腔的横向约束基本失效。</text>
+</svg>

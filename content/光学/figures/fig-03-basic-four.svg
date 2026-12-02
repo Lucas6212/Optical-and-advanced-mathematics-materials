@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 540" width="700" height="540" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif" role="img" aria-label="麦克斯韦四方程闭环示意">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#5f6368"/>
+    </marker>
+  </defs>
+  <rect width="700" height="540" rx="16" fill="#FFFFFF"/>
+
+  <text x="26" y="40" fill="#b06a00" font-size="17" font-weight="700">麦克斯韦四句话：前两条立规矩，后两条是引擎</text>
+  <text x="26" y="64" fill="#1c1c1e" font-size="13">后两条互相喂，一启动就停不下来——这就是电磁波</text>
+
+  <!-- 左约束卡 ① -->
+  <rect x="24" y="96" width="170" height="120" rx="12" fill="#f1f4fa" stroke="rgba(255,255,255,.18)"/>
+  <text x="40" y="120" fill="#1f3c88" font-size="14" font-weight="700">① 电有源</text>
+  <text x="40" y="140" fill="#1c1c1e" font-size="13">∇·D = ρ（散度）</text>
+  <text x="40" y="164" fill="#5f6368" font-size="12">电荷是电场的源：</text>
+  <text x="40" y="182" fill="#5f6368" font-size="12">电场线从正电荷出发、</text>
+  <text x="40" y="200" fill="#5f6368" font-size="12">止于负电荷</text>
+
+  <!-- 右约束卡 ② -->
+  <rect x="506" y="96" width="170" height="120" rx="12" fill="#f1f4fa" stroke="rgba(255,255,255,.18)"/>
+  <text x="522" y="120" fill="#1f3c88" font-size="14" font-weight="700">② 磁无源</text>
+  <text x="522" y="140" fill="#1c1c1e" font-size="13">∇·B = 0（散度）</text>
+  <text x="522" y="164" fill="#5f6368" font-size="12">磁力线没有起点终点，</text>
+  <text x="522" y="182" fill="#5f6368" font-size="12">永远自己闭合；</text>
+  <text x="522" y="200" fill="#5f6368" font-size="12">没有"磁单极"</text>
+
+  <!-- 中央闭环 -->
+  <ellipse cx="350" cy="300" rx="230" ry="150" fill="none" stroke="rgba(233,196,106,.35)" stroke-width="1.6" stroke-dasharray="7 6"/>
+
+  <!-- E 节点 -->
+  <circle cx="250" cy="300" r="70" fill="rgba(62,95,224,.18)" stroke="#1f3c88" stroke-width="2.5"/>
+  <text x="250" y="292" text-anchor="middle" fill="#1f3c88" font-size="26" font-weight="700">E</text>
+  <text x="250" y="316" text-anchor="middle" fill="#1c1c1e" font-size="13">电场</text>
+
+  <!-- B 节点 -->
+  <circle cx="450" cy="300" r="70" fill="rgba(233,196,106,.12)" stroke="#b06a00" stroke-width="2.5"/>
+  <text x="450" y="292" text-anchor="middle" fill="#b06a00" font-size="26" font-weight="700">B</text>
+  <text x="450" y="316" text-anchor="middle" fill="#1c1c1e" font-size="13">磁场</text>
+
+  <!-- 顶部弧：④ 电变生磁（E→B） -->
+  <path d="M300 246 Q350 205 400 246" fill="none" stroke="#1f3c88" stroke-width="2.4" marker-end="url(#arrow)"/>
+  <text x="350" y="200" text-anchor="middle" fill="#1f3c88" font-size="13.5" font-weight="700">④ 电变生磁</text>
+  <text x="350" y="224" text-anchor="middle" fill="#5f6368" font-size="11.5">（位移电流 ∂D/∂t）</text>
+
+  <!-- 底部弧：③ 磁变生电（B→E） -->
+  <path d="M400 354 Q350 395 300 354" fill="none" stroke="#b06a00" stroke-width="2.4" marker-end="url(#arrow)"/>
+  <text x="350" y="420" text-anchor="middle" fill="#b06a00" font-size="13.5" font-weight="700">③ 磁变生电</text>
+  <text x="350" y="442" text-anchor="middle" fill="#5f6368" font-size="11.5">（法拉第 −∂B/∂t）</text>
+
+  <!-- 中间闭环标签 -->
+  <text x="350" y="285" text-anchor="middle" fill="#b06a00" font-size="12" font-weight="700">闭环＝</text>
+  <text x="350" y="303" text-anchor="middle" fill="#b06a00" font-size="12" font-weight="700">电磁波</text>
+
+  <text x="350" y="492" text-anchor="middle" fill="#1c1c1e" font-size="13">即使真空里没有电荷和电流（ρ=0、J=0），后两条照样互相激发——这就是光能在真空中传播的原因</text>
+</svg>

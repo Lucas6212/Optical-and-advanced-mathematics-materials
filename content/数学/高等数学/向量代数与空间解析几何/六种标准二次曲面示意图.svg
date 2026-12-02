@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" width="900" height="600">
+  <style>
+    text { font-family: "Microsoft YaHei", sans-serif; font-size: 14px; }
+    .title { font-size: 18px; font-weight: bold; text-anchor: middle; }
+    .sub { font-size: 12px; text-anchor: middle; fill: #666; }
+  </style>
+  
+  <!-- 1. 椭球面 -->
+  <g transform="translate(150, 120)">
+    <ellipse cx="0" cy="0" rx="80" ry="60" fill="none" stroke="#2196F3" stroke-width="2"/>
+    <ellipse cx="0" cy="0" rx="60" ry="45" fill="none" stroke="#2196F3" stroke-width="1" stroke-dasharray="3,3"/>
+    <ellipse cx="0" cy="0" rx="40" ry="30" fill="none" stroke="#2196F3" stroke-width="1" stroke-dasharray="3,3"/>
+    <text x="0" y="80" class="title">椭球面</text>
+    <text x="0" y="100" class="sub">三正 = 常数</text>
+    <text x="0" y="118" class="sub">鸡蛋壳，封闭</text>
+  </g>
+  
+  <!-- 2. 单叶双曲面 -->
+  <g transform="translate(450, 120)">
+    <path d="M -60,-60 Q -30,-30 0,0 Q 30,30 60,60" fill="none" stroke="#4CAF50" stroke-width="2"/>
+    <path d="M 60,-60 Q 30,-30 0,0 Q -30,30 -60,60" fill="none" stroke="#4CAF50" stroke-width="2"/>
+    <ellipse cx="0" cy="-60" rx="60" ry="12" fill="none" stroke="#4CAF50" stroke-width="1"/>
+    <ellipse cx="0" cy="0" rx="30" ry="8" fill="none" stroke="#4CAF50" stroke-width="1"/>
+    <ellipse cx="0" cy="60" rx="60" ry="12" fill="none" stroke="#4CAF50" stroke-width="1"/>
+    <text x="0" y="90" class="title">单叶双曲面</text>
+    <text x="0" y="110" class="sub">两正一负 = 正数</text>
+    <text x="0" y="128" class="sub">沙漏，连通一片</text>
+  </g>
+  
+  <!-- 3. 双叶双曲面 -->
+  <g transform="translate(750, 120)">
+    <path d="M -40,-50 Q 0,-30 0,-20 Q 0,-30 40,-50" fill="none" stroke="#FF9800" stroke-width="2"/>
+    <ellipse cx="0" cy="-50" rx="40" ry="10" fill="none" stroke="#FF9800" stroke-width="1"/>
+    <path d="M -40,50 Q 0,30 0,20 Q 0,30 40,50" fill="none" stroke="#FF9800" stroke-width="2"/>
+    <ellipse cx="0" cy="50" rx="40" ry="10" fill="none" stroke="#FF9800" stroke-width="1"/>
+    <text x="0" y="90" class="title">双叶双曲面</text>
+    <text x="0" y="110" class="sub">两正一负 = 负数</text>
+    <text x="0" y="128" class="sub">上下两片，断开</text>
+  </g>
+  
+  <!-- 4. 椭圆抛物面 -->
+  <g transform="translate(150, 380)">
+    <path d="M -60,60 Q -30,0 0,-40 Q 30,0 60,60" fill="none" stroke="#9C27B0" stroke-width="2"/>
+    <ellipse cx="0" cy="20" rx="45" ry="15" fill="none" stroke="#9C27B0" stroke-width="1"/>
+    <ellipse cx="0" cy="-10" rx="30" ry="10" fill="none" stroke="#9C27B0" stroke-width="1"/>
+    <ellipse cx="0" cy="-35" rx="10" ry="4" fill="none" stroke="#9C27B0" stroke-width="1"/>
+    <text x="0" y="90" class="title">椭圆抛物面</text>
+    <text x="0" y="110" class="sub">两正 = 一次 z</text>
+    <text x="0" y="128" class="sub">碗</text>
+  </g>
+  
+  <!-- 5. 双曲抛物面 -->
+  <g transform="translate(450, 380)">
+    <path d="M -60,-40 Q 0,0 60,-40" fill="none" stroke="#F44336" stroke-width="2"/>
+    <path d="M -60,40 Q 0,0 60,40" fill="none" stroke="#F44336" stroke-width="2"/>
+    <path d="M -40,-30 Q 0,0 40,30" fill="none" stroke="#F44336" stroke-width="1" stroke-dasharray="3,3"/>
+    <path d="M -40,30 Q 0,0 40,-30" fill="none" stroke="#F44336" stroke-width="1" stroke-dasharray="3,3"/>
+    <text x="0" y="90" class="title">双曲抛物面</text>
+    <text x="0" y="110" class="sub">一正一负 = 一次 z</text>
+    <text x="0" y="128" class="sub">马鞍</text>
+  </g>
+  
+  <!-- 6. 二次锥面 -->
+  <g transform="translate(750, 380)">
+    <path d="M -50,-60 L 0,0 L 50,-60" fill="none" stroke="#607D8B" stroke-width="2"/>
+    <path d="M -50,60 L 0,0 L 50,60" fill="none" stroke="#607D8B" stroke-width="2"/>
+    <ellipse cx="0" cy="-50" rx="50" ry="12" fill="none" stroke="#607D8B" stroke-width="1"/>
+    <ellipse cx="0" cy="50" rx="50" ry="12" fill="none" stroke="#607D8B" stroke-width="1"/>
+    <text x="0" y="90" class="title">二次锥面</text>
+    <text x="0" y="110" class="sub">两正 = 二次 z²</text>
+    <text x="0" y="128" class="sub">对顶锥</text>
+  </g>
+  
+  <!-- 标题 -->
+  <text x="450" y="30" style="font-size: 22px; font-weight: bold; text-anchor: middle;">六种标准二次曲面示意图</text>
+</svg>

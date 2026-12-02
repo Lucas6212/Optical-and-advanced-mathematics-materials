@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 520" width="720" height="520" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif" role="img" aria-label="玻尔兹曼分布与粒子数反转对比">
+  <defs>
+    <marker id="ar2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#b06a00"/>
+    </marker>
+  </defs>
+  <rect width="720" height="520" rx="16" fill="#FFFFFF"/>
+
+  <text x="30" y="42" fill="#b06a00" font-size="18" font-weight="700">热平衡 vs 粒子数反转：谁多谁少</text>
+  <text x="30" y="66" fill="#1c1c1e" font-size="12.5">柱子高度 = 该能级粒子数（图中默认 g₁ = g₂）：热平衡“上少下多”，反转“上多下少”</text>
+
+  <!-- 左：热平衡 -->
+  <rect x="20" y="92" width="320" height="300" rx="14" fill="#f1f4fa"/>
+  <text x="180" y="122" text-anchor="middle" fill="#1c1c1e" font-size="15" font-weight="700">热平衡（自然状态）</text>
+  <text x="180" y="150" text-anchor="middle" fill="#5f6368" font-size="12">温度再高，也只能接近 g₂/g₁、超不过它</text>
+  <text x="180" y="182" text-anchor="middle" fill="#1c1c1e" font-size="12.5">玻尔兹曼分布：</text>
+  <text x="180" y="204" text-anchor="middle" fill="#b06a00" font-size="12.5">N₂/N₁ = (g₂/g₁) · e^(−hν/kT)</text>
+  <line x1="50" y1="340" x2="310" y2="340" stroke="#c9d2e6" stroke-width="1.5"/>
+  <rect x="120" y="252" width="52" height="88" fill="#1f3c88" opacity="0.85"/>
+  <text x="146" y="366" text-anchor="middle" fill="#1f3c88" font-size="13">N₁（下）</text>
+  <text x="146" y="244" text-anchor="middle" fill="#1c1c1e" font-size="12">很多</text>
+  <rect x="212" y="330" width="52" height="10" fill="#b06a00" opacity="0.9"/>
+  <text x="238" y="366" text-anchor="middle" fill="#b06a00" font-size="13">N₂（上）</text>
+  <text x="238" y="322" text-anchor="middle" fill="#1c1c1e" font-size="12">几乎没有</text>
+
+  <!-- 右：反转 -->
+  <rect x="372" y="92" width="328" height="300" rx="14" fill="#f1f4fa"/>
+  <text x="536" y="122" text-anchor="middle" fill="#1c1c1e" font-size="15" font-weight="700">粒子数反转（靠泵浦维持）</text>
+  <line x1="402" y1="340" x2="670" y2="340" stroke="#c9d2e6" stroke-width="1.5"/>
+  <rect x="470" y="196" width="52" height="144" fill="#b06a00" opacity="0.9"/>
+  <text x="496" y="366" text-anchor="middle" fill="#b06a00" font-size="13">N₂（上）</text>
+  <text x="496" y="188" text-anchor="middle" fill="#1c1c1e" font-size="12">很多</text>
+  <rect x="576" y="300" width="52" height="40" fill="#1f3c88" opacity="0.85"/>
+  <text x="602" y="366" text-anchor="middle" fill="#1f3c88" font-size="13">N₁（下）</text>
+  <text x="602" y="292" text-anchor="middle" fill="#1c1c1e" font-size="12">很少</text>
+  <text x="536" y="146" text-anchor="middle" fill="#b06a00" font-size="12">泵浦：不停把粒子往上搬</text>
+  <line x1="536" y1="190" x2="536" y2="160" stroke="#b06a00" stroke-width="3" marker-end="url(#ar2)"/>
+
+  <!-- 底部结论 -->
+  <rect x="20" y="404" width="680" height="100" rx="14" fill="#f1f4fa"/>
+  <text x="40" y="430" fill="#b06a00" font-size="13.5" font-weight="700">结论：热平衡永远 N₂/g₂ &lt; N₁/g₁（g₁ = g₂ 时即 N₂ &lt; N₁），光只能被吸收、不可能放大。</text>
+  <text x="40" y="454" fill="#1c1c1e" font-size="12">温度再高，N₂/N₁ 只能接近 g₂/g₁、超不过 g₂/g₁；要放大，必须靠泵浦造出反转。</text>
+  <text x="40" y="478" fill="#5f6368" font-size="12">反转是非平衡态：泵浦一停就漏光，很快回到“上少下多”，所以上能级要选亚稳态（10⁻³ s 量级）。</text>
+</svg>

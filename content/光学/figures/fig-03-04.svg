@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="arr03d" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5f6368"/></marker>
+  </defs>
+
+  <text x="320" y="24" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="14" fill="#1c1c1e">两种介质界面上的电磁场边界条件</text>
+
+  <rect x="40" y="44" width="560" height="118" fill="none"/>
+  <rect x="40" y="162" width="560" height="112" fill="rgba(141,110,99,0.10)"/>
+  <line x1="40" y1="162" x2="600" y2="162" stroke="#8d6e63" stroke-width="2"/>
+  <text x="56" y="66" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="12.5" fill="#5f6368">介质 1：ε₁, μ₁</text>
+  <text x="56" y="198" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="12.5" fill="#5f6368">介质 2：ε₂, μ₂</text>
+  <text x="600" y="152" text-anchor="end" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="12" fill="#8d6e63">界面</text>
+
+  <rect x="150" y="130" width="80" height="64" fill="rgba(31,60,136,0.06)" stroke="#1f3c88" stroke-width="1.6" stroke-dasharray="5 3"/>
+  <text x="190" y="120" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="12" fill="#1f3c88">扁盒，厚 → 0</text>
+
+  <line x1="270" y1="160" x2="270" y2="104" stroke="#5f6368" stroke-width="1.4" marker-end="url(#arr03d)"/>
+  <text x="278" y="112" font-family="Cambria Math, Times New Roman, serif" font-size="13" font-style="italic" fill="#5f6368">n</text>
+
+  <rect x="392" y="146" width="96" height="32" fill="rgba(31,60,136,0.06)" stroke="#a8322b" stroke-width="1.6" stroke-dasharray="5 3"/>
+  <text x="440" y="138" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="12" fill="#a8322b">回路，宽 → 0</text>
+
+  <line x1="500" y1="162" x2="576" y2="162" stroke="#5f6368" stroke-width="1.4" marker-end="url(#arr03d)"/>
+  <text x="536" y="186" text-anchor="middle" font-family="Cambria Math, Times New Roman, serif" font-size="13" font-style="italic" fill="#5f6368">t</text>
+
+  <text x="320" y="306" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="13" fill="#1c1c1e">E₁t = E₂t　　H₁t = H₂t　（切向分量连续）</text>
+  <text x="320" y="334" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="13" fill="#1c1c1e">D₁n = D₂n　　B₁n = B₂n　（法向分量连续）</text>
+</svg>

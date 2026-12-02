@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="arr03a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f3c88"/></marker>
+    <marker id="arr03b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#a8322b"/></marker>
+    <marker id="arr03c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5f6368"/></marker>
+  </defs>
+
+  <text x="320" y="22" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="14" fill="#1c1c1e">真空中的电磁波：E ⊥ B ⊥ k，三者构成右手系</text>
+
+  <line x1="70" y1="200" x2="580" y2="200" stroke="#9aa3b2" stroke-width="1" stroke-dasharray="6 4"/>
+  <line x1="540" y1="200" x2="600" y2="200" stroke="#1f3c88" stroke-width="1.6" marker-end="url(#arr03a)"/>
+  <text x="604" y="196" font-family="Cambria Math, Times New Roman, serif" font-size="15" font-style="italic" fill="#1f3c88">k</text>
+
+  <polyline points="100,200 125,193.3 147,188.3 163.4,186.5 173.6,188.3 178.4,193.3 180,200 181.6,206.7 186.4,211.7 196.6,213.5 213.6,211.7 235,206.7 260,200 285,193.3 307,188.3 323.4,186.5 333.6,188.3 338.4,193.3 340,200 341.6,206.7 346.4,211.7 356.6,213.5 373.6,211.7 395,206.7 420,200 445,193.3 467,188.3 483.4,186.5 493.6,188.3 498.4,193.3 500,200 501.6,206.7 506.4,211.7 516.6,213.5 533.6,211.7 555,206.7 580,200" fill="none" stroke="#a8322b" stroke-width="1.7"/>
+
+  <polyline points="100,200 113.3,175 126.7,156.7 140,150 153.3,156.7 166.7,175 180,200 193.3,225 206.7,243.3 220,250 233.3,243.3 246.7,225 260,200 273.3,175 286.7,156.7 300,150 313.3,156.7 326.7,175 340,200 353.3,225 366.7,243.3 380,250 393.3,243.3 406.7,225 420,200 433.3,175 446.7,156.7 460,150 473.3,156.7 486.7,175 500,200 513.3,225 526.7,243.3 540,250 553.3,243.3 566.7,225 580,200" fill="none" stroke="#1f3c88" stroke-width="2.2"/>
+
+  <line x1="140" y1="200" x2="140" y2="153" stroke="#1f3c88" stroke-width="1.2" marker-end="url(#arr03a)" opacity="0.55"/>
+  <line x1="140" y1="200" x2="163.4" y2="186.5" stroke="#a8322b" stroke-width="1.2" marker-end="url(#arr03b)" opacity="0.6"/>
+
+  <text x="147" y="147" font-family="Cambria Math, Times New Roman, serif" font-size="15" font-style="italic" fill="#1f3c88">E</text>
+  <text x="178" y="178" font-family="Cambria Math, Times New Roman, serif" font-size="15" font-style="italic" fill="#a8322b">B</text>
+
+  <line x1="180" y1="240" x2="340" y2="240" stroke="#5f6368" stroke-width="1" marker-start="url(#arr03c)" marker-end="url(#arr03c)"/>
+  <text x="252" y="258" font-family="Cambria Math, Times New Roman, serif" font-size="13" font-style="italic" fill="#5f6368">λ</text>
+
+  <line x1="112" y1="322" x2="112" y2="282" stroke="#1f3c88" stroke-width="1.8" marker-end="url(#arr03a)"/>
+  <line x1="112" y1="322" x2="133" y2="310" stroke="#a8322b" stroke-width="1.8" marker-end="url(#arr03b)"/>
+  <line x1="112" y1="322" x2="160" y2="322" stroke="#1f3c88" stroke-width="1.8" marker-end="url(#arr03a)"/>
+  <text x="104" y="284" text-anchor="end" font-family="Cambria Math, Times New Roman, serif" font-size="14" font-style="italic" fill="#1f3c88">E</text>
+  <text x="138" y="304" font-family="Cambria Math, Times New Roman, serif" font-size="14" font-style="italic" fill="#a8322b">B</text>
+  <text x="165" y="326" font-family="Cambria Math, Times New Roman, serif" font-size="14" font-style="italic" fill="#1f3c88">k</text>
+
+  <text x="196" y="308" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="12.5" fill="#5f6368">真空中 E₀ = c B₀：振幅之比就是光速</text>
+  <text x="196" y="332" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="12.5" fill="#5f6368">c = 1/√(ε₀μ₀) = 2.998×10⁸ m·s⁻¹</text>
+</svg>

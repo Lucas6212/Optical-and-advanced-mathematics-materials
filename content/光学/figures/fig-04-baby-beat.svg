@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 520" width="720" height="520" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif" role="img" aria-label="拍的合成：快振荡加慢包络">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#5f6368"/>
+    </marker>
+  </defs>
+  <rect width="720" height="520" rx="16" fill="#FFFFFF"/>
+
+  <text x="30" y="40" fill="#b06a00" font-size="18" font-weight="700">拍：两个频率相近的波叠起来，音量忽大忽小</text>
+  <text x="30" y="64" fill="#1c1c1e" font-size="13">拍频 = |ν₂ − ν₁|；440 Hz 与 442 Hz → 每秒起伏 2 次</text>
+
+  <!-- 上：两列波 -->
+  <text x="40" y="104" fill="#1f3c88" font-size="13.5" font-weight="700">波 1：频率 ν₁（蓝）</text>
+  <path d="M40 150 C 70 110, 100 110, 130 150 S 190 190, 220 150 S 280 110, 310 150 S 370 190, 400 150 S 460 110, 490 150 S 550 190, 580 150 S 640 110, 680 150" fill="none" stroke="#1f3c88" stroke-width="2.2"/>
+  <path d="M40 150 L680 150" stroke="rgba(255,255,255,.2)" stroke-width="1"/>
+
+  <text x="40" y="214" fill="#b06a00" font-size="13.5" font-weight="700">波 2：频率 ν₂（金，略快）</text>
+  <path d="M40 260 C 63 220, 86 220, 109 260 S 155 300, 178 260 S 224 220, 247 260 S 293 300, 316 260 S 362 220, 385 260 S 431 300, 454 260 S 500 220, 523 260 S 569 300, 592 260 S 638 220, 680 260" fill="none" stroke="#b06a00" stroke-width="2.2"/>
+  <path d="M40 260 L680 260" stroke="rgba(255,255,255,.2)" stroke-width="1"/>
+
+  <!-- 下：合成 + 包络 -->
+  <text x="40" y="324" fill="#1f3c88" font-size="13.5" font-weight="700">合成波（白）＋ 慢包络（金虚线）</text>
+  <!-- 包络虚线 -->
+  <path d="M40 420 C 130 330, 220 330, 310 420 S 490 510, 580 420 S 660 380, 680 400" fill="none" stroke="#b06a00" stroke-width="2.2" stroke-dasharray="6 5"/>
+  <path d="M40 420 C 130 510, 220 510, 310 420 S 490 330, 580 420 S 660 460, 680 440" fill="none" stroke="#b06a00" stroke-width="2.2" stroke-dasharray="6 5"/>
+  <!-- 合成波形：用振幅随包络变化的正弦近似 -->
+  <path d="M40 420 C 60 404, 80 436, 100 420 S 140 404, 160 420 S 200 436, 220 420 S 260 404, 280 420 S 320 436, 340 420 S 380 404, 400 420 S 440 436, 460 420 S 500 404, 520 420 S 560 436, 580 420 S 620 404, 640 420 S 680 436, 700 420" fill="none" stroke="#F5F7FA" stroke-width="1.8"/>
+  <path d="M40 420 L680 420" stroke="rgba(255,255,255,.2)" stroke-width="1"/>
+
+  <!-- 拍周期标注 -->
+  <path d="M310 460 L490 460" stroke="rgba(255,255,255,.35)" stroke-width="1.2"/>
+  <text x="400" y="486" text-anchor="middle" fill="#1c1c1e" font-size="13">拍周期 T_beat = 1/|ν₂ − ν₁|（音量一强一弱的一个来回）</text>
+
+  <text x="360" y="512" text-anchor="middle" fill="#5f6368" font-size="12">光的情形：探测器跟不上 10¹⁴ Hz 的快振荡，但跟得上慢包络 → 光拍可测</text>
+</svg>

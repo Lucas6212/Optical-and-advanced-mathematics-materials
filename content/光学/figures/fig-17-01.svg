@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" width="640" height="320">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="arr17a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9aa3b2"/></marker>
+  </defs>
+
+  <text x="320" y="26" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="14" fill="#1c1c1e">两种线型的对照（半高全宽相同）</text>
+
+  <line x1="40" y1="270" x2="612" y2="270" stroke="#9aa3b2" stroke-width="1" marker-end="url(#arr17a)"/>
+  <line x1="70" y1="270" x2="70" y2="45" stroke="#9aa3b2" stroke-width="1" marker-end="url(#arr17a)"/>
+  <text x="600" y="292" font-family="Cambria Math, Times New Roman, serif" font-size="14" font-style="italic" fill="#1c1c1e">ν</text>
+  <text x="54" y="52" font-family="Cambria Math, Times New Roman, serif" font-size="14" font-style="italic" fill="#1c1c1e">g(ν)</text>
+
+  <line x1="330" y1="270" x2="330" y2="65" stroke="#9aa3b2" stroke-width="1" stroke-dasharray="4 5"/>
+  <line x1="242" y1="167.5" x2="418" y2="167.5" stroke="#a8322b" stroke-width="1.2" stroke-dasharray="4 4"/>
+  <text x="330" y="158" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="12.5" fill="#a8322b">Δν</text>
+  <text x="330" y="292" text-anchor="middle" font-family="Cambria Math, Times New Roman, serif" font-size="14" font-style="italic" fill="#1c1c1e">ν0</text>
+
+  <polyline fill="none" stroke="#1f3c88" stroke-width="2.2" points="66,249.5 101.2,243.6 136.4,235.0 171.6,221.6 206.8,200.7 242,167.5 277.2,119.3 303.6,82.0 330,65 356.4,82.0 382.8,119.3 418,167.5 453.2,200.7 488.4,221.6 523.6,235.0 558.8,243.6 594,249.5"/>
+  <polyline fill="none" stroke="#a8322b" stroke-width="2.2" stroke-dasharray="7 4" points="66,269.6 101.2,268.1 136.4,262.8 171.6,248.3 206.8,217.3 242,167.5 277.2,110.3 303.6,77.4 330,65 356.4,77.4 382.8,110.3 418,167.5 453.2,217.3 488.4,248.3 523.6,262.8 558.8,268.1 594,269.6"/>
+
+  <circle cx="242" cy="167.5" r="3" fill="#5f6368"/>
+  <circle cx="418" cy="167.5" r="3" fill="#5f6368"/>
+
+  <line x1="95" y1="58" x2="135" y2="58" stroke="#1f3c88" stroke-width="2.2"/>
+  <text x="142" y="62" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="12" fill="#1c1c1e">洛伦兹型：尖顶、胖尾</text>
+  <line x1="95" y1="88" x2="135" y2="88" stroke="#a8322b" stroke-width="2.2" stroke-dasharray="7 4"/>
+  <text x="142" y="92" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="12" fill="#1c1c1e">高斯型：圆顶、瘦尾</text>
+
+  <text x="120" y="305" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="12" fill="#5f6368">两条曲线面积都是 1：线越宽，峰越低</text>
+</svg>

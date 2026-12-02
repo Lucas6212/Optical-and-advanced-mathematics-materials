@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" width="640" height="320">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="arr16e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9aa3b2"/></marker>
+    <marker id="arr16f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9aa3b2"/></marker>
+  </defs>
+
+  <text x="320" y="28" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="14" fill="#1c1c1e">纵模频谱：等间隔频率梳 + 增益包络</text>
+
+  <line x1="60" y1="250" x2="598" y2="250" stroke="#9aa3b2" stroke-width="1" marker-end="url(#arr16e)"/>
+  <line x1="60" y1="250" x2="60" y2="58" stroke="#9aa3b2" stroke-width="1" marker-end="url(#arr16e)"/>
+  <text x="606" y="255" font-family="Cambria Math, Times New Roman, serif" font-size="14" font-style="italic" fill="#5f6368">ν</text>
+  <text x="70" y="64" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="11.5" fill="#5f6368">增益</text>
+
+  <path d="M80,239 C180,120 260,105 330,105 C400,105 480,120 580,239" fill="none" stroke="#a8322b" stroke-width="1.8"/>
+  <line x1="470" y1="92" x2="452" y2="106" stroke="#a8322b" stroke-width="1"/>
+  <text x="474" y="88" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="11.5" fill="#a8322b">增益曲线</text>
+
+  <line x1="170" y1="250" x2="170" y2="153.9" stroke="#1f3c88" stroke-width="2"/>
+  <line x1="214" y1="250" x2="214" y2="127.9" stroke="#1f3c88" stroke-width="2"/>
+  <line x1="258" y1="250" x2="258" y2="110.1" stroke="#1f3c88" stroke-width="2"/>
+  <line x1="302" y1="250" x2="302" y2="100.7" stroke="#1f3c88" stroke-width="2"/>
+  <line x1="346" y1="250" x2="346" y2="99.4" stroke="#1f3c88" stroke-width="2"/>
+  <line x1="390" y1="250" x2="390" y2="111.3" stroke="#1f3c88" stroke-width="2"/>
+  <line x1="434" y1="250" x2="434" y2="120.8" stroke="#1f3c88" stroke-width="2"/>
+  <line x1="478" y1="250" x2="478" y2="147" stroke="#1f3c88" stroke-width="2"/>
+  <line x1="522" y1="250" x2="522" y2="164.9" stroke="#1f3c88" stroke-width="2"/>
+
+  <line x1="302" y1="272" x2="346" y2="272" stroke="#5f6368" stroke-width="1" marker-start="url(#arr16f)" marker-end="url(#arr16f)"/>
+  <text x="324" y="266" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="11.5" fill="#5f6368">Δν</text>
+  <text x="330" y="298" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="12" fill="#5f6368">纵模间隔 Δν = c / 2L，只有落在增益带宽内的纵模才能振荡</text>
+</svg>

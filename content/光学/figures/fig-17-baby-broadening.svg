@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 520" width="700" height="520" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif" role="img" aria-label="四种谱线加宽机制示意">
+  <rect width="700" height="520" rx="16" fill="#FFFFFF"/>
+
+  <text x="28" y="40" fill="#b06a00" font-size="18" font-weight="700">四种加宽：到底是谁在“添乱”</text>
+  <text x="28" y="64" fill="#1c1c1e" font-size="13">前两种让“每个原子自己”变宽（均匀）；后两种让“原子之间”错开（非均匀）。金色=均匀，蓝色=非均匀。</text>
+
+  <!-- ① 自然加宽 -->
+  <rect x="20" y="84" width="320" height="168" rx="14" fill="#f1f4fa"/>
+  <text x="180" y="112" text-anchor="middle" fill="#b06a00" font-size="15" font-weight="700">① 自然加宽（均匀）</text>
+  <line x1="60" y1="162" x2="290" y2="162" stroke="#b06a00" stroke-width="3" stroke-linecap="round"/>
+  <line x1="60" y1="150" x2="60" y2="174" stroke="#1c1c1e" stroke-width="1.5"/>
+  <line x1="290" y1="150" x2="290" y2="174" stroke="#1c1c1e" stroke-width="1.5"/>
+  <text x="175" y="146" text-anchor="middle" fill="#1c1c1e" font-size="12">上能级只存在 τ 这么久，波列长 ≈ cτ</text>
+  <text x="175" y="200" text-anchor="middle" fill="#1c1c1e" font-size="12">波列短 → 傅里叶展开就宽：τ 越小，谱线越宽</text>
+  <text x="175" y="238" text-anchor="middle" fill="#b06a00" font-size="12.5">Δν_N = 1/(2πτ)，洛伦兹型</text>
+
+  <!-- ② 碰撞加宽 -->
+  <rect x="360" y="84" width="320" height="168" rx="14" fill="#f1f4fa"/>
+  <text x="520" y="112" text-anchor="middle" fill="#b06a00" font-size="15" font-weight="700">② 碰撞加宽（均匀）</text>
+  <line x1="400" y1="162" x2="460" y2="162" stroke="#1c1c1e" stroke-width="3" stroke-linecap="round"/>
+  <line x1="480" y1="162" x2="550" y2="162" stroke="#1c1c1e" stroke-width="3" stroke-linecap="round"/>
+  <line x1="570" y1="162" x2="630" y2="162" stroke="#1c1c1e" stroke-width="3" stroke-linecap="round"/>
+  <line x1="470" y1="142" x2="470" y2="182" stroke="#b06a00" stroke-width="2"/>
+  <line x1="560" y1="142" x2="560" y2="182" stroke="#b06a00" stroke-width="2"/>
+  <text x="520" y="134" text-anchor="middle" fill="#1c1c1e" font-size="12">每撞一次，正在发的波列被截断（间隔 τ_c）</text>
+  <text x="520" y="200" text-anchor="middle" fill="#1c1c1e" font-size="12">气压越高 → 撞得越勤 → 谱线越宽</text>
+  <text x="520" y="238" text-anchor="middle" fill="#b06a00" font-size="12.5">Δν_c = 1/(πτ_c)，洛伦兹型；Δν_H = Δν_N + Δν_c</text>
+
+  <!-- ③ 多普勒加宽 -->
+  <rect x="20" y="266" width="320" height="168" rx="14" fill="#f1f4fa"/>
+  <text x="180" y="294" text-anchor="middle" fill="#1f3c88" font-size="15" font-weight="700">③ 多普勒加宽（非均匀）</text>
+  <line x1="60" y1="352" x2="300" y2="352" stroke="rgba(255,255,255,.25)" stroke-width="1.5"/>
+  <path d="M88,352 Q110,314 132,352" fill="none" stroke="#1f3c88" stroke-width="2"/>
+  <path d="M158,352 Q180,306 202,352" fill="none" stroke="#1f3c88" stroke-width="2"/>
+  <path d="M228,352 Q250,318 272,352" fill="none" stroke="#1f3c88" stroke-width="2"/>
+  <text x="146" y="370" text-anchor="middle" fill="#1c1c1e" font-size="11">迎面跑：偏高</text>
+  <text x="180" y="388" text-anchor="middle" fill="#1c1c1e" font-size="11">站着不动：居中</text>
+  <text x="242" y="370" text-anchor="middle" fill="#1c1c1e" font-size="11">背向跑：偏低</text>
+  <text x="180" y="412" text-anchor="middle" fill="#1f3c88" font-size="12.5">每个原子仍是窄线，错开叠加成高斯型</text>
+  <text x="180" y="428" text-anchor="middle" fill="#5f6368" font-size="11.5">Δν_D ∝ ν0·√(T/M)，正比于温度开方</text>
+
+  <!-- ④ 晶格缺陷加宽 -->
+  <rect x="360" y="266" width="320" height="168" rx="14" fill="#f1f4fa"/>
+  <text x="520" y="294" text-anchor="middle" fill="#1f3c88" font-size="15" font-weight="700">④ 晶格缺陷加宽（非均匀）</text>
+  <line x1="400" y1="352" x2="640" y2="352" stroke="rgba(255,255,255,.25)" stroke-width="1.5"/>
+  <line x1="412" y1="352" x2="412" y2="318" stroke="#1f3c88" stroke-width="3"/>
+  <line x1="428" y1="352" x2="428" y2="332" stroke="#1f3c88" stroke-width="3"/>
+  <line x1="441" y1="352" x2="441" y2="310" stroke="#1f3c88" stroke-width="3"/>
+  <line x1="460" y1="352" x2="460" y2="326" stroke="#1f3c88" stroke-width="3"/>
+  <line x1="474" y1="352" x2="474" y2="340" stroke="#1f3c88" stroke-width="3"/>
+  <line x1="492" y1="352" x2="492" y2="314" stroke="#1f3c88" stroke-width="3"/>
+  <line x1="510" y1="352" x2="510" y2="330" stroke="#1f3c88" stroke-width="3"/>
+  <line x1="526" y1="352" x2="526" y2="306" stroke="#1f3c88" stroke-width="3"/>
+  <line x1="545" y1="352" x2="545" y2="322" stroke="#1f3c88" stroke-width="3"/>
+  <line x1="562" y1="352" x2="562" y2="338" stroke="#1f3c88" stroke-width="3"/>
+  <line x1="580" y1="352" x2="580" y2="312" stroke="#1f3c88" stroke-width="3"/>
+  <line x1="598" y1="352" x2="598" y2="328" stroke="#1f3c88" stroke-width="3"/>
+  <line x1="616" y1="352" x2="616" y2="318" stroke="#1f3c88" stroke-width="3"/>
+  <text x="520" y="378" text-anchor="middle" fill="#1c1c1e" font-size="12">每个格位的晶格场略不同 → 中心频率各异</text>
+  <text x="520" y="400" text-anchor="middle" fill="#1c1c1e" font-size="12">每个离子自己的线仍窄（声子加宽属于均匀）</text>
+  <text x="520" y="424" text-anchor="middle" fill="#5f6368" font-size="11.5">线型视材料：洛伦兹 / 高斯 / 混合（沃伊特）</text>
+
+  <!-- 底部口诀 -->
+  <rect x="20" y="448" width="660" height="56" rx="14" fill="#f1f4fa"/>
+  <text x="40" y="472" fill="#b06a00" font-size="13.5" font-weight="700">口诀：自己变宽＝均匀（同命）；中心错开＝非均匀（各过各的）。</text>
+  <text x="40" y="493" fill="#5f6368" font-size="12">器件线索：低压气体、可见光 → 多普勒；高压气体、红外 → 碰撞；固体 → 晶格缺陷（低温）或声子（高温）。</text>
+</svg>
