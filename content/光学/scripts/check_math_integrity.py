@@ -1,7 +1,7 @@
 # -*- utf-8 -*-
 import io, os, re
 
-ROOT = r"E:\快速传输\839-波动光学与激光原理"
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 math = re.compile(r"\$\$.*?\$\$|\$[^$\n]*\$", re.S)
 bad = []
 for f in sorted(os.listdir(ROOT)):

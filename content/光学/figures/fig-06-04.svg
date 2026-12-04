@@ -1,29 +1,30 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" width="640" height="380">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400">
   <rect width="100%" height="100%" fill="#ffffff"/>
   <defs>
-    <marker id="arr06c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9aa3b2"/></marker>
-    <marker id="arr06d" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#a8322b"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5f6368"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#a8322b"/></marker>
   </defs>
-
-  <text x="320" y="28" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="14" fill="#1c1c1e">相干长度 Lc：波列够长，两束光才追得上彼此</text>
-
-  <text x="40" y="56" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="13" fill="#1c1c1e">① 光程差小于相干长度：两段波列有重叠，能干涉</text>
-  <rect x="100" y="84" width="200" height="106" fill="rgba(31,60,136,0.07)"/>
-  <line x1="60" y1="74" x2="300" y2="74" stroke="#9aa3b2" stroke-width="1" marker-start="url(#arr06c)" marker-end="url(#arr06c)"/>
-  <text x="310" y="78" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="11.5" fill="#5f6368">一段波列的长度 Lc</text>
-
-  <path d="M60,110 Q68,88 76,110 Q84,132 92,110 Q100,88 108,110 Q116,132 124,110 Q132,88 140,110 Q148,132 156,110 Q164,88 172,110 Q180,132 188,110 Q196,88 204,110 Q212,132 220,110 Q228,88 236,110 Q244,132 252,110 Q260,88 268,110 Q276,132 284,110 Q292,88 300,110" fill="none" stroke="#1f3c88" stroke-width="1.8"/>
-  <path d="M100,160 Q108,138 116,160 Q124,182 132,160 Q140,138 148,160 Q156,182 164,160 Q172,138 180,160 Q188,182 196,160 Q204,138 212,160 Q220,182 228,160 Q236,138 244,160 Q252,182 260,160 Q268,138 276,160 Q284,182 292,160 Q300,138 308,160 Q316,182 324,160 Q332,138 340,160" fill="none" stroke="#a8322b" stroke-width="1.8"/>
-  <text x="50" y="112" text-anchor="end" font-family="Cambria Math, Times New Roman, serif" font-size="13" font-style="italic" fill="#1f3c88">光1</text>
-  <text x="90" y="152" text-anchor="end" font-family="Cambria Math, Times New Roman, serif" font-size="13" font-style="italic" fill="#a8322b">光2</text>
-  <text x="120" y="204" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="12" fill="#5f6368">两段波列在叠加点相遇，相位关系确定 → 条纹清晰</text>
-
-  <text x="40" y="232" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="13" fill="#1c1c1e">② 光程差大于相干长度：两段波列完全错开，不干涉</text>
-  <path d="M60,270 Q68,248 76,270 Q84,292 92,270 Q100,248 108,270 Q116,292 124,270 Q132,248 140,270 Q148,292 156,270 Q164,248 172,270 Q180,292 188,270 Q196,248 204,270 Q212,292 220,270 Q228,248 236,270" fill="none" stroke="#1f3c88" stroke-width="1.8"/>
-  <path d="M320,330 Q328,308 336,330 Q344,352 352,330 Q360,308 368,330 Q376,352 384,330 Q392,308 400,330 Q408,352 416,330 Q424,308 432,330 Q440,352 448,330 Q456,308 464,330 Q472,352 480,330 Q488,308 496,330" fill="none" stroke="#a8322b" stroke-width="1.8"/>
-  <text x="50" y="272" text-anchor="end" font-family="Cambria Math, Times New Roman, serif" font-size="13" font-style="italic" fill="#1f3c88">光1</text>
-  <text x="310" y="322" text-anchor="end" font-family="Cambria Math, Times New Roman, serif" font-size="13" font-style="italic" fill="#a8322b">光2</text>
-  <line x1="242" y1="300" x2="316" y2="300" stroke="#a8322b" stroke-width="1" marker-start="url(#arr06d)" marker-end="url(#arr06d)"/>
-  <text x="279" y="294" text-anchor="middle" font-family="Cambria Math, Times New Roman, serif" font-size="12" font-style="italic" fill="#a8322b">Δ &gt; Lc</text>
-  <text x="120" y="372" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="12" fill="#5f6368">两段波列分属不同波列，相位随机 → 条纹消失</text>
+  <text x="320" y="28" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="14" fill="#1c1c1e">相干长度 Lc：波列够长，两束光才还落在同一段波列里</text>
+  <text x="40" y="52" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="13" fill="#1c1c1e">① 光程差小于相干长度：两段波列有重叠，能干涉</text>
+  <line x1="60" y1="64" x2="300" y2="64" stroke="#9aa3b2" stroke-width="1" marker-start="url(#ag)" marker-end="url(#ag)"/>
+  <text x="310" y="68" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="11.5" fill="#5f6368">一段波列的长度 Lc</text>
+  <rect x="100" y="92" width="200" height="98" fill="rgba(31,60,136,0.07)" stroke="#dfe4ee" stroke-width="0.8"/>
+  <text x="200" y="84" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="11" fill="#5f6368">重叠区</text>
+  <path d="M60.0,114.0 Q64.0,70.0 68.0,114.0 Q72.0,158.0 76.0,114.0 Q80.0,70.0 84.0,114.0 Q88.0,158.0 92.0,114.0 Q96.0,70.0 100.0,114.0 Q104.0,158.0 108.0,114.0 Q112.0,70.0 116.0,114.0 Q120.0,158.0 124.0,114.0 Q128.0,70.0 132.0,114.0 Q136.0,158.0 140.0,114.0 Q144.0,70.0 148.0,114.0 Q152.0,158.0 156.0,114.0 Q160.0,70.0 164.0,114.0 Q168.0,158.0 172.0,114.0 Q176.0,70.0 180.0,114.0 Q184.0,158.0 188.0,114.0 Q192.0,70.0 196.0,114.0 Q200.0,158.0 204.0,114.0 Q208.0,70.0 212.0,114.0 Q216.0,158.0 220.0,114.0 Q224.0,70.0 228.0,114.0 Q232.0,158.0 236.0,114.0 Q240.0,70.0 244.0,114.0 Q248.0,158.0 252.0,114.0 Q256.0,70.0 260.0,114.0 Q264.0,158.0 268.0,114.0 Q272.0,70.0 276.0,114.0 Q280.0,158.0 284.0,114.0 Q288.0,70.0 292.0,114.0 Q296.0,158.0 300.0,114.0" fill="none" stroke="#1f3c88" stroke-width="1.8"/>
+  <path d="M100.0,168.0 Q104.0,124.0 108.0,168.0 Q112.0,212.0 116.0,168.0 Q120.0,124.0 124.0,168.0 Q128.0,212.0 132.0,168.0 Q136.0,124.0 140.0,168.0 Q144.0,212.0 148.0,168.0 Q152.0,124.0 156.0,168.0 Q160.0,212.0 164.0,168.0 Q168.0,124.0 172.0,168.0 Q176.0,212.0 180.0,168.0 Q184.0,124.0 188.0,168.0 Q192.0,212.0 196.0,168.0 Q200.0,124.0 204.0,168.0 Q208.0,212.0 212.0,168.0 Q216.0,124.0 220.0,168.0 Q224.0,212.0 228.0,168.0 Q232.0,124.0 236.0,168.0 Q240.0,212.0 244.0,168.0 Q248.0,124.0 252.0,168.0 Q256.0,212.0 260.0,168.0 Q264.0,124.0 268.0,168.0 Q272.0,212.0 276.0,168.0 Q280.0,124.0 284.0,168.0 Q288.0,212.0 292.0,168.0 Q296.0,124.0 300.0,168.0 Q304.0,212.0 308.0,168.0 Q312.0,124.0 316.0,168.0 Q320.0,212.0 324.0,168.0 Q328.0,124.0 332.0,168.0 Q336.0,212.0 340.0,168.0" fill="none" stroke="#a8322b" stroke-width="1.8"/>
+  <text x="52" y="118" text-anchor="end" font-family="'Cambria Math','Times New Roman',serif" font-size="13" font-style="italic" fill="#1f3c88">光1</text>
+  <text x="92" y="172" text-anchor="end" font-family="'Cambria Math','Times New Roman',serif" font-size="13" font-style="italic" fill="#a8322b">光2</text>
+  <line x1="60" y1="84" x2="100" y2="84" stroke="#5f6368" stroke-width="1" marker-start="url(#ag)" marker-end="url(#ag)"/>
+  <text x="56" y="88" text-anchor="end" font-family="'Cambria Math','Times New Roman',serif" font-size="11.5" fill="#5f6368">Δ</text>
+  <text x="40" y="208" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="12" fill="#5f6368">两段波列有重叠：相位关系确定 → 条纹清晰</text>
+  <text x="40" y="236" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="13" fill="#1c1c1e">② 光程差大于相干长度：两段波列完全错开，不干涉</text>
+  <path d="M60.0,272.0 Q64.0,228.0 68.0,272.0 Q72.0,316.0 76.0,272.0 Q80.0,228.0 84.0,272.0 Q88.0,316.0 92.0,272.0 Q96.0,228.0 100.0,272.0 Q104.0,316.0 108.0,272.0 Q112.0,228.0 116.0,272.0 Q120.0,316.0 124.0,272.0 Q128.0,228.0 132.0,272.0 Q136.0,316.0 140.0,272.0 Q144.0,228.0 148.0,272.0 Q152.0,316.0 156.0,272.0 Q160.0,228.0 164.0,272.0 Q168.0,316.0 172.0,272.0 Q176.0,228.0 180.0,272.0 Q184.0,316.0 188.0,272.0 Q192.0,228.0 196.0,272.0 Q200.0,316.0 204.0,272.0 Q208.0,228.0 212.0,272.0 Q216.0,316.0 220.0,272.0 Q224.0,228.0 228.0,272.0 Q232.0,316.0 236.0,272.0 Q240.0,228.0 244.0,272.0 Q248.0,316.0 252.0,272.0 Q256.0,228.0 260.0,272.0 Q264.0,316.0 268.0,272.0 Q272.0,228.0 276.0,272.0 Q280.0,316.0 284.0,272.0 Q288.0,228.0 292.0,272.0 Q296.0,316.0 300.0,272.0" fill="none" stroke="#1f3c88" stroke-width="1.8"/>
+  <path d="M320.0,318.0 Q324.0,274.0 328.0,318.0 Q332.0,362.0 336.0,318.0 Q340.0,274.0 344.0,318.0 Q348.0,362.0 352.0,318.0 Q356.0,274.0 360.0,318.0 Q364.0,362.0 368.0,318.0 Q372.0,274.0 376.0,318.0 Q380.0,362.0 384.0,318.0 Q388.0,274.0 392.0,318.0 Q396.0,362.0 400.0,318.0 Q404.0,274.0 408.0,318.0 Q412.0,362.0 416.0,318.0 Q420.0,274.0 424.0,318.0 Q428.0,362.0 432.0,318.0 Q436.0,274.0 440.0,318.0 Q444.0,362.0 448.0,318.0 Q452.0,274.0 456.0,318.0 Q460.0,362.0 464.0,318.0 Q468.0,274.0 472.0,318.0 Q476.0,362.0 480.0,318.0 Q484.0,274.0 488.0,318.0 Q492.0,362.0 496.0,318.0 Q500.0,274.0 504.0,318.0 Q508.0,362.0 512.0,318.0 Q516.0,274.0 520.0,318.0 Q524.0,362.0 528.0,318.0 Q532.0,274.0 536.0,318.0 Q540.0,362.0 544.0,318.0 Q548.0,274.0 552.0,318.0 Q556.0,362.0 560.0,318.0" fill="none" stroke="#a8322b" stroke-width="1.8"/>
+  <text x="52" y="276" text-anchor="end" font-family="'Cambria Math','Times New Roman',serif" font-size="13" font-style="italic" fill="#1f3c88">光1</text>
+  <text x="312" y="322" text-anchor="end" font-family="'Cambria Math','Times New Roman',serif" font-size="13" font-style="italic" fill="#a8322b">光2</text>
+  <line x1="60" y1="324" x2="60" y2="352" stroke="#c9cdd6" stroke-width="1" stroke-dasharray="3 3"/>
+  <line x1="320" y1="344" x2="320" y2="352" stroke="#c9cdd6" stroke-width="1" stroke-dasharray="3 3"/>
+  <line x1="60" y1="352" x2="320" y2="352" stroke="#a8322b" stroke-width="1.2" marker-start="url(#ar)" marker-end="url(#ar)"/>
+  <text x="190" y="347" text-anchor="middle" font-family="'Cambria Math','Times New Roman',serif" font-size="12" fill="#a8322b">Δ &gt; Lc</text>
+  <text x="40" y="384" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="12" fill="#5f6368">两段波列分属不同波列，相位随机 → 条纹消失</text>
 </svg>

@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 import io, os, glob, re, collections, sys
 
-P = r"E:\快速传输\839-波动光学与激光原理"
+P = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 rows, dup = [], []
 seen = {}
 for f in sorted(glob.glob(os.path.join(P, "*.md"))):
