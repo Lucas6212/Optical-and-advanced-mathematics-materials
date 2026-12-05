@@ -17,7 +17,7 @@
   <line x1="170" y1="140" x2="170" y2="340" stroke="#b06a00" stroke-width="1.2" stroke-dasharray="4 5" opacity="0.8"/>
   <text x="170" y="360" text-anchor="middle" fill="#b06a00" font-size="12">ν1</text>
   <line x1="162" y1="300" x2="178" y2="300" stroke="#b06a00" stroke-width="1.6"/>
-  <text x="186" y="304" fill="#b06a00" font-size="11">孔宽 ≈ Δνh</text>
+  <text x="186" y="304" fill="#b06a00" font-size="11">孔宽 ≈ ΔνH</text>
   <text x="62" y="322" fill="#5f6368" font-size="10.5">整条谱，宽 ΔνD</text>
 
   <!-- 右图 -->
@@ -39,6 +39,6 @@
 
   <!-- 底部要点 -->
   <rect x="40" y="430" width="640" height="60" rx="10" fill="#f1f4fa"/>
-  <text x="360" y="454" text-anchor="middle" fill="#1c1c1e" font-size="11.5">孔的位置 = 光的频率 ν1；孔的宽度 ≈ 均匀线宽 Δνh（不是整条谱宽 ΔνD）；孔的深度随 I/Is 增大而加深。</text>
+  <text x="360" y="454" text-anchor="middle" fill="#1c1c1e" font-size="11.5">孔的位置 = 光的频率 ν1；孔的宽度 ≈ 均匀线宽 ΔνH（不是整条谱宽 ΔνD）；孔的深度随 I/Is 增大而加深。</text>
   <text x="360" y="478" text-anchor="middle" fill="#b06a00" font-size="12">当 ν1 = ν0 时两孔合并、孔最深，输出功率出现下凹 —— 这就是"兰姆凹陷"，可用来稳频。</text>
 </svg>

@@ -21,7 +21,7 @@
   <line x1="210" y1="72" x2="210" y2="130" stroke="#a8322b" stroke-width="1.6" marker-end="url(#arr18d)"/>
   <text x="210" y="62" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="11.5" fill="#a8322b">频率 ν1 的光</text>
   <line x1="200" y1="232" x2="220" y2="232" stroke="#a8322b" stroke-width="1.4" marker-start="url(#arr18d)" marker-end="url(#arr18d)"/>
-  <text x="226" y="236" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="11" fill="#a8322b">孔宽≈Δνh</text>
+  <text x="226" y="236" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="11" fill="#a8322b">孔宽≈ΔνH</text>
   <text x="170" y="308" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, SimSun, sans-serif" font-size="12" fill="#5f6368">孔的位置 = 光频率 ν1</text>
 
   <line x1="340" y1="260" x2="612" y2="260" stroke="#9aa3b2" stroke-width="1" marker-end="url(#arr18c)"/>
