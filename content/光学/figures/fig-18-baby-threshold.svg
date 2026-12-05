@@ -12,6 +12,8 @@
   <path d="M350 280 L636 148 L636 280 Z" fill="#b06a00" opacity="0.12"/>
   <text x="566" y="252" text-anchor="middle" fill="#b06a00" font-size="11.5" opacity="0.95">起振区（增益 &gt; 损耗）</text>
 
+  <text x="566" y="346" text-anchor="middle" fill="#8a8f98" font-size="11.5" opacity="0.9">熄灭区（增益 &lt; 损耗）</text>
+
   <!-- 坐标轴 -->
   <line x1="100" y1="120" x2="100" y2="400" stroke="#1c1c1e" stroke-width="1.6"/>
   <line x1="100" y1="400" x2="640" y2="400" stroke="#1c1c1e" stroke-width="1.6"/>
